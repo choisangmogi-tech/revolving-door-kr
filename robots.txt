@@ -1,0 +1,6 @@
+# 전관 회전문 아카이브 — 공개 정적 사이트
+# 배포 후 아래 Sitemap 주소의 자리표시자를 실제 주소로 바꾸세요. (예: https://<아이디>.github.io/rotary-base/ )
+User-agent: *
+Allow: /
+
+Sitemap: https://choisangmogi-tech.github.io/revolving-door-kr/sitemap.xml

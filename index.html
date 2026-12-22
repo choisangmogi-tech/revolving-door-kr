@@ -1,0 +1,1303 @@
+<!DOCTYPE html>
+<html lang="ko" data-wide>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>전관 회전문 아카이브</title>
+
+<!-- ═══════════════════════════════════════════════════════════════════
+     공개 배포용 head 블록 — SEO · Open Graph · 공유 카드
+     · 배포 후 아래 자리표시자 4곳(canonical · og:url · og:image · twitter:image)을 실제 주소로 바꾸세요.
+       예: https://<아이디>.github.io/rotary-base/   (끝의 / 포함, og:image는 뒤에 og-image.png가 붙습니다)
+     · 치환 방법은 같은 폴더 DEPLOY.md 「3. 주소 확정 후」 참고.
+     · 본문·스크립트·데이터는 미니앱 원본(rotary-door-archive/index.html)과 동일합니다.
+     ═══════════════════════════════════════════════════════════════════ -->
+<meta name="description" content="금감원·공정위 퇴직자가 대형 로펌·피감기관으로 향하는 ‘전관 회전문’을 공개된 1차 자료만으로 대조한 탐사 아카이브. 이세훈 금감원 수석부원장의 농협금융 회장 후보 면접(2026-12-23), 금감원→로펌 43건 전원 ‘취업가능’, 공정위 86명→10대 로펌·담합 소송 72.6%. 1차 원문·정보공개청구 키트 7건 포함.">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="author" content="전관 회전문 아카이브">
+<meta name="keywords" content="전관 회전문,전관예우,금융감독원,금감원,공정거래위원회,공정위,로펌 재취업,취업심사,공직자윤리위원회,인사혁신처,이세훈,농협금융지주,농협금융 회장,이찬우,최준우,기관경고,AML,자금세탁방지,소비자보호 실태평가,김앤장,태평양,세종,율촌,화우,광장,국고채 담합,LTV 담합,DART,사외이사,정보공개청구">
+<link rel="canonical" href="https://choisangmogi-tech.github.io/revolving-door-kr/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20100%20100'%3E%3Crect%20width='100'%20height='100'%20rx='24'%20fill='%2314161A'/%3E%3Ccircle%20cx='50'%20cy='50'%20r='24'%20fill='none'%20stroke='%23FFFFFF'%20stroke-width='8'/%3E%3Cpath%20d='M50%2026%20A24%2024%200%200%201%2071%2038'%20fill='none'%20stroke='%23FFFFFF'%20stroke-width='8'%20stroke-linecap='round'/%3E%3Cpath%20d='M73%2029%20L73%2040%20L62%2040'%20fill='none'%20stroke='%23FFFFFF'%20stroke-width='8'%20stroke-linecap='round'%20stroke-linejoin='round'/%3E%3Ccircle%20cx='50'%20cy='50'%20r='6'%20fill='%23FFFFFF'/%3E%3C/svg%3E">
+
+<!-- Open Graph (페이스북·카카오톡·네이버 블로그·텔레그램 링크 미리보기) -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="전관 회전문 아카이브">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="전관 회전문 아카이브 — 금감원·공정위 퇴직자에서 대형 로펌·피감기관으로">
+<meta property="og:description" content="공개된 1차 자료만으로 날짜·제재·금액·임기를 대조한 탐사 보도·공공 데이터 아카이브. 사건 3건 · 1차 원문 64건 · 정보공개청구 키트 7건, 인물·기관·로펌·금액 교차 검색.">
+<meta property="og:url" content="https://choisangmogi-tech.github.io/revolving-door-kr/">
+<meta property="og:image" content="https://choisangmogi-tech.github.io/revolving-door-kr/og-image.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="전관 회전문 아카이브 — 금감원·공정위 퇴직자에서 대형 로펌과 피감기관으로. 43/43 · 86명 · 72.6% · 12·23">
+
+<!-- X(트위터)·기타 카드 -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="전관 회전문 아카이브 — 금감원·공정위 퇴직자에서 대형 로펌·피감기관으로">
+<meta name="twitter:description" content="공개된 1차 자료만으로 날짜·제재·금액·임기를 대조한 탐사 보도·공공 데이터 아카이브. 사건 3건 · 1차 원문 64건 · 정보공개청구 키트 7건.">
+<meta name="twitter:image" content="https://choisangmogi-tech.github.io/revolving-door-kr/og-image.png">
+
+<meta name="theme-color" content="#F2F3F5" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0F1115" media="(prefers-color-scheme: dark)">
+<style>
+/* 전관 회전문 아카이브 — 열람실의 도시락(서류철) 선반.
+   1) 법원·감독기관 공개 열람실의 서류철(docket) 선반: 표지 탭(CASE 번호)·증거 스티커(A7·B1 참조번호)·확인 도장.
+   2) 신문 스크랩고(모르그): 누렇게 바랜 스크랩, 붉은 연필 밑줄.
+   3) 규제 공시 대장(ledger): 옅은 회계장부 용지와 괘선 칼럼.
+   고른 것: 1) 서류철 선반. 바탕은 열람실 회색(#F2F3F5), 카드는 흰 종이, 글은 잉크 검정.
+   참조번호·날짜·접수번호만 고정폭(JetBrains Mono)으로 찍어 "서류 번호"의 질감을 낸다. */
+:root {
+  --ground: #F2F3F5;
+  --card: #FFFFFF;
+  --fill: #EEF0F3;
+  --text: #14161A;
+  --quiet: #5E646E;
+  --faint: #6E7480;
+  --key: #14161A;
+  --on-key: #FFFFFF;
+  --fact: #166534; --fact-bg: #E4F4EA;
+  --unv: #8A5300;  --unv-bg: #FBEFD8;
+  --est: #1E40AF;  --est-bg: #E5ECFB;
+  --fin: #1D4ED8;
+  --fair: #0F766E;
+  --dart: #6D28D9;
+  --rule: rgb(20 22 26 / .10);
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --ground: #0F1115;
+    --card: #1A1D22;
+    --fill: rgb(255 255 255 / .07);
+    --text: #F2F4F7;
+    --quiet: #B3B9C3;
+    --faint: #7E8590;
+    --key: #F2F4F7;
+    --on-key: #111214;
+    --fact: #86EFAC; --fact-bg: rgb(134 239 172 / .14);
+    --unv: #FCD34D;  --unv-bg: rgb(252 211 77 / .14);
+    --est: #93C5FD;  --est-bg: rgb(147 197 253 / .14);
+    --fin: #93C5FD;
+    --fair: #5EEAD4;
+    --dart: #C4B5FD;
+    --rule: rgb(255 255 255 / .10);
+  }
+}
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+html, body { margin: 0; padding: 0; }
+body {
+  background: var(--ground);
+  color: var(--text);
+  font-family: Pretendard, system-ui, -apple-system, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  font-size: 14.5px;
+  line-height: 1.58;
+  font-variant-numeric: tabular-nums;
+  word-break: keep-all;
+  overflow-wrap: break-word;
+  -webkit-tap-highlight-color: transparent;
+}
+button { font: inherit; color: inherit; cursor: pointer; }
+a { color: var(--text); }
+[hidden] { display: none !important; }
+mark { background: var(--unv-bg); color: inherit; border-radius: 4px; padding: 0 2px; }
+.glyph { width: 20px; height: 20px; display: inline-block; flex: none; }
+
+.wrap {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 20px 16px calc(56px + env(safe-area-inset-bottom));
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  min-width: 0;
+}
+
+/* ── Masthead ── */
+.mast { display: flex; flex-direction: column; gap: 8px; padding: 4px 2px 0; min-width: 0; }
+.mast h1 {
+  margin: 0;
+  font-size: 27px; line-height: 1.15; font-weight: 800;
+  letter-spacing: -0.03em; text-wrap: balance;
+}
+.mast .sub { margin: 0; font-size: 14.5px; line-height: 1.56; color: var(--quiet); max-width: 66ch; }
+.mast .meta { margin: 0; font-size: 12px; color: var(--quiet); display: flex; flex-wrap: wrap; gap: 3px 10px; align-items: center; }
+.mast .meta b { font-weight: 700; color: var(--text); }
+.mast .meta .mono { font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace; }
+
+/* ── Stats ── */
+.stats { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.stat { background: var(--card); border-radius: 20px; padding: 14px 16px 15px; min-width: 0; display: flex; flex-direction: column; gap: 3px; }
+.stat .sv { font-size: 25px; font-weight: 800; letter-spacing: -0.03em; line-height: 1.1; }
+.stat .sv small { font-size: 13px; font-weight: 700; color: var(--quiet); margin-left: 3px; letter-spacing: 0; }
+.stat .sl { font-size: 12px; line-height: 1.45; color: var(--quiet); }
+
+/* ── Controls ── */
+.controls {
+  position: sticky; top: 0; z-index: 20;
+  background: var(--ground);
+  padding: 8px 0 10px; margin: -10px 0 -6px;
+  display: flex; flex-direction: column; gap: 8px; min-width: 0;
+}
+.search {
+  display: flex; align-items: center; gap: 6px; min-width: 0;
+  background: var(--card); border-radius: 16px; padding: 0 6px 0 12px; min-height: 50px;
+  box-shadow: 0 0 0 0 transparent; transition: box-shadow 140ms ease-out;
+}
+.search:focus-within { box-shadow: 0 0 0 2px var(--key); }
+.search .glyph { color: var(--quiet); }
+.search input {
+  flex: 1 1 auto; min-width: 0; min-height: 46px; border: 0; outline: 0; background: transparent;
+  font: inherit; font-size: 15px; color: var(--text); padding: 0; appearance: none;
+}
+.search input::placeholder { color: var(--faint); }
+.search input::-webkit-search-cancel-button { display: none; }
+.qclear {
+  appearance: none; border: 0; flex: none; min-height: 44px; min-width: 44px; padding: 0 12px;
+  border-radius: 12px; background: var(--fill); color: var(--quiet);
+  font-size: 12.5px; font-weight: 700; transition: transform 120ms ease-out;
+}
+.qclear:active { transform: scale(.97); }
+
+.chips { display: flex; gap: 8px; overflow-x: auto; padding-bottom: 2px; min-width: 0; scrollbar-width: none; }
+.chips::-webkit-scrollbar { display: none; }
+.chip {
+  appearance: none; border: 0; flex: none;
+  min-height: 44px; padding: 0 16px; border-radius: 999px;
+  background: var(--card); color: var(--text);
+  display: inline-flex; align-items: center; gap: 7px;
+  font-size: 13.5px; font-weight: 700; letter-spacing: -0.01em;
+  transition: transform 120ms ease-out, background 140ms ease-out;
+}
+.chip:active { transform: scale(.97); }
+.chip.on { background: var(--key); color: var(--on-key); }
+.chip.on .dot { box-shadow: 0 0 0 1.5px var(--on-key); }
+.dot { width: 8px; height: 8px; border-radius: 50%; flex: none; display: inline-block; }
+.dot.finance { background: var(--fin); }
+.dot.fair { background: var(--fair); }
+.dot.dart { background: var(--dart); }
+
+.result-line { margin: 0; padding: 0 2px; font-size: 12.5px; color: var(--quiet); }
+.legend { display: flex; flex-wrap: wrap; gap: 6px 14px; align-items: center; padding: 0 2px; font-size: 12px; color: var(--quiet); }
+.legend .li { display: inline-flex; align-items: center; gap: 5px; }
+.legend .badge { margin-top: 0; }
+
+/* ── Sections ── */
+.sec { display: flex; flex-direction: column; gap: 10px; min-width: 0; }
+.sec-head { display: flex; flex-direction: column; gap: 3px; padding: 8px 2px 0; min-width: 0; }
+.sec-head h2 { margin: 0; font-size: 19px; font-weight: 800; letter-spacing: -0.02em; line-height: 1.3; text-wrap: balance; }
+.sec-head p { margin: 0; font-size: 12.5px; line-height: 1.55; color: var(--quiet); }
+.card { background: var(--card); border-radius: 20px; padding: 18px; min-width: 0; }
+
+/* ── Badges ── */
+.badge {
+  display: inline-flex; align-items: center; justify-content: center; flex: none;
+  font-size: 11px; font-weight: 800; line-height: 1; letter-spacing: 0;
+  padding: 5px 7px; border-radius: 7px; white-space: nowrap; margin-top: 2px;
+}
+.badge.fact { background: var(--fact-bg); color: var(--fact); }
+.badge.unv { background: var(--unv-bg); color: var(--unv); }
+.badge.est { background: var(--est-bg); color: var(--est); }
+
+/* ── Cases ── */
+.case-list { display: flex; flex-direction: column; gap: 14px; min-width: 0; }
+.case { background: var(--card); border-radius: 20px; padding: 18px; display: flex; flex-direction: column; gap: 13px; min-width: 0; }
+.case-top { display: flex; align-items: center; gap: 6px 10px; flex-wrap: wrap; min-width: 0; }
+.code { font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; font-weight: 700; background: var(--fill); padding: 6px 9px; border-radius: 8px; letter-spacing: 0.01em; }
+.catlab { display: inline-flex; align-items: center; gap: 6px; font-size: 12.5px; font-weight: 600; color: var(--quiet); }
+.when { margin-left: auto; font-size: 12px; font-weight: 700; color: var(--quiet); background: var(--fill); padding: 5px 10px; border-radius: 999px; white-space: nowrap; }
+.case h3 { margin: 2px 0 0; font-size: 20px; line-height: 1.32; font-weight: 800; letter-spacing: -0.02em; text-wrap: balance; }
+.case .lead { margin: 0; font-size: 14.5px; line-height: 1.63; }
+.case-grid { display: grid; gap: 14px; min-width: 0; }
+.case-side { display: flex; flex-direction: column; gap: 10px; min-width: 0; }
+.blk-lab { margin: 0 0 6px; font-size: 12px; font-weight: 800; color: var(--quiet); letter-spacing: 0; }
+.facts { display: flex; flex-direction: column; min-width: 0; }
+.note { background: var(--fill); border-radius: 14px; padding: 14px; min-width: 0; }
+.fi { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 8px; align-items: start; padding: 5px 0; min-width: 0; }
+.fi p { margin: 0; font-size: 13.8px; line-height: 1.58; min-width: 0; }
+.fi p b { font-weight: 700; }
+
+.nums { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; min-width: 0; }
+.num { background: var(--fill); border-radius: 12px; padding: 10px 12px; display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.num .nv { font-size: 17px; font-weight: 800; letter-spacing: -0.02em; line-height: 1.2; }
+.num .nv small { font-size: 11.5px; font-weight: 600; color: var(--quiet); margin-left: 2px; letter-spacing: 0; }
+.num .nl { font-size: 11.5px; line-height: 1.4; color: var(--quiet); }
+
+.srcblock { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+.srcs { display: flex; flex-direction: column; gap: 1px; margin: 0; padding: 0; list-style: none; min-width: 0; }
+.src { display: flex; flex-wrap: wrap; align-items: baseline; gap: 3px 6px; font-size: 12.5px; line-height: 1.48; padding: 3px 0; min-width: 0; }
+.sid { font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 11px; font-weight: 700; color: var(--quiet); background: var(--fill); border-radius: 5px; padding: 2px 5px; }
+.stag { font-size: 10.5px; font-weight: 800; border-radius: 5px; padding: 3px 5px; line-height: 1; white-space: nowrap; }
+.stag.one { background: var(--fact-bg); color: var(--fact); }
+.stag.press { background: var(--fill); color: var(--quiet); }
+.src a { text-decoration: underline; text-decoration-color: var(--faint); text-underline-offset: 2px; text-decoration-thickness: 1px; overflow-wrap: anywhere; }
+details.more-src { margin-top: 0; }
+details.more-src > summary { list-style: none; display: flex; align-items: center; justify-content: space-between; gap: 8px; min-height: 44px; padding: 0 2px; font-size: 12.5px; font-weight: 700; color: var(--quiet); cursor: pointer; }
+details.more-src > summary::-webkit-details-marker { display: none; }
+details.more-src .chev, details.kit-body .chev { width: 18px; height: 18px; flex: none; transition: transform 150ms ease-out; }
+details[open] > summary .chev { transform: rotate(180deg); }
+
+.case-tags { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; min-width: 0; }
+.taglab { font-size: 12px; font-weight: 700; color: var(--quiet); margin-right: 2px; }
+.ent-chip {
+  appearance: none; border: 0; min-height: 44px; padding: 0 13px; border-radius: 999px;
+  background: var(--fill); color: var(--text);
+  font-size: 12.5px; font-weight: 600; display: inline-flex; align-items: center; gap: 5px;
+  transition: transform 120ms ease-out;
+}
+.ent-chip:active { transform: scale(.97); }
+.ent-chip.go { font-weight: 700; background: var(--key); color: var(--on-key); }
+
+/* ── DART ── */
+.dart-list { display: flex; flex-direction: column; min-width: 0; }
+.dart-row { display: flex; flex-direction: column; gap: 2px; padding: 10px 0; min-width: 0; }
+.dart-row:first-child { padding-top: 0; }
+.dart-row:last-child { padding-bottom: 0; }
+.dart-row .dh { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 8px; min-width: 0; }
+.dart-row .dh b { font-size: 14.5px; font-weight: 800; }
+.dart-row .dh .co { font-size: 13.5px; font-weight: 600; }
+.dart-row .dh .role { font-size: 12px; color: var(--quiet); background: var(--fill); padding: 3px 8px; border-radius: 999px; font-weight: 600; }
+.dart-row .dp { margin: 0; font-size: 12.5px; color: var(--quiet); }
+.dart-row .dn { margin: 0; font-size: 12.5px; line-height: 1.5; }
+.dart-row .dr { margin: 1px 0 0; font-size: 12px; display: flex; flex-wrap: wrap; gap: 4px 8px; align-items: center; }
+.dart-row .dr a { text-decoration: underline; text-decoration-color: var(--faint); text-underline-offset: 2px; overflow-wrap: anywhere; }
+
+/* ── Directory ── */
+.dir-cols { display: grid; gap: 14px; min-width: 0; }
+.dir-side { display: flex; flex-direction: column; gap: 14px; min-width: 0; }
+.dir-group h3 { margin: 0 0 4px; font-size: 15px; font-weight: 800; display: flex; align-items: baseline; gap: 6px; }
+.dir-group h3 span { font-size: 12px; font-weight: 600; color: var(--quiet); }
+.ent-list { display: flex; flex-direction: column; min-width: 0; }
+.ent {
+  appearance: none; border: 0; width: calc(100% + 16px); text-align: left;
+  background: transparent; display: flex; flex-direction: column; gap: 2px;
+  padding: 9px 8px; margin: 0 -8px; min-height: 44px; border-radius: 12px; min-width: 0;
+  transition: transform 120ms ease-out, background 120ms ease-out;
+}
+.ent:active { transform: scale(.99); background: var(--fill); }
+.ent .eh { display: flex; align-items: baseline; gap: 4px 8px; flex-wrap: wrap; min-width: 0; }
+.ent .eh .edots { display: inline-flex; gap: 4px; align-items: center; align-self: center; }
+.ent .eh b { font-size: 14px; font-weight: 800; letter-spacing: -0.01em; }
+.ent .efs { margin-left: auto; font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 10.5px; color: var(--faint); white-space: nowrap; }
+.ent .er { font-size: 12.5px; color: var(--quiet); line-height: 1.45; }
+.ent .en { font-size: 12px; color: var(--quiet); line-height: 1.5; }
+
+/* ── Kits ── */
+.guide h3 { margin: 0 0 8px; font-size: 15px; font-weight: 800; }
+.guide ol { margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 6px; font-size: 13.5px; line-height: 1.6; }
+.guide .fine { margin: 10px 0 0; font-size: 12px; color: var(--quiet); line-height: 1.6; }
+.kit-list { display: flex; flex-direction: column; gap: 12px; min-width: 0; }
+.kit { display: flex; flex-direction: column; gap: 8px; transition: box-shadow 200ms ease-out; }
+.kit.flash { box-shadow: 0 0 0 2px var(--key); }
+.kit-top { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.kit-id { font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 11.5px; font-weight: 700; background: var(--fill); padding: 5px 8px; border-radius: 7px; }
+.kit-to { font-size: 12.5px; font-weight: 700; color: var(--quiet); }
+.kit h3 { margin: 0; font-size: 15.5px; line-height: 1.45; font-weight: 800; letter-spacing: -0.01em; text-wrap: balance; }
+.kit .why { margin: 0; font-size: 12px; color: var(--quiet); line-height: 1.5; }
+details.kit-body > summary { list-style: none; display: flex; align-items: center; justify-content: space-between; gap: 8px; min-height: 44px; padding: 0 2px; font-size: 13px; font-weight: 700; color: var(--quiet); cursor: pointer; }
+details.kit-body > summary::-webkit-details-marker { display: none; }
+.kit-text {
+  margin: 0 0 2px; padding: 12px; background: var(--fill); border-radius: 12px;
+  font-family: inherit; font-size: 13px; line-height: 1.64; white-space: pre-wrap;
+  overflow-wrap: anywhere; word-break: keep-all;
+  user-select: text; -webkit-user-select: text;
+}
+.kit-actions { display: flex; flex-wrap: wrap; gap: 6px; }
+.btn {
+  appearance: none; border: 0; min-height: 44px; padding: 0 14px; border-radius: 12px;
+  background: var(--fill); color: var(--text); font-size: 13px; font-weight: 700;
+  display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+  transition: transform 120ms ease-out, background 140ms ease-out, color 140ms ease-out;
+}
+.btn:active { transform: scale(.97); }
+.btn.key { background: var(--key); color: var(--on-key); }
+.btn.done { background: var(--fact-bg); color: var(--fact); }
+
+/* ── Prose cards / footer ── */
+.prose { display: flex; flex-direction: column; gap: 8px; }
+.prose h3 { margin: 0; font-size: 15px; font-weight: 800; line-height: 1.45; }
+.prose p { margin: 0; font-size: 13.5px; line-height: 1.62; }
+.prose p b { font-weight: 700; }
+.prose .meta-row { display: flex; flex-wrap: wrap; gap: 4px 8px; align-items: center; }
+.foot { font-size: 12px; color: var(--quiet); line-height: 1.6; padding: 8px 2px 0; display: flex; flex-direction: column; gap: 4px; }
+.foot p { margin: 0; }
+
+.empty { background: var(--card); border-radius: 20px; padding: 22px 18px; display: flex; flex-direction: column; gap: 12px; align-items: center; text-align: center; }
+.empty p { margin: 0; font-size: 13.5px; color: var(--quiet); }
+
+.toast {
+  position: fixed; left: 50%; bottom: calc(20px + env(safe-area-inset-bottom));
+  transform: translate(-50%, 12px); max-width: calc(100vw - 32px);
+  padding: 11px 16px; border-radius: 999px; background: var(--key); color: var(--on-key);
+  font-size: 13px; font-weight: 700; opacity: 0; pointer-events: none; z-index: 50; text-align: center;
+  transition: opacity 160ms ease-out, transform 160ms ease-out;
+}
+.toast.show { opacity: 1; transform: translate(-50%, 0); }
+
+/* ── Wide ── */
+@media (min-width: 900px) {
+  html[data-wide] .wrap { max-width: 1060px; padding: 26px 28px 72px; gap: 18px; }
+  html[data-wide] .mast h1 { font-size: 34px; }
+  html[data-wide] .stats { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  html[data-wide] .case h3 { font-size: 23px; }
+  html[data-wide] .case-grid { grid-template-columns: minmax(0, 1.16fr) minmax(0, .84fr); align-items: start; }
+  html[data-wide] .dir-cols { grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; }
+  html[data-wide] .kit-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; }
+  html[data-wide] .kit-list .kit { height: 100%; }
+  html[data-wide] .controls { padding: 10px 0; }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="mast">
+    <h1>전관 회전문 아카이브</h1>
+    <p class="sub">금융감독원·공정거래위원회 퇴직자에서 대형 로펌과 피감기관으로 — 공개된 1차 자료만 모아 날짜·제재·금액·임기를 대조한 탐사 보도·공공 데이터 아카이브.</p>
+    <p class="meta">
+      <span>기준일 <b class="mono">2026-12-22</b> (화)</span>
+      <span>사건 3</span>
+      <span>출처 64건 (1차 17)</span>
+      <span>확인·미확인 배지 분리</span>
+    </p>
+  </header>
+
+  <section class="stats" id="stats" aria-label="핵심 수치"></section>
+
+  <div class="controls" id="controls">
+    <div class="search">
+      <svg class="glyph" aria-hidden="true"><use href="#glyph-search"></use></svg>
+      <input id="q" type="search" inputmode="search" enterkeyhint="search" autocomplete="off" spellcheck="false" placeholder="인물·기관·로펌·사건 검색 (예: 이세훈, 김앤장, 국고채)" aria-label="인물·기관·로펌·사건 검색">
+      <button type="button" class="qclear" id="qclear" hidden>지우기</button>
+    </div>
+    <div class="chips" id="chips" role="group" aria-label="분야 필터"></div>
+  </div>
+
+  <p class="result-line" id="resultLine" aria-live="polite"></p>
+
+  <div class="legend" aria-label="배지 구분">
+    <span class="li"><span class="badge fact">사실</span> 1차 공시·제재·보도자료로 확인</span>
+    <span class="li"><span class="badge unv">미확인</span> 보도·의혹만 존재</span>
+    <span class="li"><span class="badge est">추정</span> 해석·관측 (결정 아님)</span>
+  </div>
+
+  <div class="empty" id="globalEmpty" hidden>
+    <p>검색과 일치하는 사건·인물·기관·로펌이 없습니다. 검색어를 줄이거나 분야 필터를 ‘전체’로 바꿔 보세요.</p>
+    <button type="button" class="btn key" id="resetAll">검색·필터 초기화</button>
+  </div>
+
+  <main id="main">
+
+    <section class="sec" id="sec-cases" aria-labelledby="h-cases">
+      <div class="sec-head">
+        <h2 id="h-cases">사건 파일</h2>
+        <p>사건마다 확인된 1차 사실과 미확인·추정 항목을 배지로 나누고, 1차 원문 링크와 보도 출처를 붙였습니다.</p>
+      </div>
+      <div class="case-list" id="caseList"></div>
+    </section>
+
+    <section class="sec" id="sec-dart" aria-labelledby="h-dart">
+      <div class="sec-head">
+        <h2 id="h-dart">DART 공시로 본 사외이사</h2>
+        <p>접수번호로 DART 원문을 바로 확인할 수 있는 공시와, 인사혁신처 공시·로펌 프로필로만 확인되는 건을 구분했습니다. 확인된 5명·8개 직위이며 2024~2026년 전수 스캔은 아닙니다.</p>
+      </div>
+      <div class="card"><div class="dart-list" id="dartList"></div></div>
+    </section>
+
+    <section class="sec" id="sec-directory" aria-labelledby="h-dir">
+      <div class="sec-head">
+        <h2 id="h-dir">인물·기관·로펌 디렉터리</h2>
+        <p>이름을 누르면 그 검색어로 아카이브 전체를 다시 거릅니다. 항목 끝의 A·B·C·D는 사건 카드의 출처 번호입니다. 10대 로펌 = 6대 로펌(김·장·태평양·광장·세종·율촌·화우) + 지평·대륙아주·바른·YK.</p>
+      </div>
+      <div class="dir-cols">
+        <div class="card dir-group" id="grp-person">
+          <h3>인물 <span id="cnt-person"></span></h3>
+          <div class="ent-list" id="list-person"></div>
+        </div>
+        <div class="dir-side">
+          <div class="card dir-group" id="grp-firm">
+            <h3>로펌 <span id="cnt-firm"></span></h3>
+            <div class="ent-list" id="list-firm"></div>
+          </div>
+          <div class="card dir-group" id="grp-org">
+            <h3>기관 <span id="cnt-org"></span></h3>
+            <div class="ent-list" id="list-org"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec" id="sec-kits" aria-labelledby="h-kits">
+      <div class="sec-head">
+        <h2 id="h-kits">1-클릭 정보공개청구 키트</h2>
+        <p>제목·내용을 복사해 공공기관 정보공개포털(open.go.kr)에 붙여넣으면 바로 청구할 수 있습니다. 문안은 공개된 사실만으로 작성한 예시입니다.</p>
+      </div>
+      <div class="card guide">
+        <h3>open.go.kr에 내는 방법</h3>
+        <ol>
+          <li>open.go.kr 접속 → 정보공개청구 → 청구 기관(금융감독원·인사혁신처·공정거래위원회 등) 선택</li>
+          <li>청구 제목·내용 칸에 아래 복사 버튼으로 복사한 문안을 붙여넣고, 청구인 정보(이름·연락처·이메일)는 본인이 입력합니다.</li>
+          <li>접수 후 처리 기간은 원칙적으로 10일이며, 부득이한 경우 10일을 더 연장할 수 있습니다. 결과가 부족하면 이의신청·행정심판·소송을 검토할 수 있습니다.</li>
+        </ol>
+        <p class="fine">· 청구 대상은 정보공개법이 적용되는 공공기관입니다. 농협금융지주(주)는 공공기관으로 지정된 기관이 아니라서 open.go.kr 청구 대상이 아닐 수 있어, 이 키트는 감독기관(금감원) 청구로 구성했습니다.<br>· 공개 여부는 각 기관이 결정합니다. 청구인 정보는 직접 입력하며, 이 페이지는 어떤 정보도 전송하지 않습니다.</p>
+      </div>
+      <div class="kit-list" id="kitList"></div>
+    </section>
+
+    <section class="sec" id="sec-corrections" aria-labelledby="h-corr">
+      <div class="sec-head">
+        <h2 id="h-corr">보도 정정 기록</h2>
+        <p>1차 원문과 어긋나는 보도는 원문 기준으로 바로잡아 수록합니다.</p>
+      </div>
+      <div class="card prose">
+        <h3>서울신문 2026-09-28 — 로펌 귀속 오류 <span class="badge fact">원문 대조</span></h3>
+        <p>서울신문 2026-09-28 기사는 곽세붕·채규하 전 공정위 간부를 “2023년 태평양”으로, 지철호 전 부위원장을 “김앤장”으로 적었습니다. 그러나 인사혁신처 2026년도 취업이력 공시·DART·각 로펌 홈페이지 기준으로는 <b>곽세붕 = 김·장(2023-01-01~)</b>, <b>채규하 = 태평양(2023-02-01~)</b>, <b>지철호 = 세종(2025-09-08~, 이전 법무법인 원 2023-12~2025)</b>입니다.</p>
+        <p>조선비즈 2025-10-11 기사는 지철호의 세종 합류를 보도해 공시와 일치합니다. 이 아카이브의 디렉터리와 CASE-06은 위 1차 원문 기준으로 실었습니다.</p>
+      </div>
+    </section>
+
+    <section class="sec" id="sec-method" aria-labelledby="h-method">
+      <div class="sec-head">
+        <h2 id="h-method">확인 경로와 한계</h2>
+      </div>
+      <div class="card prose">
+        <h3>어떻게 확인했나</h3>
+        <p><b>확인 경로 우선순위</b> ① 정부공직자윤리위원회(인사혁신처 mpm.go.kr) 퇴직공직자 취업이력 공시·월별 심사 결과 원문 ② 금융위원회·금융감독원·공정거래위원회 공식 보도자료·제재 공개 ③ DART 전자공시 접수 원문 ④ 로펌 홈페이지 구성원 소개 ⑤ 법조·경제 매체 보도.</p>
+        <p><b>배지 기준</b> <span class="badge fact">사실</span> 1차 공시·제재·보도자료 원문이나 원문 대조로 확인된 내용 · <span class="badge unv">미확인</span> 보도·의혹만 있고 공식 기록으로 확인되지 않은 내용 · <span class="badge est">추정</span> 해석·관측이며 결정된 내용이 아님.</p>
+        <p><b>남은 한계</b> · 2026년 12월 취업심사 결과는 아직 공개 전(11월분까지 공개) · 국고채 소송의 로펌별 수임은 의결서 송달 전으로 최종 계약 확정 단계가 아님(아시아경제 명시) · 식품 담합 기업 측 행정소송 대리 로펌은 미확인 · DART 사외이사는 5명·8개 직위만 확인(전수 스캔 아님) · 작업 원문은 인사혁신처 「2026년도 퇴직공직자 취업이력 공시」 PDF(mpm.go.kr, 2026-06-30).</p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="foot">
+    <p>전관 회전문 아카이브 · 기준일 2026-12-22 (화) · 공개된 1차 자료만으로 작성한 탐사 보도·공공 데이터 아카이브 프로토타입입니다.</p>
+    <p>사건 3건 · 출처 64건(1차 17건) · DART 사외이사 8건 · 정보공개청구 키트 7개. 오류·정정 제보는 출처 링크의 원문으로 대조해 반영합니다.</p>
+  </footer>
+
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function () {
+  'use strict';
+
+  /* ══════════════════ 출처 ══════════════════ */
+  var SOURCES = {
+    A1: { kind: '보도', label: '연합뉴스 2026-12-13', title: '농협금융지주 차기 회장 숏리스트 3인 확정 보도', url: 'https://www.yna.co.kr/view/AKR20261212047800002' },
+    A2: { kind: '보도', label: '연합뉴스 2026-12-19', title: '이세훈 금감원 수석부원장 후보 부상·추천 관여 의혹 보도', url: 'https://www.yna.co.kr/view/AKR20261219051600002' },
+    A3: { kind: '보도', label: '이투데이 2026-12-20', title: '농협금융지주 차기 회장 면접 일정 보도', url: 'https://www.etoday.co.kr/news/view/2663112' },
+    A4: { kind: '보도', label: '전자신문 2026-12-15', title: '이세훈 수석부원장·농협금융 회장 후보 관련 보도', url: 'https://www.etnews.com/20261215000456' },
+    A5: { kind: '1차', label: '금융위원회 2023-12-26', title: '이세훈 금융감독원 수석부원장 임명 보도자료·이력서(붙임)', url: 'https://www.fsc.go.kr/comm/getFile?fileNo=1&fileTy=ATTACH&srvcId=BBSTY1&upperNo=81336' },
+    A6: { kind: '1차', label: '금융위원회 2021-07-30', title: '금융위원회 사무처장 인사 보도자료', url: 'https://www.fsc.go.kr/comm/getFile?fileNo=4&fileTy=ATTACH&srvcId=BBSTY1&upperNo=76329' },
+    A7: { kind: '1차', label: '금융감독원 제재공개 2026-10-26', title: '농협은행 기관경고 등 제재내용 공개(검사관리번호 202500199, 공개순번 5)', url: 'https://www.fss.or.kr/fss/job/openInfo/view.do?menuNo=200476&sdate=2026-01-01&edate=2026-11-04&pageIndex=1&examMgmtNo=202500199&emOpenSeq=5' },
+    A8: { kind: '보도', label: '연합뉴스 2026-11-03', title: '농협은행 자금세탁방지 검사자료 허위 제출·기관경고 보도', url: 'https://www.yna.co.kr/view/AKR20261103154000002' },
+    A9: { kind: '보도', label: '한겨레 2026-11-03', title: '농협은행 자금세탁방지 제재 보도', url: 'https://www.hani.co.kr/arti/economy/finance/1285637.html' },
+    A10: { kind: '1차', label: '금융감독원 2026-12-15', title: '2026년 금융소비자보호 실태평가 결과 보도자료', url: 'https://www.fss.or.kr/fss/bbs/B0000219/view.do?nttId=250520&menuNo=200206&pageIndex=1' },
+    A11: { kind: '보도', label: '연합뉴스 2026-12-15', title: '소비자보호 실태평가 농협은행 “미흡” 등급 보도', url: 'https://www.yna.co.kr/view/AKR20261215057800002' },
+    A12: { kind: '보도', label: '연합뉴스 2024-04-24', title: '금감원 농협금융·농협은행·NH투자증권 지배구조 검사 보도', url: 'https://www.yna.co.kr/view/AKR20240424074651002' },
+    A13: { kind: '보도', label: '딜사이트 2024-04-09', title: '농협금융 지배구조 검사 경영유의 3차례 보도', url: 'https://dealsite.co.kr/articles/120894' },
+    A14: { kind: '보도', label: '한국금융신문 2026-12-15', title: '농협금융 회장 후보와 지배구조 검사 이력 보도', url: 'https://www.fntimes.com/html/view.php?ud=202612141825011640b4a7c6999c_18' },
+    A15: { kind: '보도', label: '연합뉴스 2024-12-27', title: '이찬우 전 금감원 수석부원장 농협금융지주 회장 내정 보도', url: 'https://www.yna.co.kr/view/AKR20241227097300002' },
+    A16: { kind: '보도', label: '연합뉴스 2025-02-03', title: '이찬우 농협금융지주 회장 취임 보도', url: 'https://www.yna.co.kr/view/AKR20250203117700002' },
+    A17: { kind: '보도', label: '서울경제 2025-02-03', title: '이찬우 농협금융 회장 취임·역대 회장 이력 보도', url: 'https://www.sedaily.com/article/14022902' },
+    A18: { kind: '보도', label: '한국금융신문 2026-12-14', title: '최준우 전 한국주택금융공사 사장 경력 보도', url: 'https://www.fntimes.com/html/view.php?ud=202612141855235037b4a7c6999c_18' },
+    A19: { kind: '보도', label: '뉴시스 2025-06-19', title: '최준우 전 주택금융공사 사장 관련 보도', url: 'https://www.newsis.com/view/NISX2025061310003212812' },
+    A20: { kind: '보도', label: '연합뉴스 2026-07-07', title: '공직자윤리위 취업심사 기준·김미영 전 부원장 불승인 보도', url: 'https://www.yna.co.kr/view/AKR20260706146100002' },
+    A21: { kind: '보도', label: '매일경제 2026-07-07', title: '금감원 출신 취업심사·취업심사 관문 보도', url: 'https://www.mk.co.kr/news/economy/12091897' },
+    A22: { kind: '보도', label: '아시아경제 2026-12-21', title: '이찬진 금감원장 기자간담회 — 후보 추천 관여 의혹 부인', url: 'https://view.asiae.co.kr/article/2026122115005672084' },
+    A23: { kind: '보도', label: '뉴스1 2026-12-22', title: '이찬진 금감원장 기자간담회 관련 보도', url: 'https://www.news1.kr/finance/general-finance/6394044' },
+
+    B1: { kind: '1차', label: '인사혁신처 2026년도 퇴직공직자 취업이력 공시 (2026-06-30)', title: '취업심사 취업이력 공시 PDF 원문(게시글 413번)', url: 'https://www.mpm.go.kr/board/file/bbs_0000000000000123/413/FILE_000000100069093/b8aee6206e655b993' },
+    B2: { kind: '보도', label: '연합뉴스 2026-10-08', title: '금감원→로펌 취업심사 43건 전원 “취업가능” 보도', url: 'https://www.yna.co.kr/view/AKR20261008143400063' },
+    B3: { kind: '보도', label: '파이낸셜뉴스 2026-10-08', title: '금감원 출신 로펌 재취업 43건 보도', url: 'https://www.fnnews.com/news/202610081542125472' },
+    B4: { kind: '보도', label: '더퍼블릭 2026-10-11', title: '금감원 로펌행 취업심사 보도', url: 'https://www.thepublic.kr/news/articleView.html?idxno=321687' },
+    B5: { kind: '보도', label: '한국경제 2026-09-29', title: '금감원→로펌 69건 중 68건 통과(98.6%)·사후관리 공백 보도', url: 'https://www.hankyung.com/article/2026092928391' },
+    B6: { kind: '1차', label: '인사혁신처 2026-01', title: '2026년 1월 취업심사 결과 공개', url: 'https://www.mpm.go.kr/board/file/bbs_0000000000000029/4207/FILE_000000100064662/6a90d5e011199febe876b0a309a3365f' },
+    B7: { kind: '1차', label: '인사혁신처 2026-06', title: '2026년 6월 취업심사 결과 공개', url: 'https://www.mpm.go.kr/board/file/bbs_0000000000000123/414/FILE_000000100069342/4ba4570c287bd61b5' },
+    B8: { kind: '보도', label: '연합뉴스 2026-10-29', title: '2026년 10월 취업심사 결과·금감원 2급 로펌 취업제한 보도', url: 'https://www.yna.co.kr/view/AKR20261029070000001' },
+    B9: { kind: '보도', label: '세계일보 2026-07-07', title: '금감원 출신 취업심사 보도', url: 'https://www.segye.com/newsView/20260707519205' },
+    B10: { kind: '보도', label: '연합뉴스 2026-09-27', title: '공정위→10대 로펌 86명·담합 소송 72.6% 보도', url: 'https://www.yna.co.kr/view/AKR20260923197000002' },
+    B11: { kind: '보도', label: '서울신문 2026-09-28', title: '공정위 OB 10대 로펌 이동 보도(로펌 귀속 일부 오류 — 보도 정정 기록 참조)', url: 'https://www.seoul.co.kr/news/society/2026/09/28/20260928012003' },
+    B12: { kind: '보도', label: '이데일리 2026-05-08', title: '공정위 외부인 접촉 신고·담합 소송 승률 보도', url: 'https://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=02066406645446952' },
+    B13: { kind: '보도', label: '뉴시스 2026-09-27', title: '공정위 퇴직자 로펌 취업·담합 소송 보도', url: 'https://www.newsis.com/view/NISX20260927_0003804008' },
+    B14: { kind: '보도', label: '뉴스핌 2023-02-03', title: '채규하 전 공정위 사무처장 태평양 영입 보도', url: 'https://member.newspim.com/news/view/20230203000427' },
+    B15: { kind: '1차', label: '세종 지철호 프로필', title: '법무법인 세종 구성원 소개(지철호 고문)', url: 'https://www.shinkim.com/kor/member/view/4037' },
+    B16: { kind: '보도', label: '뉴스핌 2025-09-08', title: '지철호 전 공정위 부위원장 세종 합류 보도', url: 'https://www.newspim.com/news/view/20250908000502' },
+    B17: { kind: '1차', label: '김·장 김재신 프로필', title: '김·장 법률사무소 구성원 소개(김재신 고문)', url: 'https://www.kimchang.com/ko/professionals/view/jaeshin.kim' },
+    B18: { kind: '1차', label: '태평양 최광식 프로필', title: '법무법인 태평양 구성원 소개(최광식 고문)', url: 'https://www.bkl.co.kr/law/member/11448-kwangsik-choi' },
+    B19: { kind: '보도', label: '머니투데이 2026-04-09', title: '최광식 전 금감원 국장 태평양 고문 합류·국장급 로펌행 보도', url: 'https://www.mt.co.kr/society/2026/04/09/2026040915371975472' },
+    B20: { kind: '보도', label: '조선비즈 2026-12-02', title: '금감원 국장급 외부 취업 타진·로펌행 보도', url: 'https://biz.chosun.com/stock/finance/2026/12/02/A77HNBNFFNBCVMG34EPBLGLWPI/' },
+    B21: { kind: '1차', label: '인사혁신처 2023년도 취업이력 공시', title: '2023년도 퇴직공직자 취업이력 공시 PDF 원문', url: 'https://www.mpm.go.kr/board/file/bbs_0000000000000123/265/FILE_000000100026638/c6a3eb7ee75bbec03' },
+
+    C1: { kind: '1차', label: 'DART 2026-03-27', title: '현대로템 사외이사 재선임 공시(접수번호 20260327800638)', url: 'https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260327800638' },
+    C2: { kind: '1차', label: 'DART 2026-03-27', title: '현대로템 정기주주총회 결과 공시(접수번호 20260327800638)', url: 'https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260327800638' },
+    C3: { kind: '1차', label: 'DART 2025-03-20', title: '신세계 사외이사 선임·재선임 공시(접수번호 20250320000727)', url: 'https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250320000727' },
+    C4: { kind: '보도', label: '이투데이 2025-03-13', title: '채규하 전 공정위 사무처장 현대백화점 사외이사 재선임 보도', url: 'https://www.etoday.co.kr/news/view/2451970' },
+
+    D1: { kind: '1차', label: '공정거래위원회 2026-11-11', title: '국고채 입찰담합 과징금 1조6,265억7,500만원·7개사 고발 보도자료', url: 'https://www.ftc.go.kr/www/selectBbsNttView.do?bordCd=3&key=12&nttSn=48212' },
+    D2: { kind: '보도', label: '연합뉴스 2026-11-11', title: '국고채 입찰담합 제재 보도', url: 'https://www.yna.co.kr/view/AKR20261111082551002' },
+    D3: { kind: '보도', label: '아시아경제 2026-11-18', title: '국고채 소송 7대 로펌 대리 구도 보도', url: 'https://view.asiae.co.kr/article/2026111710084047906' },
+    D4: { kind: '보도', label: '딜사이트 2026-11-23', title: '국고채 리니언시·김앤장 초기 대응 주도 보도', url: 'https://dealsite.co.kr/articles/173273' },
+    D5: { kind: '보도', label: '이데일리 2026-12-16', title: '리니언시 대리 로펌의 형사 수임 제안·이해충돌 논란 보도', url: 'https://marketin.edaily.co.kr/News/Read?newsId=03466966645679176' },
+    D6: { kind: '1차', label: '공정거래위원회 2026-01-21', title: '4대 시중은행 LTV 정보교환 담합 과징금 2,720억1,400만원 보도자료', url: 'https://www.ftc.go.kr/www/selectBbsNttView.do?bordCd=3&key=12&nttSn=46900' },
+    D7: { kind: '보도', label: '연합뉴스 2026-01-21', title: '시중은행 LTV 담합 제재 보도', url: 'https://www.yna.co.kr/view/AKR20260121085500002' },
+    D8: { kind: '보도', label: '법률신문 2026-03-28', title: '4대 은행 LTV 담합 행정소송 대리인 선임 보도', url: 'https://www.lawtimes.co.kr/news/articleView.html?idxno=218447' },
+    D9: { kind: '보도', label: '파이낸셜뉴스·뉴스1 2026-09-17', title: 'LTV 담합 행정소송 1차 변론 보도', url: 'https://www.fnnews.com/news/202609171740363335' },
+    D10: { kind: '보도', label: '조선비즈 2026-11-22', title: 'LTV 담합 행정소송 2차 변론·과징금 산정 쟁점 보도', url: 'https://biz.chosun.com/stock/finance/2026/11/22/MJWCSHWZWBEYRDNKOQACTFCJ6E/' },
+    D11: { kind: '1차', label: '공정거래위원회 2026-02-12', title: '설탕 3사 가격담합 과징금 4,083억 보도자료', url: 'https://www.ftc.go.kr/www/selectBbsNttView.do?bordCd=3&key=12&nttSn=47137' },
+    D12: { kind: '보도', label: '머니투데이 2026-11-09', title: '식품 담합 행정소송 1조3,108억 보도', url: 'https://www.mt.co.kr/living/2026/11/09/2026110915280076307' },
+    D13: { kind: '보도', label: '쿠키뉴스 2026-12-22', title: '식품 담합 행정소송 현황 보도', url: 'https://www.kukinews.com/article/view/kuk202612210079' },
+    D14: { kind: '보도', label: '조선비즈 2026-11-10', title: '식품 담합 행정소송·집행정지 보도', url: 'https://biz.chosun.com/distribution/food/2026/11/10/ADVZMI32MJDSVEBI5AKEXPH354/' },
+    D15: { kind: '보도', label: '블로터 2026-08-03', title: '식품 담합 소비자 집단소송(LKB평산) 보도', url: 'https://www.bloter.net/news/articleView.html?idxno=669837' },
+    D16: { kind: '보도', label: '한국경제 2026-11-17', title: '공정위 OB·로펌 관련 보도', url: 'https://www.hankyung.com/article/2026111727911' }
+  };
+
+  /* ══════════════════ 핵심 수치 ══════════════════ */
+  var STATS = [
+    { v: '43 / 43', u: '건', l: '금감원→로펌 취업심사 전원 “취업가능” (2023~2026.7)' },
+    { v: '86', u: '명', l: '공정위 퇴직자 → 10대 로펌 (2016.1~2026.8)' },
+    { v: '72.6', u: '%', l: '공정위 담합 행정소송 10대 로펌 수임률 (191/263)' },
+    { v: '12·23', u: '', l: '농협금융지주 차기 회장 후보 면접 — 이세훈 현 금감원 수석부원장' }
+  ];
+
+  /* ══════════════════ 사건 ══════════════════ */
+  var CASES = [
+    {
+      id: 'CASE-04', cats: ['finance'], catLabel: '금융·감독', when: '면접 12·23', kit: '01',
+      title: '현직 금감원 2인자, 피감기관 농협금융 회장 후보에',
+      lead: '2026-12-11 농협금융지주 임원후보추천위원회가 차기 회장 숏리스트 3인(이찬우 현 회장, 이세훈 금감원 수석부원장, 최준우 전 한국주택금융공사 사장)을 확정하고 12-23 면접을 예고했다. 이세훈은 2023-12-26 취임한 금감원 2인자(임기 2026-12-25)로 금융회사 제재를 심의하는 제재심의위원장을 겸임한다. 재임 중 금감원은 농협은행에 기관경고(2026-10-26)와 소비자보호 실태평가 “미흡”(2026-12-15)을 내렸다. 최종 후보가 되면 공직자윤리법상 퇴직 후 3년 취업심사가 최대 관문이다.',
+      facts: [
+        '<b>숏리스트·일정</b> — 농협금융지주 임원후보추천위원회가 2026-12-11 차기 회장 후보 3인(이찬우 현 회장·이세훈 금감원 수석부원장·최준우 전 한국주택금융공사 사장)을 확정. 면접은 12-23, 최종 후보는 2027-01 중순 확정 예정.',
+        '<b>이세훈 이력</b> — 1970년생·행시 36회·서울대 공법학·인디애나대 법학석사·코네티컷대 경영석사. 금융위 금융정책과장 → 금융정책국장(2019.7) → 사무처장(2021.7~2023.12) → 금감원 수석부원장(2023-12-26 임명).',
+        '<b>임기와 겸직</b> — 수석부원장 임기는 2023-12-26~2026-12-25으로 면접 당일에도 현직. 제재심의위원장을 겸임.',
+        '<b>농협은행 AML 제재 (2026-10-26)</b> — 금감원은 농협은행에 기관경고와 직원 감봉 6·견책 7·주의 2·자율처리 2건을 의결. 2025년 AML 수시검사에서 고객확인 내역 27,808건이 조직적으로 조작·허위 제출(직원 22명 관여), 2024년 정기검사에서 19,527건 수정, 제3자 고객확인 자료 누락(약 60일 지연), AML 시스템 권한 제한으로 검사방해, 고객확인 의무 1,260건 위반.',
+        '<b>소비자보호 실태평가 (2026-12-15)</b> — 32개사 중 미흡 9곳·우수 0곳. 농협은행은 당초 “보통”이었으나 ELS 불완전판매 기관제재로 한 단계 하향.',
+        '<b>2024년 지배구조 검사</b> — NH투자증권 사장 선임 과정의 농협중앙회 인사 개입 논란으로 농협금융지주·농협은행·NH투자증권에 대한 수시·정기검사를 확대(2024-03). 2022~2023년 임원후보추천위원회 형식화 등을 포함해 경영유의 3차례.',
+        '<b>현 회장 이찬우 — 같은 경로</b> — 전 금감원 수석부원장(2021.10~2022.07, 원장대행). 인사혁신처 공시상 금감원 퇴직 2022-07-24 → 한국금융연수원 전문자문교수 2022-10-13 → 수협은행 사외이사 2024-12-01 → 농협금융지주 회장 2025-02-03. 2024-12-27 내정, 2025-01-24 취업심사 승인 후 2025-02-03 취임. 2012년 이후 역대 회장 8명 중 6명이 경제관료 출신.',
+        '<b>최준우 후보</b> — 전 한국주택금융공사 사장(2021.2~2024.9), 행시 35회. 금융위 자본시장과장·중소서민금융정책관·금융소비자국장·증권선물위원회 상임위원. 현재 에프앤자산평가 대표(2024-12~). 2024-09 퇴임 후 3년이 지나지 않아 그도 취업심사 대상.',
+        '<b>취업심사 관문</b> — 공직자윤리법상 퇴직 후 3년 내 취업심사 대상 기관에 취업하려면 퇴직 전 5년 업무와의 관련성을 심사받는다. 2026-04 김미영 전 금감원 부원장은 한국신용정보원장 취업이 불승인됐다. 2026년 상반기 금감원 심사 27건 중 24건 통과·3건 제한/불승인. 부원장급 이상은 개별 부서가 아니라 금감원 전체 업무로 관련성을 판단한다.'
+      ],
+      checks: [
+        { b: '미확인', t: '<b>이찬진 금감원장의 후보 추천 관여 의혹</b> — 12-19 연합뉴스가 “금융당국 일각의 의혹”으로 보도했으나 사실 여부는 확인되지 않았다. 이 원장은 12-21 기자간담회에서 “상당히 소설 같은 말”이라며 부인하고 “절차가 끝나면 필요하면 말하겠다”고 했다.' },
+        { b: '미확인', t: '<b>“이세훈이 재임 중 농협 관련 제재심을 주재했다”는 보도</b> — 한국금융신문은 2024-12-18 제재심의위원회에 농협은행 ELS 안건이 상정됐다고 보도했지만, 위원장이 매 건 주재했는지에 대한 공식 기록은 확인하지 못했다.' },
+        { b: '미확인', t: '<b>최종 후보 확정·취업심사 통과 여부</b> — 면접은 12-23, 최종 후보는 2027-01 중순 예정이고 취업심사는 그 이후다. 결과는 아직 없다.' },
+        { b: '추정', t: '<b>취업심사 문턱</b> — 이세훈이 최종 후보가 되면 퇴직 전 5년(금감원 전체 업무 + 금융위 사무처장 업무)이 심사 범위가 돼 문턱이 높을 것이란 관측이 나온다. 결정된 내용이 아니다.' }
+      ],
+      nums: [
+        { v: '3', u: '인', l: '차기 회장 숏리스트 (이찬우·이세훈·최준우)' },
+        { v: '12·23', u: '', l: '농협금융지주 임원후보추천위원회 면접' },
+        { v: '2026-12-25', u: '', l: '이세훈 수석부원장 임기 만료' },
+        { v: '27,808', u: '건', l: '농협은행 AML 고객확인 내역 조작·허위 제출' },
+        { v: '22', u: '명', l: '위 조작에 관여한 직원' },
+        { v: '19,527', u: '건', l: '2024년 정기검사에서 수정된 고객확인 내역' },
+        { v: '1,260', u: '건', l: '고객확인 의무 위반' },
+        { v: '9 / 32', u: '곳', l: '2026년 소비자보호 실태평가 “미흡” (우수 0곳)' }
+      ],
+      tags: ['이세훈', '이찬우', '최준우', '이찬진', '김미영', '금융감독원', '금융위원회', '농협금융지주', '농협은행', 'NH투자증권', '한국주택금융공사', '한국신용정보원'],
+      alias: '금감원 금융감독원 이세훈 농협 농협금융 농협금융지주 농협은행 NH투자증권 제재심의위원장 수석부원장 기관경고 AML 자금세탁 소비자보호 실태평가 미흡 ELS 취업심사 공직자윤리위 공직자윤리법 숏리스트 회장 후보 면접 최준우 이찬우 이찬진 김미영',
+      sources: ['A1', 'A2', 'A3', 'A4', 'A5', 'A6', 'A7', 'A8', 'A9', 'A10', 'A11', 'A12', 'A13', 'A14', 'A15', 'A16', 'A17', 'A18', 'A19', 'A20', 'A21', 'A22', 'A23']
+    },
+    {
+      id: 'CASE-05', cats: ['finance'], catLabel: '금융·감독', when: '전원 “취업가능”', kit: '02',
+      title: '금감원 퇴직자 로펌 재취업 43건, 전원 “취업가능”',
+      lead: '박정현 의원이 인사혁신처에서 받은 “퇴직공직자 취업심사 현황”(2023~2026.7)에 따르면 금감원 출신 로펌 재취업 심사 43건이 전원 “취업가능” 판정을 받았다(취업승인·불승인 0건). 41건이 김앤장·세종·율촌·태평양·광장·화우 6대 로펌이고 김앤장이 14건이다. 2021~2026.8로 넓힌 한민수 의원 집계는 69건 중 68건 통과(98.6%)다. 같은 기간 전체 퇴직자 로펌 심사 통과율 73.3%, 경찰 47.7%·검찰 59.3%와 대비된다.',
+      facts: [
+        '<b>43건 전원 통과 (2023~2026.7)</b> — 금감원 출신 로펌 취업심사 43건 전원 “취업가능”(취업승인·불승인 0건). 연도별 14·7·12·10건. 41건이 6대 로펌(김앤장·세종·율촌·태평양·광장·화우)이고 김앤장 14건.',
+        '<b>5년 추이 (2021~2026.8)</b> — 69건 중 68건 통과(98.6%): 취업가능 61·취업승인 7. 불승인은 2022년 4급→태평양 1건. 로펌별 김앤장 24·광장 12·세종 9·율촌 9·태평양 6·화우 6(66건, 95.7%).',
+        '<b>다른 기관과 비교</b> — 같은 기간 전체 퇴직자 로펌 심사는 397건 중 291건(73.3%) 통과. 경찰청 47.7%, 검찰청 59.3%.',
+        '<b>2026년 최근 심사</b> — 2026-01: 금감원 2급→화우 고문, 3급→김·장 공인회계사·태평양 전문위원. 2025-12: 3급→율촌 수석전문위원. 2026-06: 2급→광장 고문. 반면 2026-10: 금감원 2급 출신 법무법인 전문위원 취업제한. 2026년 상반기 금감원 로펌 재취업 8건(전년 상반기 5건), 4월 심사는 전원 불승인(김미영 전 부원장→한국신용정보원).',
+        '<b>인사혁신처 공시에서 확인되는 실제 이동</b> — 김·장: 김영기(2025-03-01)·류찬우(2021-01-01·2025-03-01)·박권추(2024-03-01)·김도인(2024-11-01)·장진택(2025-06-01). 태평양: 이동엽 전 부원장(2020-12-01)·서정호(2024-08-26)·최광식 전 특별조사국·회계조사국장(2026-04 고문). 율촌: 이상구(2025-01-01)·서태종(2024-10-01)·장준경(2024-12-01). 화우: 김동회(2025-08-11). 세종: 박현철(2023-05-08)·김종민(2025-08-01). 대륙아주: 유광열(2025-02-01). 지평: 오창진(2021-10-01). 광장: 진웅섭 전 원장(2020-09-14).',
+        '<b>사후관리 공백</b> — 인사혁신처는 “퇴직자의 최종 근무부서와 재취업 후 구체적 담당 업무는 별도로 관리하지 않는다”고 답했다. 심사는 퇴직 전 5년 업무와 로펌 업무의 “밀접한 관련성”만 따지고, 취업 후 어떤 사건을 맡는지 확인하는 장치가 없다.',
+        '<b>현장</b> — 2026-04 기준 금감원 국장급 최소 4명이 외부 취업을 타진해 3명이 로펌으로 간 것으로 보도됐다(조선비즈 2026-12-02).'
+      ],
+      checks: [
+        { b: '미확인', t: '<b>43건 세부표</b> — 연도별·직급별·로펌별 명단은 의원실 공개 범위와 인사혁신처 공시로 확인되는 범위까지만 파악됐다. 43건 각각의 심사일·심사위원·결정 사유는 비공개여서 정보공개청구가 필요하다.' },
+        { b: '미확인', t: '<b>2026년 12월 취업심사 결과</b> — 금감원·공정위분은 아직 공개 전(11월분까지 공개).' },
+        { b: '추정', t: '<b>“로펌 주업이 규제 대응·제재 방어인데 왜 모두 통과하는가”</b> — 로펌 업무와 금감원 업무의 관련성을 좁게 해석한 결과라는 분석이 나온다. 심사 기준 해석에 대한 당국의 공식 입장은 추가 확인이 필요하다.' }
+      ],
+      nums: [
+        { v: '43 / 43', u: '건', l: '2023~2026.7 로펌행 취업심사 “취업가능”' },
+        { v: '41', u: '/ 43건', l: '6대 로펌 (김앤장 14건)' },
+        { v: '98.6', u: '%', l: '2021~2026.8 통과율 (68/69)' },
+        { v: '73.3', u: '%', l: '같은 기간 전체 퇴직자 로펌 심사 통과율 (291/397)' },
+        { v: '24', u: '건', l: '김앤장 5년 누적 (2021~2026.8)' },
+        { v: '8', u: '건', l: '2026년 상반기 금감원 로펌 재취업 (전년 동기 5건)' }
+      ],
+      tags: ['김·장 법률사무소', '법무법인 태평양', '법무법인 광장', '법무법인 세종', '법무법인 율촌', '법무법인 화우', '최광식', '진웅섭', '김미영', '박정현', '한민수', '인사혁신처', '금융감독원', '한국신용정보원'],
+      alias: '금감원 금융감독원 로펌 취업심사 공직자윤리위 인사혁신처 취업가능 취업승인 불승인 김앤장 김장 태평양 광장 세종 율촌 화우 사후관리 43건 69건 397건 최광식 진웅섭 이동엽 김영기 류찬우 박권추 김도인 장진택 서정호 장준경 이상구 서태종 김동회 김종민 박현철 유광열 오창진 김미영 박정현 한민수',
+      sources: ['B1', 'B2', 'B3', 'B4', 'B5', 'B6', 'B7', 'B8', 'B9', 'B18', 'B19', 'B20', 'A20', 'A21']
+    },
+    {
+      id: 'CASE-06', cats: ['fair', 'dart'], catLabel: '공정·담합', when: '담합 소송 72.6%', kit: '06',
+      title: '공정위 OB 86명 → 10대 로펌…담합 행정소송 72.6%가 대형 로펌 손에',
+      lead: '2016.1~2026.8 공정위 퇴직자 86명이 10대 로펌으로 옮겼고, 2021.1~2026.7 공정위 담합 행정소송 263건 중 191건(72.6%)을 10대 로펌이 수임했다. 국고채 입찰담합(과징금 1조6,265억7,500만원)·시중은행 LTV 담합(2,720억1,400만원)·설탕·밀가루·전분당 담합(1조8,269억) 소송전이 대형 로펌의 새 시장이 됐다.',
+      facts: [
+        '<b>공정위 → 10대 로펌 86명 (2016.1~2026.8)</b> — 김앤장 21·태평양 13·율촌 11·화우 10·광장 8·세종 8·지평 5·대륙아주 5·바른 4·YK 1. 2024년에는 15명 중 11명이 로펌으로 갔다.',
+        '<b>연봉 점프</b> — 이직 전후 월평균 보수는 김앤장 825만→3,059만원(3.7배), 화우 673만→2,154만원, 태평양 621만→1,823만원.',
+        '<b>담합 소송 쏠림 (2021.1~2026.7)</b> — 공정위 담합 행정소송 263건 중 191건(72.6%)을 10대 로펌이 수임: 김앤장 32·화우 30·태평양 29·세종 25·광장 18·바른 18·율촌 16·지평 14.',
+        '<b>고위직 이동 (인사혁신처 공시)</b> — 곽세붕 전 상임위원: 퇴직 2019-12-30 → 김·장 상임고문 2023-01-01. 채규하 전 사무처장: 퇴직 2020-01-30 → 태평양 고문 2023-02-01. 지철호 전 부위원장: 퇴직 2020-08-15 → 법무법인 원 2023-12-01 → 세종 고문 2025-09-08. 김재신 전 부위원장: 퇴직 2022-06-04 → 김·장 고문 2025-06-05. 신영호 전 상임위원: 퇴직 2021-08-30 → 세종 2024-09-01 → 화우 2025-09-01. 최무진: 퇴직 2022-02-17 → 광장 고문 2025-03-01. 김준하: 퇴직 2019-04-19 → 대륙아주 고문 2025-08-01.',
+        '<b>국고채 입찰담합 (2026-11-11)</b> — 15개 PD사(증권 10·은행 5) 중 7개사(미래에셋·NH투자·KB증권·키움·한국투자·IBK기업은행·한국산업은행) 중수청 고발. 2020.1~2023.6 150건 입찰 중 145건 합의. 과징금 1조6,265억7,500만원(관련매출 약 54조·기준율 4.5%·일괄 30% 감경).',
+        '<b>국고채 대리 로펌 배치</b> — 김앤장(삼성증권·신한투자증권·산업은행), 태평양(NH투자증권·IBK기업은행), 세종(KB증권·미래에셋증권·NH농협은행, 약 5,700억 규모), 광장(교보증권), 율촌(하나은행·KB국민은행·메리츠증권), 화우(키움증권·한국투자증권), 지평(대신증권). 아시아경제는 “의결서 정식 송달 전이라 계약이 최종 확정된 단계는 아니지만 사실상 소송전 돌입”이라고 보도.',
+        '<b>리니언시 이해충돌</b> — 삼성증권(1순위)·신한투자증권(2순위)이 합계 약 1,925억원 감면. 딜사이트는 김앤장이 리니언시 초기 대응을 주도했다고 보도했고, 이데일리는 2026-12-16 같은 로펌이 고발된 증권사 형사 수임을 제안한 사례를 전하며 “담합을 시인한 회사를 대리한 로펌이 같은 사건에서 무죄를 주장”하는 이해충돌 논란을 짚었다.',
+        '<b>시중은행 LTV 담합 (2026-01-21)</b> — KB국민·신한·하나·우리은행이 2022.3~2024.3 LTV를 정보 교환(736~7,500건). 과징금 2,720억1,400만원(하나 869.31·국민 697.47·신한 638.01·우리 515.35억, 관련매출 약 6조8,000억·기준율 4%). 4대 은행은 2026-03-20 서울고법에 제소, 1차 변론 2026-09-17(행정7부), 2차 11-12, 3차 2027-01-21 예정.',
+        '<b>LTV 대리 로펌</b> — 국민은행→김앤장(윤인성 23기·강상욱 24기), 우리은행→세종(최한순 27기), 신한은행→율촌(박성범 21기·윤정근 26기), 하나은행→김앤장·율촌 공동. 쟁점은 2025-11 현대제철 고철 담합 판결(과징금 산정 오류로 취소) 이후의 과징금 산정 기준.',
+        '<b>식품 담합 (설탕·밀가루·전분당)</b> — 설탕 3사(CJ제일제당 1,506.89억·삼양사 1,302.51억·대한제당 1,273.73억, 합계 4,083억; 공정위 2026-02-12; 2021.2~2025.4 8차례 합의; 관련매출 3조2,884억·기준율 15%). 밀가루 7사 6,710억(2026-05), 전분당 4사 7,476억(2026-07). 2026-09말 기준 9개사·11건·1조3,108억4,710만원이 행정소송 중. 집행정지는 삼양사·사조동아원 2026-09-17, 대한제분 2026-09-10.',
+        '<b>식품 담합 소비자 소송</b> — 소비자·중식당 측 손해배상 집단소송은 LKB평산(정태원 변호사, 전 공정위 법률자문관)이 맡았다.'
+      ],
+      checks: [
+        { b: '미확인', t: '<b>식품 담합 기업 측 행정소송 대리 로펌</b> — 공개 자료에서 확인되지 않는다. 확인되면 전관 수임 집중도를 더 검증할 수 있다.' },
+        { b: '미확인', t: '<b>국고채 소송 로펌별 수임 확정 여부</b> — 아시아경제가 “의결서 정식 송달 전이라 계약이 최종 확정된 단계는 아니다”라고 명시했다.' },
+        { b: '미확인', t: '<b>김앤장의 형사 수임 제안이 실제 계약으로 이어졌는지</b> — 이데일리 보도이며 후속 확인되지 않았다.' },
+        { b: '미확인', t: '<b>DART 사외이사 전수 현황</b> — 이 아카이브에서는 5명·8개 직위만 확인했다. 2024~2026년 사외이사 선임·재선임 공시 전수 스캔은 하지 못했다.' }
+      ],
+      nums: [
+        { v: '86', u: '명', l: '공정위 퇴직자 → 10대 로펌 (2016.1~2026.8)' },
+        { v: '72.6', u: '%', l: '담합 행정소송 10대 로펌 수임률 (191/263)' },
+        { v: '1조6,266억', u: '', l: '국고채 입찰담합 과징금 (2026-11-11)' },
+        { v: '2,720억', u: '', l: '시중은행 LTV 담합 과징금 (2026-01-21)' },
+        { v: '4,083억', u: '', l: '설탕 3사 담합 과징금 (2026-02-12)' },
+        { v: '1조3,108억', u: '', l: '식품 담합 행정소송 과징금 (2026-09말, 9개사·11건)' }
+      ],
+      tags: ['곽세붕', '채규하', '지철호', '김재신', '신영호', '최무진', '김준하', '공정거래위원회', '김·장 법률사무소', '법무법인 태평양', '법무법인 세종', '법무법인 율촌', '법무법인 화우', '법무법인 광장', '법무법인 지평', 'LKB평산', '한창민'],
+      alias: '공정위 공정거래위원회 담합 소송 로펌 국고채 LTV 설탕 밀가루 전분당 사외이사 DART 곽세붕 채규하 지철호 김재신 신영호 최무진 김준하 신영선 김성하 정태원 윤인성 강상욱 최한순 박성범 윤정근 김앤장 김장 태평양 광장 세종 율촌 화우 지평 대륙아주 바른 YK 신세계 현대로템 현대백화점 아모레퍼시픽 CJ 삼성화재 CJ올리브영 롯데웰푸드 코리아세븐 동원F&B 리니언시 이해충돌 한창민',
+      sources: ['B1', 'B10', 'B11', 'B12', 'B13', 'B14', 'B15', 'B16', 'B17', 'B21', 'C1', 'C2', 'C3', 'C4', 'D1', 'D2', 'D3', 'D4', 'D5', 'D6', 'D7', 'D8', 'D9', 'D10', 'D11', 'D12', 'D13', 'D14', 'D15', 'D16']
+    }
+  ];
+
+  /* ══════════════════ DART 사외이사 ══════════════════ */
+  var B1URL = 'https://www.mpm.go.kr/board/file/bbs_0000000000000123/413/FILE_000000100069093/b8aee6206e655b993';
+  var B21URL = 'https://www.mpm.go.kr/board/file/bbs_0000000000000123/265/FILE_000000100026638/c6a3eb7ee75bbec03';
+  var B17URL = 'https://www.kimchang.com/ko/professionals/view/jaeshin.kim';
+  var DART = [
+    { who: '곽세붕', co: '신세계', role: '사외이사', period: '2023-03-23~ · 2025-03-20 재선임', note: '전 공정위 상임위원. 인사혁신처 공시상 김·장 상임고문 2023-01-01~.', ref: 'DART 접수번호 20250320000727', url: 'https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250320000727', verified: 'DART', cats: ['dart', 'fair'] },
+    { who: '곽세붕', co: '현대로템', role: '사외이사·감사위원', period: '2023-03-20~ · 2026-03-27 재선임', note: '2026-03-27 재선임 공시 주요경력에 김·장 고문 기재. 전 공정위 상임위원.', ref: 'DART 접수번호 20260327800638', url: 'https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260327800638', verified: 'DART', cats: ['dart', 'fair'] },
+    { who: '채규하', co: '현대백화점', role: '사외이사', period: '2023-03-28~ · 2025-03 재선임', note: '전 공정위 사무처장·태평양 고문. DART 원문 별도 확인 권장.', ref: '인사혁신처 2026 공시(B1) · 이투데이 2025-03-13(C4)', url: 'https://www.etoday.co.kr/news/view/2451970', verified: '외부', cats: ['dart', 'fair'] },
+    { who: '채규하', co: '아모레퍼시픽그룹', role: '사외이사', period: '2023-03-17~', note: '전 공정위 사무처장·태평양 고문. DART 원문 별도 확인 권장.', ref: '인사혁신처 2026년도 취업이력 공시(B1)', url: B1URL, verified: '외부', cats: ['dart', 'fair'] },
+    { who: '김재신', co: 'CJ㈜·삼성화재', role: '독립이사', period: '2026.3~', note: '전 공정위 부위원장·김·장 고문. 김앤장 프로필 기준, DART 원문 별도 확인 필요.', ref: '김·장 프로필(B17)', url: B17URL, verified: '외부', cats: ['dart', 'fair'] },
+    { who: '김재신', co: 'CJ올리브영', role: '준법과상생위원회 외부위원', period: '2025.9~', note: '전 공정위 부위원장·김·장 고문. 김앤장 프로필 기준, DART 원문 별도 확인 필요.', ref: '김·장 프로필(B17)', url: B17URL, verified: '외부', cats: ['dart', 'fair'] },
+    { who: '신영선', co: '롯데웰푸드', role: '사외이사', period: '2024-03-21~', note: '전 공정위 위원장급 정무직·율촌 상임고문. 인사혁신처 공시 기준.', ref: '인사혁신처 2026년도 취업이력 공시(B1)', url: B1URL, verified: '외부', cats: ['dart', 'fair'] },
+    { who: '김성하', co: '코리아세븐·동원F&B', role: '사외이사', period: '2022-03~', note: '전 공정위 고위공무원·지평 고문. 인사혁신처 2023년도 공시 기준.', ref: '인사혁신처 2023년도 취업이력 공시(B21)', url: B21URL, verified: '외부', cats: ['dart', 'fair'] }
+  ];
+
+  /* ══════════════════ 인물 ══════════════════ */
+  var PEOPLE = [
+    { name: '이세훈', cats: ['finance'], sub: '금감원 수석부원장·제재심의위원장 → 농협금융지주 회장 후보', note: '1970년생·행시 36회. 금융위 금융정책국장(2019.7)·사무처장(2021.7) → 금감원 수석부원장 2023-12-26(임기 ~2026-12-25). 12-23 농협금융 회장 면접.', refs: 'A5 A6 A1 A2', aliases: ['금감원 수석부원장', '제재심의위원장'] },
+    { name: '이찬우', cats: ['finance'], sub: '농협금융지주 회장 · 전 금감원 수석부원장', note: '금감원 퇴직 2022-07-24 → 한국금융연수원 전문자문교수 2022-10-13 → 수협은행 사외이사 2024-12-01 → 농협금융지주 회장 2025-02-03.', refs: 'B1 A15 A16 A17', aliases: ['농협금융 회장', '원장대행'] },
+    { name: '최준우', cats: ['finance'], sub: '전 한국주택금융공사 사장 · 現 에프앤자산평가 대표', note: '행시 35회. 금융위 자본시장과장·중소서민금융정책관·금융소비자국장·증권선물위원회 상임위원. 주금공 사장 2021.2~2024.9, 2024-12~ 에프앤자산평가 대표.', refs: 'A18 A19', aliases: ['주금공', '에프앤자산평가'] },
+    { name: '이찬진', cats: ['finance'], sub: '금감원장', note: '후보 추천 관여 의혹을 12-21 기자간담회에서 부인(“상당히 소설 같은 말”). 미확인 사안.', refs: 'A2 A22 A23', aliases: [] },
+    { name: '김미영', cats: ['finance'], sub: '전 금감원 부원장 → 한국신용정보원장(불승인)', note: '2026-04 공직자윤리위 취업 불승인. 2026년 상반기 금감원 심사 27건 중 제한·불승인 3건.', refs: 'A20 A21 B9', aliases: ['한국신용정보원'] },
+    { name: '진웅섭', cats: ['finance'], sub: '전 금감원장 → 법무법인 광장 고문', note: '퇴직 2017-09-06 → 광장 고문 2020-09-14.', refs: 'B1', aliases: [] },
+    { name: '이동엽', cats: ['finance'], sub: '전 금감원 부원장 → 법무법인 태평양 고문', note: '2020-12-01.', refs: 'B1', aliases: [] },
+    { name: '김영기', cats: ['finance'], sub: '금감원 → 김·장 법률사무소 고문', note: '2025-03-01. 전 금융보안원장·KB국민은행 상임감사위원.', refs: 'B1', aliases: [] },
+    { name: '류찬우', cats: ['finance'], sub: '금감원 → 김·장 법률사무소 고문', note: '2021-01-01 · 2025-03-01.', refs: 'B1', aliases: [] },
+    { name: '박권추', cats: ['finance'], sub: '금감원 → 김·장 법률사무소 고문', note: '2024-03-01.', refs: 'B1', aliases: [] },
+    { name: '김도인', cats: ['finance'], sub: '금감원 → 김·장 법률사무소 고문', note: '2024-11-01.', refs: 'B1', aliases: [] },
+    { name: '장진택', cats: ['finance'], sub: '금감원 → 김·장 법률사무소 고문', note: '2025-06-01.', refs: 'B1', aliases: [] },
+    { name: '서정호', cats: ['finance'], sub: '금감원 → 법무법인 태평양 고문', note: '2024-08-26.', refs: 'B1', aliases: [] },
+    { name: '장준경', cats: ['finance'], sub: '금감원 → 법무법인 율촌 고문', note: '2024-12-01.', refs: 'B1', aliases: [] },
+    { name: '이상구', cats: ['finance'], sub: '금감원 → 법무법인 율촌 상임고문', note: '2025-01-01.', refs: 'B1', aliases: [] },
+    { name: '서태종', cats: ['finance'], sub: '금감원 → 법무법인 율촌 비상임고문', note: '2024-10-01.', refs: 'B1', aliases: [] },
+    { name: '김동회', cats: ['finance'], sub: '금감원 → 법무법인 화우 고문', note: '2025-08-11.', refs: 'B1', aliases: [] },
+    { name: '김종민', cats: ['finance'], sub: '금감원 → 법무법인 세종 고문', note: '2025-08-01.', refs: 'B1', aliases: [] },
+    { name: '박현철', cats: ['finance'], sub: '금감원 → 법무법인 세종 고문', note: '2023-05-08.', refs: 'B1', aliases: [] },
+    { name: '유광열', cats: ['finance'], sub: '금감원 → 법무법인 대륙아주 고문', note: '2025-02-01.', refs: 'B1', aliases: [] },
+    { name: '오창진', cats: ['finance'], sub: '금감원 → 법무법인 지평 고문', note: '2021-10-01.', refs: 'B1', aliases: [] },
+    { name: '최광식', cats: ['finance'], sub: '전 금감원 특별조사국·회계조사국장 → 태평양 고문', note: '2026-04 합류. 금감원 1995~2023 재직.', refs: 'B18 B19', aliases: [] },
+
+    { name: '곽세붕', cats: ['fair', 'dart'], sub: '전 공정위 상임위원 → 김·장 상임고문 · 신세계·현대로템 사외이사', note: '퇴직 2019-12-30 → 김·장 고문 2023-01-01. DART 공시 주요경력에 김·장 고문 기재.', refs: 'B1 C1 C2 C3', aliases: ['신세계', '현대로템'] },
+    { name: '채규하', cats: ['fair', 'dart'], sub: '전 공정위 사무처장 → 태평양 고문 · 현대백화점·아모레퍼시픽그룹 사외이사', note: '퇴직 2020-01-30 → 태평양 2023-02-01. 공정위 30년 경력.', refs: 'B1 B14 C4', aliases: ['현대백화점', '아모레퍼시픽'] },
+    { name: '지철호', cats: ['fair'], sub: '전 공정위 부위원장 → 세종 고문', note: '퇴직 2020-08-15 → 법무법인 원 2023-12-01 → 세종 2025-09-08.', refs: 'B1 B15 B16', aliases: ['법무법인 원'] },
+    { name: '김재신', cats: ['fair', 'dart'], sub: '전 공정위 부위원장 → 김·장 고문', note: '퇴직 2022-06-04 → 김·장 2025-06-05. CJ㈜·삼성화재 독립이사(2026.3~), CJ올리브영 외부위원(2025.9~).', refs: 'B1 B17', aliases: ['CJ', '삼성화재', 'CJ올리브영'] },
+    { name: '신영호', cats: ['fair'], sub: '전 공정위 상임위원 → 화우 고문', note: '퇴직 2021-08-30 → 세종 2024-09-01 → 화우 2025-09-01.', refs: 'B1', aliases: [] },
+    { name: '최무진', cats: ['fair'], sub: '전 공정위 고위공무원 → 광장 고문', note: '퇴직 2022-02-17 → 광장 2025-03-01.', refs: 'B1', aliases: [] },
+    { name: '김준하', cats: ['fair'], sub: '전 공정위 고위공무원 → 대륙아주 고문', note: '퇴직 2019-04-19 → 대륙아주 2025-08-01.', refs: 'B1', aliases: [] },
+    { name: '신영선', cats: ['fair', 'dart'], sub: '전 공정위 위원장급 정무직 → 율촌 상임고문 · 롯데웰푸드 사외이사', note: '퇴직 2018-01-19 → 율촌 2021-09-23 → 롯데웰푸드 사외이사 2024-03-21.', refs: 'B1', aliases: ['롯데웰푸드'] },
+    { name: '김성하', cats: ['fair', 'dart'], sub: '전 공정위 고위공무원 → 지평 고문 · 코리아세븐·동원F&B 사외이사', note: '퇴직 2018-01-23 → 지평 2021-01-25 → 코리아세븐 사외이사 2022-03-23.', refs: 'B21', aliases: ['코리아세븐', '동원F&B'] },
+    { name: '정태원', cats: ['fair'], sub: 'LKB평산 변호사 · 전 공정위 법률자문관', note: '식품 담합 소비자·중식당 손해배상 집단소송 대리.', refs: 'D15', aliases: ['LKB평산'] },
+    { name: '윤인성', cats: ['fair'], sub: '김·장 변호사(사법연수원 23기) · LTV 담합 국민은행 대리', note: '4대 은행 LTV 담합 행정소송 대리인.', refs: 'D8', aliases: [] },
+    { name: '강상욱', cats: ['fair'], sub: '김·장 변호사(사법연수원 24기) · LTV 담합 국민은행 대리', note: '4대 은행 LTV 담합 행정소송 대리인.', refs: 'D8', aliases: [] },
+    { name: '최한순', cats: ['fair'], sub: '세종 변호사(사법연수원 27기) · LTV 담합 우리은행 대리', note: '4대 은행 LTV 담합 행정소송 대리인.', refs: 'D8', aliases: [] },
+    { name: '박성범', cats: ['fair'], sub: '율촌 변호사(사법연수원 21기) · LTV 담합 신한은행 대리', note: '4대 은행 LTV 담합 행정소송 대리인.', refs: 'D8', aliases: [] },
+    { name: '윤정근', cats: ['fair'], sub: '율촌 변호사(사법연수원 26기) · LTV 담합 신한은행 대리', note: '4대 은행 LTV 담합 행정소송 대리인.', refs: 'D8', aliases: [] },
+
+    { name: '박정현', cats: ['finance'], sub: '국회의원 · 금감원→로펌 43건 공개(인사혁신처 자료)', note: '2023~2026.7 금감원 출신 로펌 재취업 취업심사 현황 공개.', refs: 'B2 B3', aliases: [] },
+    { name: '한민수', cats: ['finance'], sub: '국회의원 · 금감원→로펌 69건(2021~2026.8) 공개', note: '금감원 출신 로펌 취업심사 69건 중 68건 통과(98.6%).', refs: 'B5', aliases: [] },
+    { name: '한창민', cats: ['fair'], sub: '국회의원 · 공정위→10대 로펌 86명 공개', note: '2016.1~2026.8 공정위 퇴직자 10대 로펌 이동 현황 공개.', refs: 'B10 B11 B13', aliases: [] }
+  ];
+
+  /* ══════════════════ 로펌 ══════════════════ */
+  var FIRMS = [
+    { name: '김·장 법률사무소', cats: ['finance', 'fair'], sub: '국내 최대 로펌', note: '금감원→로펌 43건 중 14건(2023~2026.7)·5년 24건. 공정위 퇴직자 86명 중 21명. 담합 소송 32건. 국고채 삼성증권·신한투자증권·산업은행, LTV 국민은행·하나은행 공동. 리니언시 초기 대응 주도 보도·형사 수임 제안 논란.', refs: 'B1 B2 B5 B10 B13 B17 D3 D4 D5 D8', aliases: ['김앤장', '김&장', '김장', 'Kim & Chang'] },
+    { name: '법무법인 태평양', cats: ['finance', 'fair'], sub: 'BKL', note: '금감원 5년 6건. 공정위 86명 중 13명. 담합 소송 29건. 국고채 NH투자증권·IBK기업은행. 채규하·이동엽·서정호·최광식.', refs: 'B1 B5 B10 B13 B14 B18 B19 D3', aliases: ['태평양', 'BKL'] },
+    { name: '법무법인 광장', cats: ['finance', 'fair'], sub: 'Lee & Ko', note: '금감원 5년 12건. 공정위 86명 중 8명. 담합 소송 18건. 국고채 교보증권. 진웅섭 전 원장·최무진 고문.', refs: 'B1 B5 B10 B13 D3', aliases: ['광장', 'Lee & Ko'] },
+    { name: '법무법인 세종', cats: ['finance', 'fair'], sub: 'Shin & Kim', note: '금감원 43건 포함·5년 9건. 공정위 86명 중 8명. 담합 소송 25건. 국고채 KB증권·미래에셋증권·NH농협은행(약 5,700억), LTV 우리은행. 지철호·신영호·김종민·박현철·최한순.', refs: 'B1 B2 B5 B10 B13 B15 B16 D3 D8', aliases: ['세종', 'Shin & Kim'] },
+    { name: '법무법인 율촌', cats: ['finance', 'fair'], sub: 'Yulchon', note: '금감원 5년 9건. 공정위 86명 중 11명. 담합 소송 16건. 국고채 하나은행·KB국민은행·메리츠증권, LTV 신한은행·하나은행 공동. 신영선·장준경·이상구·서태종·박성범·윤정근.', refs: 'B1 B5 B10 B13 D3 D8', aliases: ['율촌', 'Yulchon'] },
+    { name: '법무법인 화우', cats: ['finance', 'fair'], sub: 'Yoon & Yang', note: '금감원 5년 6건. 공정위 86명 중 10명. 담합 소송 30건. 국고채 키움증권·한국투자증권. 신영호·김동회.', refs: 'B1 B5 B10 B13 D3', aliases: ['화우', 'Yoon & Yang'] },
+    { name: '법무법인 지평', cats: ['finance', 'fair'], sub: 'Jipyong', note: '공정위 86명 중 5명. 담합 소송 14건. 국고채 대신증권. 오창진·김성하.', refs: 'B1 B10 B13 B21 D3', aliases: ['지평', 'Jipyong'] },
+    { name: '법무법인 대륙아주', cats: ['finance', 'fair'], sub: '', note: '공정위 86명 중 5명. 유광열·김준하 고문.', refs: 'B1 B10', aliases: ['대륙아주'] },
+    { name: '법무법인 바른', cats: ['fair'], sub: '', note: '공정위 86명 중 4명. 담합 소송 18건.', refs: 'B10 B13', aliases: ['바른'] },
+    { name: '법무법인 YK', cats: ['fair'], sub: '', note: '공정위 86명 중 1명.', refs: 'B10', aliases: ['YK', '와이케이'] },
+    { name: '법무법인 원', cats: ['fair'], sub: '', note: '지철호 전 부위원장 고문(2023-12-01~2025-09).', refs: 'B1 B16', aliases: ['법무법인 원'] },
+    { name: 'LKB평산', cats: ['fair'], sub: '법무법인', note: '정태원 변호사(전 공정위 법률자문관). 식품 담합 소비자·중식당 손해배상 집단소송 대리.', refs: 'D15', aliases: ['엘케이비평산', '평산'] }
+  ];
+
+  /* ══════════════════ 기관 ══════════════════ */
+  var ORGS = [
+    { name: '금융감독원', cats: ['finance'], sub: '금융회사 검사·제재·취업심사 대상 기관', note: '수석부원장이 제재심의위원장 겸임. 2026-10-26 농협은행 기관경고, 2026-12-15 소비자보호 실태평가 “미흡”.', refs: 'A5 A7 A10', aliases: ['금감원', 'FSS'] },
+    { name: '금융위원회', cats: ['finance'], sub: '금융정책·감독 총괄', note: '이세훈 전 사무처장(2021.7~2023.12) → 금감원 수석부원장. 2023-12-26 임명 보도자료에 이력서 첨부.', refs: 'A5 A6', aliases: ['금융위', 'FSC'] },
+    { name: '공정거래위원회', cats: ['fair'], sub: '담합 규제·과징금', note: '2016.1~2026.8 퇴직자 86명이 10대 로펌으로. 담합 행정소송 263건 중 191건(72.6%)을 10대 로펌이 수임.', refs: 'B10 B13 D1 D6 D11', aliases: ['공정위', 'FTC'] },
+    { name: '인사혁신처', cats: ['finance', 'fair'], sub: '정부공직자윤리위원회 — 퇴직공직자 취업심사·공시', note: '“재취업 후 구체적 담당 업무는 별도로 관리하지 않는다” 답변. 2026년도 취업이력 공시 PDF 원문 보유.', refs: 'B1 B6 B7 B21', aliases: ['정부공직자윤리위원회', '공직자윤리위', '공윤위', 'mpm'] },
+    { name: '농협금융지주', cats: ['finance'], sub: '농협은행·NH투자증권 지주회사', note: '임원후보추천위원회가 2026-12-11 차기 회장 숏리스트 3인 확정, 12-23 면접, 2027-01 중순 최종 후보 예정.', refs: 'A1 A2 A3 A15 A16', aliases: ['농협금융', 'NH농협금융지주'] },
+    { name: '농협은행', cats: ['finance', 'fair'], sub: '시중은행', note: '기관경고(2026-10-26: AML 고객확인 27,808건 조작·허위 제출, 검사방해), 소비자보호 실태평가 “미흡”(2026-12-15). 국고채 담합 피심인(세종).', refs: 'A7 A8 A9 A10 A11 A12 D3', aliases: ['NH농협은행'] },
+    { name: '농협중앙회', cats: ['finance'], sub: '농협 지주·은행·증권의 대주주', note: '2024년 NH투자증권 사장 선임 인사 개입 논란으로 금감원 지배구조 검사 확대.', refs: 'A12 A13', aliases: ['농협'] },
+    { name: 'NH투자증권', cats: ['finance', 'fair'], sub: '증권사', note: '2024년 지배구조 검사 대상. 국고채 담합 피심인·중수청 고발(태평양 대리).', refs: 'A12 A13 D1 D3', aliases: ['NH투자'] },
+    { name: '한국주택금융공사', cats: ['finance'], sub: '공적 금융기관', note: '최준우 후보가 전 사장(2021.2~2024.9)으로 재직.', refs: 'A18', aliases: ['주금공', 'HF'] },
+    { name: '한국신용정보원', cats: ['finance'], sub: '신용정보 집중기관', note: '2026-04 김미영 전 금감원 부원장의 원장 취업 불승인.', refs: 'A20 A21', aliases: ['신정원'] },
+    { name: '한국금융연수원', cats: ['finance'], sub: '금융교육기관', note: '이찬우 전 수석부원장 전문자문교수(2022-10-13).', refs: 'B1', aliases: [] },
+    { name: '수협은행', cats: ['finance'], sub: '은행', note: '이찬우 사외이사(2024-12-01).', refs: 'B1', aliases: [] },
+    { name: '에프앤자산평가', cats: ['finance'], sub: '자산평가·경영평가 법인', note: '최준우 후보 대표(2024-12~).', refs: 'A18', aliases: ['Fn자산평가'] },
+    { name: 'KB국민은행', cats: ['fair'], sub: '시중은행', note: 'LTV 담합 과징금 697.47억(김앤장 대리). 국고채 담합 피심인(율촌).', refs: 'D3 D6 D7 D8', aliases: ['국민은행'] },
+    { name: '신한은행', cats: ['fair'], sub: '시중은행', note: 'LTV 담합 과징금 638.01억(율촌 대리).', refs: 'D6 D7 D8', aliases: [] },
+    { name: '하나은행', cats: ['fair'], sub: '시중은행', note: 'LTV 담합 과징금 869.31억(김앤장·율촌 공동 대리). 국고채 담합 피심인(율촌).', refs: 'D3 D6 D7 D8', aliases: [] },
+    { name: '우리은행', cats: ['fair'], sub: '시중은행', note: 'LTV 담합 과징금 515.35억(세종 대리).', refs: 'D6 D7 D8', aliases: [] },
+    { name: '한국산업은행', cats: ['fair'], sub: '정책금융기관', note: '국고채 담합 피심인·중수청 고발(김앤장 대리).', refs: 'D1 D3', aliases: ['산업은행', 'KDB'] },
+    { name: 'IBK기업은행', cats: ['fair'], sub: '중소기업은행', note: '국고채 담합 피심인·중수청 고발(태평양 대리).', refs: 'D1 D3', aliases: ['기업은행'] },
+    { name: 'KB증권', cats: ['fair'], sub: '증권사', note: '국고채 담합 피심인·중수청 고발(세종 대리).', refs: 'D1 D3', aliases: [] },
+    { name: '미래에셋증권', cats: ['fair'], sub: '증권사', note: '국고채 담합 피심인·중수청 고발(세종 대리).', refs: 'D1 D3', aliases: ['미래에셋'] },
+    { name: '삼성증권', cats: ['fair'], sub: '증권사', note: '국고채 담합 피심인, 리니언시 1순위(김앤장 대리). 신한투자증권과 합계 약 1,925억 감면.', refs: 'D1 D3 D4 D5', aliases: [] },
+    { name: '신한투자증권', cats: ['fair'], sub: '증권사', note: '국고채 담합 피심인, 리니언시 2순위(김앤장 대리).', refs: 'D1 D3 D4', aliases: [] },
+    { name: '키움증권', cats: ['fair'], sub: '증권사', note: '국고채 담합 피심인·중수청 고발(화우 대리).', refs: 'D1 D3', aliases: [] },
+    { name: '한국투자증권', cats: ['fair'], sub: '증권사', note: '국고채 담합 피심인·중수청 고발(화우 대리).', refs: 'D1 D3', aliases: [] },
+    { name: '교보증권', cats: ['fair'], sub: '증권사', note: '국고채 담합 피심인(광장 대리).', refs: 'D1 D3', aliases: [] },
+    { name: '메리츠증권', cats: ['fair'], sub: '증권사', note: '국고채 담합 피심인(율촌 대리).', refs: 'D1 D3', aliases: [] },
+    { name: '대신증권', cats: ['fair'], sub: '증권사', note: '국고채 담합 피심인(지평 대리).', refs: 'D1 D3', aliases: [] },
+    { name: 'CJ제일제당', cats: ['fair'], sub: '식품', note: '설탕 담합 과징금 1,506.89억(3사 합계 4,083억) · 공정위 2026-02-12.', refs: 'D11 D12', aliases: [] },
+    { name: '삼양사', cats: ['fair'], sub: '식품', note: '설탕 담합 과징금 1,302.51억. 집행정지 2026-09-17.', refs: 'D11 D12 D14', aliases: [] },
+    { name: '대한제당', cats: ['fair'], sub: '식품', note: '설탕 담합 과징금 1,273.73억.', refs: 'D11 D12', aliases: [] },
+    { name: '사조동아원', cats: ['fair'], sub: '식품', note: '식품 담합 행정소송 집행정지 2026-09-17.', refs: 'D14', aliases: [] },
+    { name: '대한제분', cats: ['fair'], sub: '밀가루', note: '밀가루 담합 행정소송 집행정지 2026-09-10.', refs: 'D14', aliases: [] },
+    { name: '신세계', cats: ['dart'], sub: '유통', note: '곽세붕 사외이사(2023-03-23~, 2025-03-20 재선임). DART 접수 20250320000727.', refs: 'C3 B1', aliases: [] },
+    { name: '현대로템', cats: ['dart'], sub: '방산·철도차량', note: '곽세붕 사외이사·감사위원(2023-03-20~, 2026-03-27 재선임). DART 접수 20260327800638.', refs: 'C1 C2 B1', aliases: [] },
+    { name: '현대백화점', cats: ['dart'], sub: '유통', note: '채규하 사외이사(2023-03-28~, 2025-03 재선임). DART 원문 별도 확인 필요.', refs: 'B1 C4', aliases: [] },
+    { name: '아모레퍼시픽그룹', cats: ['dart'], sub: '화장품', note: '채규하 사외이사(2023-03-17~). DART 원문 별도 확인 필요.', refs: 'B1', aliases: ['아모레퍼시픽'] },
+    { name: 'CJ㈜', cats: ['dart'], sub: '지주회사', note: '김재신 독립이사(2026.3~). 김앤장 프로필 기준, DART 원문 별도 확인 필요.', refs: 'B17', aliases: ['CJ'] },
+    { name: '삼성화재', cats: ['dart'], sub: '손해보험', note: '김재신 독립이사(2026.3~). 김앤장 프로필 기준, DART 원문 별도 확인 필요.', refs: 'B17', aliases: [] },
+    { name: 'CJ올리브영', cats: ['dart'], sub: '뷰티 리테일', note: '김재신 준법과상생위원회 외부위원(2025.9~). 김앤장 프로필 기준.', refs: 'B17', aliases: ['올리브영'] },
+    { name: '롯데웰푸드', cats: ['dart'], sub: '식품', note: '신영선 사외이사(2024-03-21). 전 공정위 위원장급 정무직·율촌 상임고문.', refs: 'B1', aliases: [] },
+    { name: '코리아세븐', cats: ['dart'], sub: '편의점', note: '김성하 사외이사(2022-03-23). 전 공정위 고위공무원·지평 고문.', refs: 'B21', aliases: [] },
+    { name: '동원F&B', cats: ['dart'], sub: '식품', note: '김성하 사외이사(2022-03~). mpm 2023 공시 기준.', refs: 'B21', aliases: ['동원에프앤비'] },
+    { name: '서울고등법원 행정7부', cats: ['fair'], sub: '법원', note: 'LTV 담합 행정소송 1차 변론 2026-09-17, 3차 2027-01-21 예정.', refs: 'D9 D10', aliases: ['서울고법'] }
+  ];
+
+  /* ══════════════════ 정보공개청구 키트 ══════════════════ */
+  var KITS = [
+    {
+      id: 'kit-01', to: '금융감독원', cats: ['finance'],
+      title: '[정보공개청구] 이세훈 금감원 수석부원장의 농협금융지주·농협은행·NH투자증권 관련 직무배제·기피 조치 기록 요청',
+      why: 'CASE-04 · 재임 중 피감기관 제재·검사에 관여했는지 확인 — 금융감독원 정보공개청구',
+      body: [
+        '금융감독원이 2024년 1월 1일부터 2026년 12월 22일까지 농협금융지주, 농협은행, NH투자증권에 대해 실시한 검사·제재·심의와 관련하여, 이세훈 수석부원장(제재심의위원장 겸임)에게 적용된 이해충돌 방지 조치 내역을 아래와 같이 공개하여 주시기 바랍니다.',
+        '',
+        '1. 위 기간 중 위 3개 기관과 관련된 제재심의위원회·검사·분쟁조정 등의 안건에서 이세훈 수석부원장이 기피 신청·회피·직무배제된 사실이 있는지, 있다면 그 일시·안건명·사유',
+        '2. 이세훈 수석부원장이 제재심의위원장으로서 주재한 위 3개 기관 관련 제재심의위원회의 개최 일시, 안건명, 주재자(위원장 또는 위원장 대행) 성명',
+        '3. 2026년 10월 26일 농협은행 기관경고 의결 및 2026년 12월 15일 금융소비자보호 실태평가 농협은행 “미흡” 등급 결정에 이세훈 수석부원장이 참여·결재·보고받은 기록(문서명, 결재일, 보고 경로)',
+        '4. 2026년 12월 11일 농협금융지주 차기 회장 후보 숏리스트 선정 전후로 이세훈 수석부원장이 금감원 내부에 접촉·협의 사실을 보고·신고한 기록 또는 이해충돌 여부를 확인한 기록',
+        '5. 금감원 임직원 행동강령 등 이해충돌 방지 규정 가운데, 퇴직 예정 임원이 피감기관의 경영진 후보가 되는 경우 적용되는 조항과 절차',
+        '',
+        '※ 위 정보는 2026년 12월 22일까지 공개된 보도·공시로 확인 가능한 사실만을 바탕으로 작성한 청구 예시입니다. 비공개 또는 부분 공개로 결정하는 경우 그 사유와 해당 조항을 구체적으로 통지하여 주시기 바랍니다.'
+      ].join('\n')
+    },
+    {
+      id: 'kit-02', to: '인사혁신처 (정부공직자윤리위원회)', cats: ['finance'],
+      title: '[정보공개청구] 2023년~2026년 7월 금감원 출신 로펌 재취업 취업심사 43건의 세부 현황·결정 사유 요청',
+      why: 'CASE-05 · 43건 전원 “취업가능”의 직급별·로펌별 내역과 결정 사유 확인 — 인사혁신처 정보공개청구',
+      body: [
+        '정부공직자윤리위원회가 2023년 1월 1일부터 2026년 7월 31일까지 심사·의결한 금융감독원 퇴직자(퇴직 당시 직급 구분 없음)의 법무법인·법률사무소 취업심사 43건에 대해 아래 내역을 공개하여 주시기 바랍니다.',
+        '',
+        '1. 건별 퇴직연도, 퇴직 당시 소속 부서·직급(보직), 취업 기관(로펌)명, 취업 직위, 심사(의결) 연도, 심사 결과(취업가능·취업승인·제한·불승인) — 이미 공시된 범위에 준함',
+        '2. 각 건을 “취업가능”으로 판정한 결정 사유와, 퇴직 전 5년 업무와 취업 예정 업무의 “밀접한 관련성”을 판단한 근거',
+        '3. 취업승인 신청이 있었던 건의 신청 사유·승인 조건, 제한 또는 불승인 결정이 있었던 건의 사유',
+        '4. 2023년 1월 1일 이후 금감원 출신 취업심사 전체 건수와 그중 취업가능·취업승인·제한·불승인별 건수(연도별)',
+        '5. 위 43건의 재취업자에 대해 취업 후 사후 점검·실태 확인을 한 기록(있다면 방법·결과·횟수)',
+        '',
+        '※ 주민등록번호·연락처·주소 등 불필요한 개인정보는 제외하고 공개하여 주시기 바랍니다. 위 정보는 2026년 12월 22일까지 공개된 보도·공시로 확인 가능한 사실만을 바탕으로 작성한 청구 예시입니다. 비공개 또는 부분 공개로 결정하는 경우 그 사유와 해당 조항을 구체적으로 통지하여 주시기 바랍니다.'
+      ].join('\n')
+    },
+    {
+      id: 'kit-03', to: '인사혁신처 (정부공직자윤리위원회)', cats: ['fair'],
+      title: '[정보공개청구] 2016년~2026년 8월 공정거래위원회 퇴직자 10대 로펌 취업 86명의 세부 현황·사후관리 실태 요청',
+      why: 'CASE-06 · 86명의 연도별·직급별·로펌별 내역과 사후관리 여부 확인 — 인사혁신처 정보공개청구',
+      body: [
+        '정부공직자윤리위원회가 2016년 1월 1일부터 2026년 8월 31일까지 심사·의결한 공정거래위원회 퇴직자의 10대 로펌(김·장, 태평양, 율촌, 화우, 광장, 세종, 지평, 대륙아주, 바른, YK) 취업심사 86명에 대해 아래 내역을 공개하여 주시기 바랍니다.',
+        '',
+        '1. 연도별·퇴직 당시 직급별·로펌별 인원과 심사 결과(취업가능·취업승인·제한·불승인) — 이미 공시된 범위에 준함',
+        '2. 86명 중 “취업가능” 판정을 받은 이들의 퇴직 전 5년 업무와 취업 예정 업무의 관련성 판단 근거',
+        '3. 86명 중 퇴직 후 3년이 지나지 않아 취업심사 대상이 된 건과 3년 경과 후 취업한 건의 구분, 3년 경과 후 취업에 대한 관리·확인 절차',
+        '4. 재취업 후 담당 사건·업무에 대한 사후 점검 또는 실태 확인 기록 일체(있다면 그 방법과 결과)',
+        '5. 공정거래위원회 퇴직자의 로펌 취업심사에서 “취업승인” 또는 “제한·불승인” 결정을 받은 최근 5년간의 사례와 사유',
+        '',
+        '※ 주민등록번호·연락처·주소 등 불필요한 개인정보는 제외하고 공개하여 주시기 바랍니다. 위 정보는 2026년 12월 22일까지 공개된 보도·공시로 확인 가능한 사실만을 바탕으로 작성한 청구 예시입니다. 비공개 또는 부분 공개로 결정하는 경우 그 사유와 해당 조항을 구체적으로 통지하여 주시기 바랍니다.'
+      ].join('\n')
+    },
+    {
+      id: 'kit-04', to: '금융감독원', cats: ['finance'],
+      title: '[정보공개청구] 농협금융지주 차기 회장 후보 숏리스트 관련 금감원의 이해충돌 확인·보고 기록 및 지배구조 검사 자료 요청',
+      why: 'CASE-04 · 현직 수석부원장이 후보에 오른 경위와 감독당국의 대응 확인 — 금융감독원 정보공개청구',
+      body: [
+        '금융감독원이 2024년 1월 1일부터 2026년 12월 22일까지 농협금융지주·농협은행·NH투자증권의 지배구조와 관련해 생산·접수·보고한 기록 가운데 아래 사항을 공개하여 주시기 바랍니다.',
+        '',
+        '1. 2026년 11월 1일부터 12월 22일까지 농협금융지주 차기 회장 후보(이찬우·이세훈·최준우) 숏리스트와 관련해 금감원이 생산·접수하거나 내부 보고한 문서 목록(문서명, 일자)',
+        '2. 같은 기간 이세훈 수석부원장이 금감원 내부에 접촉·협의·이해충돌 사실을 보고·신고한 기록 또는 금감원이 그에게 취한 조치',
+        '3. 2024년 농협금융지주·농협은행·NH투자증권 지배구조 검사에서 임원후보추천위원회 운영과 관련해 지적한 사항(경영유의·주의 등)과 그 후 개선 여부를 확인한 자료',
+        '4. 금감원이 농협금융지주에 임원 후보 추천·검증 절차와 관련해 요청하거나 회신받은 자료',
+        '5. 금감원의 지배구조·임원 자격 관련 내부 지침 중, 퇴직한 임원 또는 퇴직이 임박한 임원이 피감기관 경영진 후보가 될 때 적용되는 이해충돌 관련 조항',
+        '',
+        '※ 위 정보는 2026년 12월 22일까지 공개된 보도·공시로 확인 가능한 사실만을 바탕으로 작성한 청구 예시입니다. 비공개 또는 부분 공개로 결정하는 경우 그 사유와 해당 조항을 구체적으로 통지하여 주시기 바랍니다.'
+      ].join('\n')
+    },
+    {
+      id: 'kit-05', to: '금융감독원', cats: ['finance'],
+      title: '[정보공개청구] 2026년 금융소비자보호 실태평가 농협은행 “미흡” 등급 하향의 근거 자료 요청',
+      why: 'CASE-04 · 후보 면접 직전 공표된 “미흡” 등급의 산정 근거 확인 — 금융감독원 정보공개청구',
+      body: [
+        '금융감독원이 2026년 12월 15일 발표한 2026년 금융소비자보호 실태평가에서 농협은행이 “미흡” 등급을 받은 것과 관련하여 아래 자료를 공개하여 주시기 바랍니다.',
+        '',
+        '1. 농협은행에 대한 실태평가 항목별 점수·등급과 감점 사유',
+        '2. 농협은행이 당초 “보통”에서 “미흡”으로 한 단계 하향된 근거, ELS 불완전판매 기관제재와의 연계 기준',
+        '3. 2026년 실태평가 결과보고서와 평가위원회 회의록(공개 가능 범위)',
+        '4. 2026년 평가 대상 32개사의 등급 분포와 “우수” 0곳의 사유, 직전 연도 대비 등급 변동 현황',
+        '',
+        '※ 위 정보는 2026년 12월 22일까지 공개된 보도·공시로 확인 가능한 사실만을 바탕으로 작성한 청구 예시입니다. 비공개 또는 부분 공개로 결정하는 경우 그 사유와 해당 조항을 구체적으로 통지하여 주시기 바랍니다.'
+      ].join('\n')
+    },
+    {
+      id: 'kit-06', to: '공정거래위원회', cats: ['fair'],
+      title: '[정보공개청구] 국고채·LTV 담합 사건의 의결서 송달 현황, 피심인 대리 로펌 선임 내역 및 리니언시 이해충돌 방지 조치 요청',
+      why: 'CASE-06 · 담합 소송전의 로펌 배치와 이해충돌 확인 — 공정거래위원회 정보공개청구',
+      body: [
+        '공정거래위원회가 2026년 의결한 국고채 입찰담합 사건(2026년 11월 11일 의결)과 시중은행 LTV 정보교환 담합 사건(2026년 1월 21일 의결)에 대해 아래 자료를 공개하여 주시기 바랍니다.',
+        '',
+        '1. 두 사건의 피심인별 대리인(법무법인·변호사) 선임 신고 내역과 선임 일자',
+        '2. 국고채 사건 의결서의 피심인별 송달일과 행정소송 제기 현황(제기 여부, 법원, 사건번호 — 확인 가능한 범위)',
+        '3. 국고채 사건의 자진신고(리니언시) 신고인·조사협력자 관련 기록 가운데, 담당 조사관·심의관과 대리인(로펌) 간 접촉 또는 이해충돌 방지 조치를 확인한 문서(공개 가능 범위)',
+        '4. 2021년 1월 1일부터 2026년 7월 31일까지 공정위 담합 행정소송 263건의 피심인 측 소송대리인(법무법인) 선임 내역 — 법원 제출 소송대리인 신고서 기준',
+        '5. 위 기간 공정위 외부인 접촉 신고 내역 가운데 10대 로펌 소속 변호사·고문의 접촉 건수와 조치 결과(연도별)',
+        '',
+        '※ 위 정보는 2026년 12월 22일까지 공개된 보도·공시로 확인 가능한 사실만을 바탕으로 작성한 청구 예시입니다. 비공개 또는 부분 공개로 결정하는 경우 그 사유와 해당 조항을 구체적으로 통지하여 주시기 바랍니다.'
+      ].join('\n')
+    },
+    {
+      id: 'kit-07', to: '인사혁신처 (정부공직자윤리위원회)', cats: ['finance'],
+      title: '[정보공개청구] 2026년 4월 금감원 전 부원장(한국신용정보원장) 취업 불승인 결정 사유 및 같은 해 금감원 출신 제한·불승인 3건의 사유 요청',
+      why: 'CASE-04 · 취업심사 문턱을 비교할 선례 확인 — 인사혁신처 정보공개청구',
+      body: [
+        '정부공직자윤리위원회가 2026년 4월 취업 불승인 결정을 한 금감원 전 부원장(한국신용정보원장 취업 건)과 관련하여 아래 자료를 공개하여 주시기 바랍니다.',
+        '',
+        '1. 해당 건의 취업 불승인 결정 통지서에 기재된 사유 전문',
+        '2. 해당 건을 심사한 취업심사위원회의 회의록(공개 가능 범위)과 심사에 참여한 위원 수·구성',
+        '3. 해당 건에서 신청인이 제출한 퇴직 전 5년 업무와 취업 예정 업무의 관련성 소명 자료',
+        '4. 2026년 1월 1일부터 6월 30일까지 금감원 출신 취업심사 27건 가운데 제한·불승인된 3건의 결정 사유와 심사 결과 구분',
+        '5. 2026년 10월 금감원 2급 출신의 법무법인 전문위원 취업이 제한된 건의 결정 사유와, 같은 해 로펌 취업이 “취업가능”으로 판정된 건들과의 기준 차이',
+        '',
+        '※ 개인정보는 이미 공시된 범위에 준하여 공개하여 주시기 바랍니다. 위 정보는 2026년 12월 22일까지 공개된 보도·공시로 확인 가능한 사실만을 바탕으로 작성한 청구 예시입니다. 비공개 또는 부분 공개로 결정하는 경우 그 사유와 해당 조항을 구체적으로 통지하여 주시기 바랍니다.'
+      ].join('\n')
+    }
+  ];
+
+  var CATALOG = [['all', '전체'], ['finance', '금융·감독'], ['fair', '공정·담합'], ['dart', 'DART 사외이사']];
+  var CATNAME = { finance: '금융·감독', fair: '공정·담합', dart: 'DART 사외이사' };
+  var KIT_MAP = {};
+  var state = { q: '', cat: 'all' };
+
+  function esc(s) {
+    return String(s === undefined || s === null ? '' : s)
+      .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+  }
+  function stripTags(s) { return String(s).replace(/<[^>]*>/g, ''); }
+  function norm(s) { return String(s || '').toLowerCase().replace(/[\s\u00b7\u2022&,\-\/\(\)\.]+/g, ''); }
+  function dotHtml(cat) { return '<span class="dot ' + cat + '" aria-hidden="true"></span>'; }
+  function catOk(cats, cat) { return cat === 'all' || cats.indexOf(cat) >= 0; }
+  function matchHay(hay, q) {
+    if (!q) return true;
+    var terms = String(q).toLowerCase().split(/\s+/).filter(function (t) { return t.length > 0; });
+    if (!terms.length) return true;
+    var h = String(hay).toLowerCase();
+    var hn = norm(hay);
+    for (var i = 0; i < terms.length; i++) {
+      var t = terms[i];
+      var tn = norm(t);
+      if (h.indexOf(t) < 0 && (tn === '' || hn.indexOf(tn) < 0)) return false;
+    }
+    return true;
+  }
+  function hl(text, q) {
+    text = String(text === undefined || text === null ? '' : text);
+    var terms = String(q || '').trim().split(/\s+/).filter(function (t) { return t.length > 0; })
+      .sort(function (a, b) { return b.length - a.length; });
+    if (!terms.length) return esc(text);
+    var pattern = terms.map(function (t) { return t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'); }).join('|');
+    var re;
+    try { re = new RegExp('(' + pattern + ')', 'gi'); } catch (e) { return esc(text); }
+    var parts = text.split(re);
+    var out = '';
+    for (var i = 0; i < parts.length; i++) {
+      out += (i % 2 === 1) ? '<mark>' + esc(parts[i]) + '</mark>' : esc(parts[i]);
+    }
+    return out;
+  }
+  function toggle(el, show) { if (el) el.hidden = !show; }
+
+  /* ══════════════════ 검색용 텍스트 만들기 ══════════════════ */
+  function buildHay() {
+    CASES.forEach(function (c) {
+      c.hay = stripTags([
+        c.id, c.catLabel, c.title, c.lead,
+        c.facts.join(' '),
+        c.checks.map(function (x) { return x.t; }).join(' '),
+        c.nums.map(function (n) { return n.v + ' ' + n.u + ' ' + n.l; }).join(' '),
+        c.tags.join(' '), c.alias || '',
+        c.sources.map(function (id) {
+          var s = SOURCES[id];
+          return s ? id + ' ' + s.label + ' ' + s.title + ' ' + s.url : id;
+        }).join(' ')
+      ].join(' '));
+    });
+    DART.forEach(function (d) {
+      d.hay = stripTags([d.who, d.co, d.role, d.period, d.note, d.ref, 'DART 사외이사'].join(' '));
+    });
+    [PEOPLE, ORGS, FIRMS].forEach(function (arr) {
+      arr.forEach(function (e) {
+        e.hay = stripTags([e.name, e.sub, e.note, (e.aliases || []).join(' '), e.refs].join(' '));
+      });
+    });
+    KITS.forEach(function (k) {
+      KIT_MAP[k.id] = k;
+      k.hay = stripTags([k.id, k.to, k.title, k.why, k.body].join(' '));
+    });
+  }
+
+  /* ══════════════════ 렌더링 ══════════════════ */
+  function renderStats() {
+    document.getElementById('stats').innerHTML = STATS.map(function (s) {
+      return '<div class="stat"><div class="sv">' + esc(s.v) + (s.u ? '<small>' + esc(s.u) + '</small>' : '') + '</div><div class="sl">' + esc(s.l) + '</div></div>';
+    }).join('');
+  }
+
+  function buildChips() {
+    document.getElementById('chips').innerHTML = CATALOG.map(function (c) {
+      var dot = c[0] === 'all' ? '' : dotHtml(c[0]);
+      return '<button type="button" class="chip" data-cat="' + c[0] + '" aria-pressed="false">' + dot + esc(c[1]) + '</button>';
+    }).join('');
+  }
+
+  function syncChips() {
+    var cs = document.querySelectorAll('#chips .chip');
+    for (var i = 0; i < cs.length; i++) {
+      var on = cs[i].getAttribute('data-cat') === state.cat;
+      cs[i].classList.toggle('on', on);
+      cs[i].setAttribute('aria-pressed', on ? 'true' : 'false');
+    }
+  }
+
+  function srcItem(id) {
+    var s = SOURCES[id];
+    if (!s) return '';
+    var tag = s.kind === '1차' ? '<span class="stag one">1차</span>' : '<span class="stag press">보도</span>';
+    return '<li class="src">' + tag + '<span class="sid">' + esc(id) + '</span><a href="' + esc(s.url) + '" target="_blank" rel="noopener">' + esc(s.label) + ' — ' + esc(s.title) + '</a></li>';
+  }
+
+  function renderCase(c) {
+    var primary = c.sources.filter(function (id) { return SOURCES[id] && SOURCES[id].kind === '1차'; });
+    var press = c.sources.filter(function (id) { return SOURCES[id] && SOURCES[id].kind !== '1차'; });
+    var factsHtml = c.facts.map(function (t) {
+      return '<div class="fi"><span class="badge fact">사실</span><p>' + t + '</p></div>';
+    }).join('');
+    var checksHtml = c.checks.map(function (x) {
+      var cls = x.b === '미확인' ? 'unv' : 'est';
+      return '<div class="fi"><span class="badge ' + cls + '">' + esc(x.b) + '</span><p>' + x.t + '</p></div>';
+    }).join('');
+    var numsHtml = c.nums.map(function (n) {
+      return '<div class="num"><span class="nv">' + esc(n.v) + (n.u ? '<small>' + esc(n.u) + '</small>' : '') + '</span><span class="nl">' + esc(n.l) + '</span></div>';
+    }).join('');
+    var tagsHtml = c.tags.map(function (t) {
+      return '<button type="button" class="ent-chip" data-q="' + esc(t) + '">' + esc(t) + '</button>';
+    }).join('');
+    return '<article class="case" id="' + esc(c.id.toLowerCase()) + '">'
+      + '<div class="case-top">'
+      +   '<span class="code">' + esc(c.id) + '</span>'
+      +   '<span class="catlab">' + dotHtml(c.cats[0]) + esc(CATNAME[c.cats[0]]) + '</span>'
+      +   '<span class="when">' + esc(c.when) + '</span>'
+      + '</div>'
+      + '<h3>' + hl(c.title, state.q) + '</h3>'
+      + '<p class="lead">' + c.lead + '</p>'
+      + '<div class="case-grid">'
+      +   '<div class="facts"><p class="blk-lab">확인된 1차 사실 ' + c.facts.length + '건</p>' + factsHtml + '</div>'
+      +   '<div class="case-side">'
+      +     '<div class="note"><p class="blk-lab">미확인 · 추정 ' + c.checks.length + '건</p>' + checksHtml + '</div>'
+      +     '<div class="nums" aria-label="숫자로 보기">' + numsHtml + '</div>'
+      +     '<div class="srcblock">'
+      +       '<p class="blk-lab">1차 원문 ' + primary.length + '건</p>'
+      +       '<ul class="srcs">' + primary.map(srcItem).join('') + '</ul>'
+      +       '<details class="more-src"><summary><span>보도·참고 자료 ' + press.length + '건 보기</span><svg class="glyph chev" aria-hidden="true"><use href="#glyph-chevron-down"></use></svg></summary>'
+      +         '<ul class="srcs">' + press.map(srcItem).join('') + '</ul>'
+      +       '</details>'
+      +     '</div>'
+      +   '</div>'
+      + '</div>'
+      + '<div class="case-tags"><span class="taglab">관련</span>' + tagsHtml
+      +   '<button type="button" class="ent-chip go" data-kitjump="' + esc(c.kit) + '">정보공개청구서 보기 ↓</button>'
+      + '</div>'
+      + '</article>';
+  }
+
+  function renderDart(d) {
+    var isDart = d.verified === 'DART';
+    var tag = isDart ? '<span class="stag one">DART 원문</span>' : '<span class="stag press">공시 외 확인</span>';
+    var ref = d.url
+      ? '<a href="' + esc(d.url) + '" target="_blank" rel="noopener">' + esc(d.ref) + '</a>'
+      : '<span>' + esc(d.ref) + '</span>';
+    return '<div class="dart-row">'
+      + '<div class="dh"><b>' + hl(d.who, state.q) + '</b><span class="co">' + hl(d.co, state.q) + '</span><span class="role">' + esc(d.role) + '</span></div>'
+      + '<p class="dp">' + esc(d.period) + '</p>'
+      + '<p class="dn">' + esc(d.note) + '</p>'
+      + '<p class="dr">' + tag + ref + '</p>'
+      + '</div>';
+  }
+
+  function renderEnt(e) {
+    var dots = e.cats.filter(function (c) { return c !== 'all'; }).map(dotHtml).join('');
+    return '<button type="button" class="ent" data-q="' + esc(e.name) + '">'
+      + '<span class="eh"><span class="edots">' + dots + '</span><b>' + hl(e.name, state.q) + '</b>'
+      + (e.refs ? '<span class="efs">' + esc(e.refs) + '</span>' : '') + '</span>'
+      + '<span class="er">' + hl(e.sub || '', state.q) + '</span>'
+      + (e.note ? '<span class="en">' + hl(e.note, state.q) + '</span>' : '')
+      + '</button>';
+  }
+
+  function renderKit(k) {
+    return '<article class="card kit" id="' + esc(k.id) + '">'
+      + '<div class="kit-top"><span class="kit-id">' + esc(k.id.toUpperCase()) + '</span><span class="kit-to">→ ' + esc(k.to) + '</span></div>'
+      + '<h3 class="kit-title">' + hl(k.title, state.q) + '</h3>'
+      + '<p class="why">' + esc(k.why) + '</p>'
+      + '<details class="kit-body"><summary><span>청구 내용 보기</span><svg class="glyph chev" aria-hidden="true"><use href="#glyph-chevron-down"></use></svg></summary>'
+      +   '<pre class="kit-text" id="kit-text-' + esc(k.id) + '">' + esc(k.body) + '</pre>'
+      + '</details>'
+      + '<div class="kit-actions">'
+      +   '<button type="button" class="btn key" data-copy="' + esc(k.id) + '" data-part="all">제목+내용 복사</button>'
+      +   '<button type="button" class="btn" data-copy="' + esc(k.id) + '" data-part="title">제목만</button>'
+      +   '<button type="button" class="btn" data-copy="' + esc(k.id) + '" data-part="body">내용만</button>'
+      + '</div>'
+      + '</article>';
+  }
+
+  function renderAll() {
+    var q = state.q.trim();
+    var cat = state.cat;
+    var fc = CASES.filter(function (c) { return catOk(c.cats, cat) && matchHay(c.hay, q); });
+    var fd = DART.filter(function (d) { return catOk(d.cats, cat) && matchHay(d.hay, q); });
+    var fp = PEOPLE.filter(function (p) { return catOk(p.cats, cat) && matchHay(p.hay, q); });
+    var fo = ORGS.filter(function (o) { return catOk(o.cats, cat) && matchHay(o.hay, q); });
+    var ff = FIRMS.filter(function (f) { return catOk(f.cats, cat) && matchHay(f.hay, q); });
+    var fk = KITS.filter(function (k) { return catOk(k.cats, cat) && matchHay(k.hay, q); });
+
+    document.getElementById('caseList').innerHTML = fc.map(renderCase).join('');
+    document.getElementById('dartList').innerHTML = fd.map(renderDart).join('');
+    document.getElementById('list-person').innerHTML = fp.map(renderEnt).join('');
+    document.getElementById('list-org').innerHTML = fo.map(renderEnt).join('');
+    document.getElementById('list-firm').innerHTML = ff.map(renderEnt).join('');
+    document.getElementById('kitList').innerHTML = fk.map(renderKit).join('');
+
+    document.getElementById('cnt-person').textContent = fp.length + '명';
+    document.getElementById('cnt-org').textContent = fo.length + '곳';
+    document.getElementById('cnt-firm').textContent = ff.length + '곳';
+
+    toggle(document.getElementById('sec-cases'), fc.length > 0);
+    toggle(document.getElementById('sec-dart'), fd.length > 0);
+    toggle(document.getElementById('sec-directory'), (fp.length + fo.length + ff.length) > 0);
+    toggle(document.getElementById('grp-person'), fp.length > 0);
+    toggle(document.getElementById('grp-firm'), ff.length > 0);
+    toggle(document.getElementById('grp-org'), fo.length > 0);
+    toggle(document.getElementById('sec-kits'), fk.length > 0);
+
+    var total = fc.length + fd.length + fp.length + fo.length + ff.length + fk.length;
+    var filtered = (q !== '' || cat !== 'all');
+    toggle(document.getElementById('globalEmpty'), filtered && total === 0);
+    var rl = document.getElementById('resultLine');
+    if (filtered) {
+      rl.textContent = '검색 결과 — 사건 ' + fc.length + ' · 인물 ' + fp.length + ' · 기관 ' + fo.length + ' · 로펌 ' + ff.length + ' · DART ' + fd.length + ' · 청구 키트 ' + fk.length + '건';
+    } else {
+      rl.textContent = '사건 ' + fc.length + '건 · 인물 ' + fp.length + '명 · 기관 ' + fo.length + '곳 · 로펌 ' + ff.length + '곳 · DART 공시 ' + fd.length + '건 · 정보공개청구 키트 ' + fk.length + '개';
+    }
+    document.getElementById('qclear').hidden = state.q.length === 0;
+    syncChips();
+  }
+
+  /* ══════════════════ 복사 ══════════════════ */
+  var toastTimer = null;
+  function showToast(msg) {
+    var t = document.getElementById('toast');
+    t.textContent = msg;
+    t.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { t.classList.remove('show'); }, 2200);
+  }
+
+  function selectNodeText(el) {
+    if (!el) return;
+    try {
+      var range = document.createRange();
+      range.selectNodeContents(el);
+      var sel = window.getSelection();
+      sel.removeAllRanges();
+      if (sel.addRange) sel.addRange(range);
+    } catch (e) {}
+  }
+
+  function legacyCopy(text) {
+    try {
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.setAttribute('readonly', '');
+      ta.setAttribute('aria-hidden', 'true');
+      ta.style.position = 'fixed';
+      ta.style.top = '0';
+      ta.style.left = '0';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.focus();
+      ta.select();
+      try { ta.setSelectionRange(0, text.length); } catch (e) {}
+      var ok = false;
+      try { ok = document.execCommand('copy'); } catch (e2) {}
+      document.body.removeChild(ta);
+      return ok;
+    } catch (e) {
+      return false;
+    }
+  }
+
+  function copyText(text, cb) {
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      try {
+        navigator.clipboard.writeText(text).then(
+          function () { cb(true); },
+          function () { cb(legacyCopy(text)); }
+        );
+        return;
+      } catch (e) {}
+    }
+    cb(legacyCopy(text));
+  }
+
+  function handleCopy(btn) {
+    var kitId = btn.getAttribute('data-copy');
+    var part = btn.getAttribute('data-part');
+    var kit = KIT_MAP[kitId];
+    if (!kit) return;
+    var text = part === 'title' ? kit.title : part === 'body' ? kit.body : (kit.title + '\n\n' + kit.body);
+    copyText(text, function (ok) {
+      if (!ok) {
+        var kitEl = document.getElementById(kitId);
+        var pre = document.getElementById('kit-text-' + kitId);
+        if (kitEl) {
+          var det = kitEl.querySelector('details.kit-body');
+          if (det && part !== 'title') det.open = true;
+        }
+        if (part === 'title') selectNodeText(kitEl ? kitEl.querySelector('.kit-title') : null);
+        else selectNodeText(pre);
+        showToast('자동 복사가 막혀 본문을 선택했습니다. 길게 눌러 복사하세요.');
+        return;
+      }
+      showToast(part === 'title' ? '제목이 복사되었습니다.'
+        : part === 'body' ? '청구 내용이 복사되었습니다.'
+        : '제목과 내용이 복사되었습니다 · open.go.kr에 붙여넣으세요.');
+      var old = btn.getAttribute('data-label') || btn.textContent;
+      btn.setAttribute('data-label', old);
+      btn.classList.add('done');
+      btn.textContent = '복사됨';
+      clearTimeout(btn._copyTimer);
+      btn._copyTimer = setTimeout(function () {
+        btn.classList.remove('done');
+        btn.textContent = old;
+      }, 1600);
+    });
+  }
+
+  /* ══════════════════ 이벤트 ══════════════════ */
+  var qInput = document.getElementById('q');
+
+  qInput.addEventListener('input', function () {
+    state.q = qInput.value;
+    renderAll();
+  });
+
+  document.getElementById('qclear').addEventListener('click', function () {
+    qInput.value = '';
+    state.q = '';
+    renderAll();
+    qInput.focus();
+  });
+
+  document.getElementById('chips').addEventListener('click', function (e) {
+    var b = e.target.closest('.chip');
+    if (!b) return;
+    state.cat = b.getAttribute('data-cat');
+    renderAll();
+  });
+
+  document.getElementById('resetAll').addEventListener('click', function () {
+    state.q = '';
+    state.cat = 'all';
+    qInput.value = '';
+    renderAll();
+  });
+
+  document.getElementById('main').addEventListener('click', function (e) {
+    var sb = e.target.closest('button[data-q]');
+    if (sb) {
+      var val = sb.getAttribute('data-q');
+      state.q = val;
+      state.cat = 'all';
+      qInput.value = val;
+      renderAll();
+      try { window.scrollTo({ top: 0, behavior: 'smooth' }); } catch (err) { window.scrollTo(0, 0); }
+      return;
+    }
+    var kj = e.target.closest('[data-kitjump]');
+    if (kj) {
+      var n = kj.getAttribute('data-kitjump');
+      var el = document.getElementById('kit-' + n);
+      if (!el || el.offsetParent === null) {
+        state.q = '';
+        state.cat = 'all';
+        qInput.value = '';
+        renderAll();
+        el = document.getElementById('kit-' + n);
+      }
+      if (el) {
+        try { el.scrollIntoView({ behavior: 'smooth', block: 'center' }); } catch (err) { el.scrollIntoView(); }
+        el.classList.add('flash');
+        setTimeout(function () { el.classList.remove('flash'); }, 1600);
+      }
+      return;
+    }
+    var cp = e.target.closest('[data-copy]');
+    if (cp) {
+      handleCopy(cp);
+      return;
+    }
+  });
+
+  /* ══════════════════ 시작 ══════════════════ */
+  buildHay();
+  buildChips();
+  renderStats();
+  renderAll();
+})();
+</script>
+</body>
+</html>
