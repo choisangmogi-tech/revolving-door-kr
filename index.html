@@ -13,7 +13,7 @@
      · 치환 방법은 같은 폴더 DEPLOY.md 「3. 주소 확정 후」 참고.
      · 본문·스크립트·데이터는 미니앱 원본(rotary-door-archive/index.html)과 동일합니다.
      ═══════════════════════════════════════════════════════════════════ -->
-<meta name="description" content="금감원·공정위 퇴직자가 대형 로펌·피감기관으로 향하는 ‘전관 회전문’을 공개된 1차 자료만으로 대조한 탐사 아카이브. 이세훈 금감원 수석부원장의 농협금융 회장 후보 내정(2026-12-23 보도)·2027-01-29 공직자윤리위 취업심사 예고(2026-12-25 보도), 2026 하반기 공윤위 취업심사 ‘취업제한 후 취업승인’ 5건, DART로 확인한 2026 사외이사 7건(로펌 고문 겸직 5건), 금감원→로펌 43건 전원 ‘취업가능’, 공정위 86명→10대 로펌·담합 소송 72.6%. 1차 원문·정보공개청구 키트 7건 포함.">
+<meta name="description" content="금감원·공정위 퇴직자가 대형 로펌·피감기관으로 향하는 ‘전관 회전문’을 공개된 1차 자료만으로 대조한 탐사 리포트. 대문에서 3D 회전문(퇴직→취업제한→취업승인→출근)을 직접 돌려 보고, 30초 요약(공정위 86명·담합 소송 72.6%·금감원→로펌 43/43·제한 후 승인 5건·이세훈 2027-01-29 취업심사 예고)과 CASE-04~08 사건 리포트, 1차 원문 107건, 정보공개청구 키트 7건을 확인할 수 있다.">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 <meta name="author" content="전관 회전문 아카이브">
 <meta name="keywords" content="전관 회전문,전관예우,금융감독원,금감원,공정거래위원회,공정위,로펌 재취업,취업심사,취업제한,취업승인,제한후승인,공직자윤리위원회,인사혁신처,이세훈,농협금융지주,농협금융 회장,이찬우,최준우,기관경고,AML,자금세탁방지,소비자보호 실태평가,김앤장,태평양,세종,율촌,화우,광장,국고채 담합,LTV 담합,DART,사외이사,로펌 고문,최남호,고승범,최종구,김재신,정보공개청구">
@@ -25,7 +25,7 @@
 <meta property="og:site_name" content="전관 회전문 아카이브">
 <meta property="og:locale" content="ko_KR">
 <meta property="og:title" content="전관 회전문 아카이브 — 금감원·공정위 퇴직자에서 대형 로펌·피감기관으로">
-<meta property="og:description" content="공개된 1차 자료만으로 날짜·제재·금액·임기를 대조한 탐사 보도·공공 데이터 아카이브. 사건 5건 · 1차 원문 107건 · 정보공개청구 키트 7건, 인물·기관·로펌·금액 교차 검색.">
+<meta property="og:description" content="3D 회전문 체험과 30초 요약으로 읽는 탐사 리포트 + 1차 자료 아카이브. 사건 5건(CASE-04~08) · 1차 원문 107건 · 인포그래픽 도식 · 정보공개청구 키트 7건.">
 <meta property="og:url" content="https://choisangmogi-tech.github.io/revolving-door-kr/">
 <meta property="og:image" content="https://choisangmogi-tech.github.io/revolving-door-kr/og-image.png">
 <meta property="og:image:type" content="image/png">
@@ -36,7 +36,7 @@
 <!-- X(트위터)·기타 카드 -->
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="전관 회전문 아카이브 — 금감원·공정위 퇴직자에서 대형 로펌·피감기관으로">
-<meta name="twitter:description" content="공개된 1차 자료만으로 날짜·제재·금액·임기를 대조한 탐사 보도·공공 데이터 아카이브. 사건 5건 · 1차 원문 107건 · 정보공개청구 키트 7건.">
+<meta name="twitter:description" content="3D 회전문 체험과 30초 요약으로 읽는 탐사 리포트 + 1차 자료 아카이브. 사건 5건 · 1차 원문 107건 · 인포그래픽 도식 · 정보공개청구 키트 7건.">
 <meta name="twitter:image" content="https://choisangmogi-tech.github.io/revolving-door-kr/og-image.png">
 
 <meta name="theme-color" content="#F2F3F5" media="(prefers-color-scheme: light)">
@@ -380,6 +380,383 @@ details.kit-body > summary::-webkit-details-marker { display: none; }
 }
 .toast.show { opacity: 1; transform: translate(-50%, 0); }
 
+
+
+/* ══ 리포트형 개편: 30초 요약 ══ */
+.mast .kicker { margin: 0; font-size: 12.5px; font-weight: 800; letter-spacing: .01em; color: var(--quiet); }
+.sec-kicker { margin: 0; font-size: 12px; font-weight: 800; letter-spacing: .02em; color: var(--quiet); }
+.rep-card { display: flex; flex-direction: column; gap: 16px; }
+.rep-lead { margin: 0; font-size: 16.5px; line-height: 1.82; }
+.rep-lead b { font-weight: 700; }
+.rep-nums { display: grid; grid-template-columns: minmax(0, 1fr); gap: 10px; }
+.rep-num {
+  display: grid; grid-template-columns: 98px minmax(0, 1fr);
+  grid-template-areas: "v l" "v n"; column-gap: 14px; row-gap: 3px; align-items: start;
+  background: var(--fill); border-radius: 14px; padding: 13px 14px;
+  text-decoration: none; color: var(--text); min-width: 0;
+  transition: transform 120ms ease-out, background 140ms ease-out;
+}
+.rep-num:active { transform: scale(.99); }
+.rep-num .rv { grid-area: v; font-size: 21px; font-weight: 800; letter-spacing: -0.03em; line-height: 1.15; }
+.rep-num .rv small { font-size: 11.5px; font-weight: 600; color: var(--quiet); margin-left: 2px; letter-spacing: 0; }
+.rep-num .rl { grid-area: l; font-size: 14.5px; font-weight: 700; line-height: 1.5; }
+.rep-num .rn { grid-area: n; font-size: 13px; line-height: 1.6; color: var(--quiet); }
+.rep-guide { display: flex; flex-direction: column; border-top: 1px solid var(--rule); padding-top: 14px; }
+.rep-guide ol { margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 8px; font-size: 14.5px; line-height: 1.7; }
+.rep-guide li b { font-weight: 700; }
+.rep-fine { margin: 0; font-size: 13px; line-height: 1.65; color: var(--quiet); }
+@media (min-width: 640px) {
+  .rep-nums { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .rep-num:first-child { grid-column: 1 / -1; }
+}
+
+/* ══ 리포트형 개편: 사건 카드 ══ */
+.case-deck { margin: 0; font-size: 16.5px; line-height: 1.7; font-weight: 600; }
+.case-narr { display: flex; flex-direction: column; min-width: 0; }
+.case-narr .blk-lab { margin-bottom: 4px; }
+.case-lead { margin: 0; font-size: 16px; line-height: 1.82; }
+.case-lead b { font-weight: 700; }
+.case-fig { margin: 2px 0 0; display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+.fig-btn { position: relative; display: block; width: 100%; padding: 0; border: 1px solid var(--rule); border-radius: 16px; overflow: hidden; background: var(--fill); cursor: zoom-in; }
+.fig-btn img { display: block; width: 100%; height: auto; }
+.fig-zoom { position: absolute; right: 10px; bottom: 10px; padding: 8px 12px; border-radius: 999px; background: rgba(10, 12, 16, .84); color: #fff; font-size: 12px; font-weight: 700; line-height: 1; }
+.case-fig figcaption { margin: 0; font-size: 13px; line-height: 1.65; color: var(--quiet); }
+.case-fig figcaption b { color: var(--text); font-weight: 700; }
+.fig-credit { display: block; margin-top: 3px; font-size: 12px; line-height: 1.6; color: var(--faint); }
+
+/* 인포그래픽 크게 보기(라이트박스) */
+.lb { position: fixed; inset: 0; z-index: 120; background: rgba(7, 9, 13, .95); display: flex; flex-direction: column; }
+.lb-bar { flex: none; display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: calc(10px + env(safe-area-inset-top)) 14px 10px; color: #F2F4F7; }
+.lb-title { font-size: 13px; font-weight: 700; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.lb-close { flex: none; min-height: 44px; padding: 0 16px; border: 0; border-radius: 999px; background: #F2F4F7; color: #111214; font-size: 13px; font-weight: 800; }
+.lb-scroll { flex: 1 1 auto; min-height: 0; overflow: auto; -webkit-overflow-scrolling: touch; padding: 4px 12px calc(24px + env(safe-area-inset-bottom)); }
+.lb-scroll img { display: block; width: 100%; max-width: 1080px; height: auto; margin: 0 auto; border-radius: 12px; }
+body.lb-open { overflow: hidden; }
+
+/* ══ 대문 3D 회전문: 레이아웃 (door/index.html의 3D 회전문을 메인에 통합) ══ */
+.door3d { border-radius: 26px; padding: 20px 16px 18px; display: flex; flex-direction: column; gap: 14px; min-width: 0; max-width: 100%; }
+.door3d .d3-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; flex-wrap: wrap; min-width: 0; }
+.door3d .d3-titleblk { min-width: 0; flex: 1 1 240px; }
+.door3d .d3-head h2 { margin: 3px 0 0; font-family: "Black Han Sans", "Pretendard", "Noto Sans CJK KR", sans-serif; font-weight: 400; font-size: 24px; line-height: 1.2; letter-spacing: -.01em; color: #FFF3D0; text-wrap: balance; }
+.door3d .sec-kicker { color: var(--brass); }
+.door3d .d3-sub { margin: 5px 0 0; font-size: 12.5px; line-height: 1.65; color: var(--quiet); max-width: 64ch; }
+.door3d .d3-full { flex: none; display: inline-flex; align-items: center; min-height: 40px; padding: 0 13px; border-radius: 999px; border: 1px solid var(--line); background: rgba(246, 227, 174, .06); color: var(--brass-hi); font-size: 12px; font-weight: 700; text-decoration: none; white-space: nowrap; }
+.door3d .d3-full:hover { background: rgba(246, 227, 174, .14); }
+.door3d .d3-top { display: flex; align-items: center; gap: 8px; min-width: 0; }
+.door3d .d3-chips { margin-top: 0; flex: 1 1 auto; min-width: 0; }
+.door3d .bar { align-items: center; }
+.door3d .bar .bar-hint { flex: 1 1 auto; text-align: right; }
+@media (max-width: 420px) {
+  .door3d .bar .bar-hint { flex: 1 1 100%; text-align: left; }
+}
+.door3d .d3-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 14px; min-width: 0; }
+.door3d .d3-stage { min-width: 0; }
+.door3d .d3-side { min-width: 0; display: flex; flex-direction: column; }
+.door3d .d3-side .readout { padding-top: 0; }
+.door3d .scene:focus-visible { outline: 2px solid var(--brass-hi); outline-offset: -2px; }
+
+/* ══ 대문 3D 회전문: door/index.html의 3D 회전문 CSS를 .door3d 아래로 스코프 ══ */
+.door3d {
+  color-scheme: dark;
+  --ground: #07110F;
+  --ground-2: #10231F;
+  --card: #0F211D;
+  --fill: rgba(255, 255, 255, .065);
+  --text: #F4EFE1;
+  --quiet: #A9BCB4;
+  --faint: #859890;
+  --brass: #D9B86C;
+  --brass-hi: #F6E3AE;
+  --brass-lo: #8C6B2E;
+  --amber: #F0B24A;
+  --line: rgba(246, 227, 174, .18);
+  --ring: rgba(246, 227, 174, .6);
+}
+.door3d {
+  background:
+    radial-gradient(130% 70% at 50% -8%, #1E3D36 0%, #102420 36%, #07110F 74%) no-repeat,
+    var(--ground); color: var(--text); font-family: "Pretendard", "Noto Sans CJK KR", system-ui, -apple-system, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif; font-variant-numeric: tabular-nums; word-break: keep-all; overflow-wrap: break-word; line-height: 1.45; -webkit-font-smoothing: antialiased;
+}
+.door3d button { font: inherit; color: inherit; }
+.door3d a { color: inherit; }
+.door3d :where(button, a):focus-visible { outline: 2px solid var(--brass-hi); outline-offset: 2px; }
+.door3d .sr-only {
+  position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0;
+  overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
+}
+.door3d .auto-btn {
+  flex: none; display: inline-flex; align-items: center; gap: 6px;
+  min-height: 44px; padding: 0 14px; border: 0; border-radius: 999px;
+  background: var(--fill); color: var(--text);
+  font-size: 12.5px; font-weight: 700; white-space: nowrap; cursor: pointer;
+  box-shadow: inset 0 0 0 1px var(--line);
+  transition: transform .12s ease-out, background-color .15s ease-out, color .15s ease-out, box-shadow .15s ease-out;
+}
+.door3d .auto-btn:active { transform: scale(.97); }
+.door3d .auto-btn svg { width: 12px; height: 12px; fill: currentColor; flex: none; }
+.door3d .auto-btn[aria-pressed="false"] .ico-pause { display: none; }
+.door3d .auto-btn[aria-pressed="true"] .ico-play { display: none; }
+.door3d .auto-btn[aria-pressed="true"] {
+  background: linear-gradient(180deg, #F2D996, #CFA253); color: #1A1305; box-shadow: none;
+}
+.door3d .d3-chips { display: flex; gap: 6px; margin-top: 10px; }
+.door3d .d3-chip {
+  flex: 1 1 0; min-width: 0; height: 44px; padding: 0 5px;
+  border: 0; border-radius: 999px; background: var(--fill); color: var(--quiet);
+  font-size: 12.5px; font-weight: 700; letter-spacing: -.01em; white-space: nowrap;
+  overflow: hidden; text-overflow: ellipsis; cursor: pointer;
+  display: flex; align-items: center; justify-content: center;
+  transition: transform .12s ease-out, background-color .15s ease-out, color .15s ease-out;
+}
+.door3d .d3-chip:active { transform: scale(.97); }
+.door3d .d3-chip.is-on { background: linear-gradient(180deg, #F4DFA2, #CFA253); color: #1A1305; }
+.door3d .bar { display: flex; align-items: baseline; justify-content: space-between; flex-wrap: wrap; row-gap: 2px; gap: 10px; padding-top: 10px; }
+.door3d .turn { margin: 0; font-size: 12.5px; font-weight: 600; color: var(--quiet); white-space: nowrap; }
+.door3d .turn b {
+  display: inline-block; margin: 0 1px; transform-origin: 50% 60%;
+  font-family: "JetBrains Mono", "Noto Sans Mono CJK KR", ui-monospace, monospace;
+  font-size: 18px; font-weight: 700; line-height: 1; color: var(--brass-hi);
+}
+.door3d .turn b.bump { animation: bump .5s cubic-bezier(.2, .8, .2, 1); }
+@keyframes bump { 0% { transform: scale(1); } 35% { transform: scale(1.4); } 100% { transform: scale(1); } }
+.door3d .bar-hint { margin: 0; font-size: 11px; color: var(--faint); white-space: nowrap; }
+.door3d .door-area {
+  --r: clamp(118px, 38.5vw, 158px);
+  --h: clamp(204px, 54vw, 248px);
+  --scene-h: clamp(284px, 73vw, 360px);
+  --rd: calc(var(--r) + 18px);
+  --segw: calc(var(--rd) * 0.536);
+  width: 100%;
+}
+.door3d .scene {
+  position: relative; width: 100%; height: var(--scene-h);
+  perspective: 1050px; perspective-origin: 50% 36%;
+  overflow: hidden; touch-action: pan-y; cursor: grab;
+  user-select: none; -webkit-user-select: none;
+  background:
+    radial-gradient(56% 48% at 50% 42%, rgba(196, 240, 226, .15), rgba(196, 240, 226, .04) 46%, transparent 72%),
+    radial-gradient(90% 62% at 50% 100%, rgba(3, 9, 8, .66), transparent 72%);
+}
+.door3d .scene.grabbing { cursor: grabbing; }
+.door3d .drum { position: absolute; inset: 0; transform-style: preserve-3d; pointer-events: none; }
+.door3d .seg {
+  position: absolute; left: 50%; top: 48%;
+  width: var(--segw); height: var(--h);
+  margin-left: calc(var(--segw) * -0.5); margin-top: calc(var(--h) * -0.5);
+  transform-origin: 50% 50%;
+  transform: rotateY(calc(var(--i) * 30deg)) translateZ(var(--rd));
+  background: linear-gradient(180deg, rgba(206, 242, 230, .12), rgba(206, 242, 230, .035) 16%, rgba(206, 242, 230, .012) 72%, rgba(206, 242, 230, .09));
+  border-left: 1px solid rgba(214, 247, 236, .12);
+  border-radius: 2px;
+  backface-visibility: hidden; -webkit-backface-visibility: hidden;
+}
+.door3d .door {
+  position: absolute; left: 50%; top: 48%; width: 0; height: 0;
+  transform-style: preserve-3d; will-change: transform;
+}
+.door3d .wing {
+  position: absolute; left: 0; top: calc(var(--h) * -0.5);
+  width: var(--r); height: var(--h);
+  transform-origin: 0 50%; transform-style: preserve-3d;
+  transform: rotateY(calc(var(--k) * -90deg));
+}
+.door3d .face {
+  position: absolute; inset: 0; overflow: hidden;
+  border-radius: 7px;
+  background:
+    linear-gradient(158deg, rgba(150, 215, 196, .17) 0%, rgba(52, 104, 90, .19) 36%, rgba(8, 24, 20, .40) 74%, rgba(4, 14, 11, .54) 100%);
+  box-shadow: inset 0 0 0 1px rgba(0, 0, 0, .30), 0 10px 22px rgba(0, 0, 0, .35);
+  backface-visibility: hidden; -webkit-backface-visibility: hidden;
+}
+.door3d .face.back { transform: rotateY(180deg); }
+.door3d .face::before {
+  content: ""; position: absolute; inset: 0; pointer-events: none;
+  background:
+    linear-gradient(116deg, transparent 0 14%, rgba(235, 255, 248, .14) 14% 21%, transparent 21% 27%, rgba(235, 255, 248, .06) 27% 33%, transparent 33% 100%),
+    radial-gradient(90% 60% at 78% 0%, rgba(196, 244, 230, .16), transparent 60%);
+}
+.door3d .face::after {
+  content: ""; position: absolute; inset: 0; border-radius: inherit; padding: 4px;
+  background: linear-gradient(135deg, #F4E2AE 0%, #8C6A2C 24%, #ECD18C 48%, #7D5D25 72%, #D7B364 100%);
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  mask-composite: exclude;
+  pointer-events: none; z-index: 3;
+}
+.door3d .face.front {
+  display: flex; flex-direction: column;
+  padding: 15px 17px 22px 12px;
+}
+.door3d .w-top { display: flex; align-items: baseline; justify-content: space-between; gap: 4px; }
+.door3d .w-idx { font-size: 10.5px; font-weight: 800; color: var(--brass); letter-spacing: .02em; }
+.door3d .w-date {
+  font-family: "JetBrains Mono", "Noto Sans Mono CJK KR", ui-monospace, monospace;
+  font-size: 10px; font-weight: 600; color: var(--quiet); white-space: nowrap;
+}
+.door3d .w-word {
+  margin-top: auto; display: block;
+  font-family: "Black Han Sans", "Pretendard", "Noto Sans CJK KR", sans-serif;
+  font-weight: 400; font-size: 27px; line-height: 1.04; letter-spacing: -.02em;
+  color: #F4EFE1; text-shadow: 0 2px 12px rgba(0, 0, 0, .55);
+  transition: color .2s ease-out;
+}
+.door3d .w-meta {
+  margin-top: 7px; display: block; white-space: pre-line;
+  font-size: 11px; font-weight: 600; line-height: 1.42;
+  color: rgba(244, 239, 225, .86); letter-spacing: -.01em;
+}
+.door3d .w-dots { margin-top: 11px; display: flex; align-items: center; gap: 4px; }
+.door3d .w-dots i { width: 4px; height: 4px; border-radius: 50%; background: rgba(244, 239, 225, .26); }
+.door3d .w-dots i.on { width: 13px; border-radius: 3px; background: var(--brass-hi); }
+.door3d .kick {
+  position: absolute; left: 0; right: 0; bottom: 0; height: 14px; pointer-events: none;
+  background: linear-gradient(180deg, rgba(246, 227, 174, .62), rgba(140, 107, 46, .72) 42%, rgba(52, 38, 13, .88));
+  border-top: 1px solid rgba(246, 227, 174, .45);
+}
+.door3d .handle {
+  position: absolute; right: 7px; top: 50%; width: 5px; height: 56px; margin-top: -28px;
+  border-radius: 3px; pointer-events: none;
+  background: linear-gradient(90deg, #5F4619, #F6E3AE 38%, #B28C43 64%, #4B3610);
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, .4), 2px 4px 8px rgba(0, 0, 0, .45);
+}
+.door3d .w-etch {
+  position: absolute; inset: 0; display: flex; align-items: center; justify-content: center;
+  pointer-events: none; user-select: none;
+  color: rgba(214, 244, 232, .17);
+}
+.door3d .w-etch svg { width: 84px; height: 84px; display: block; }
+.door3d .wing.is-front .face.front {
+  box-shadow: inset 0 0 0 1px rgba(255, 240, 200, .35), 0 0 26px 2px rgba(240, 178, 74, .30), 0 14px 26px rgba(0, 0, 0, .4);
+}
+.door3d .wing.is-front .face.front .w-word {
+  color: #FFF0C4; text-shadow: 0 0 22px rgba(240, 178, 74, .38), 0 2px 10px rgba(0, 0, 0, .6);
+}
+.door3d .column {
+  position: absolute; left: 0; top: calc(var(--h) * -0.5 - 6px); width: 0; height: 0;
+  transform-style: preserve-3d; pointer-events: none;
+}
+.door3d .col-plane {
+  position: absolute; left: -3px; top: 0; width: 6px; height: calc(var(--h) + 12px);
+  transform-origin: 50% 50%;
+  transform: rotateY(calc(var(--i) * 45deg)) translateZ(7px);
+  background: linear-gradient(90deg, #4D3813, #F3DCA0 32%, #BD984C 58%, #654A1C 82%, #3A290C);
+  border-radius: 2px;
+}
+.door3d .canopy, .door3d .floor {
+  position: absolute; left: 50%; transform: translateX(-50%);
+  width: calc(var(--r) * 2 + 52px); pointer-events: none; z-index: 5;
+  border: 3.5px solid transparent; border-radius: 50%;
+  background-clip: padding-box, border-box;
+  background-origin: padding-box, border-box;
+}
+.door3d .canopy {
+  top: calc(48% - var(--h) * 0.5 - 28px); height: 38px;
+  background-image:
+    radial-gradient(ellipse at 50% 35%, #3A5C52 0%, #162C26 46%, #0B1815 86%),
+    linear-gradient(90deg, #6A4F20, #F2DDA0 25%, #B38F43 50%, #7B5B25 78%, #E3C77D);
+  box-shadow: 0 14px 26px rgba(0, 0, 0, .55), 0 2px 0 rgba(0, 0, 0, .5);
+}
+.door3d .canopy::after {
+  content: ""; position: absolute; inset: 6px 18px; border-radius: 50%;
+  border: 1px solid rgba(242, 221, 160, .28);
+  box-shadow: inset 0 -8px 14px rgba(255, 236, 190, .09);
+}
+.door3d .floor {
+  top: calc(48% + var(--h) * 0.5 - 10px); height: 50px;
+  background-image:
+    radial-gradient(ellipse at 50% 38%, #2E5047 0%, #18302B 42%, #0A1613 82%),
+    linear-gradient(90deg, #6A4F20, #F2DDA0 25%, #B38F43 50%, #7B5B25 78%, #E3C77D);
+  box-shadow: 0 20px 34px rgba(0, 0, 0, .55), inset 0 6px 16px rgba(0, 0, 0, .45);
+}
+.door3d .floor::before {
+  content: ""; position: absolute; inset: 8px 22px; border-radius: 50%;
+  border: 1px solid rgba(242, 221, 160, .30);
+}
+.door3d .floor::after {
+  content: ""; position: absolute; inset: 0; border-radius: 50%;
+  background: linear-gradient(104deg, transparent 26%, rgba(214, 255, 238, .14) 40%, transparent 52%);
+}
+.door3d .rev-toast {
+  position: absolute; left: 50%; bottom: 9px; z-index: 8;
+  transform: translate(-50%, 8px); opacity: 0; pointer-events: none;
+  padding: 7px 14px; border-radius: 999px; white-space: nowrap;
+  background: linear-gradient(180deg, #F6E3AE, #D2AB5C); color: #1A1305;
+  font-size: 12px; font-weight: 800; letter-spacing: -.01em;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, .45);
+  transition: opacity .22s ease-out, transform .22s ease-out;
+}
+.door3d .rev-toast.show { opacity: 1; transform: translate(-50%, 0); }
+.door3d .d3-pushrow { display: flex; gap: 10px; padding-top: 8px; }
+.door3d .push {
+  flex: 1 1 0; min-width: 0; height: 50px; border: 0; border-radius: 999px;
+  font-size: 15.5px; font-weight: 800; letter-spacing: .01em; cursor: pointer;
+  display: inline-flex; align-items: center; justify-content: center;
+  transition: transform .12s ease-out, box-shadow .15s ease-out, background-color .15s ease-out;
+}
+.door3d .push:active { transform: scale(.97); }
+.door3d .push-l { background: var(--fill); color: var(--text); box-shadow: inset 0 0 0 1px var(--line); }
+.door3d .push-r {
+  background: linear-gradient(180deg, #F6E3AE 0%, #D2A857 55%, #B78D3C 100%); color: #1A1305;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, .35), inset 0 1px 0 rgba(255, 255, 255, .4);
+}
+.door3d .steps { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px; padding-top: 6px; }
+.door3d .step-btn {
+  min-width: 0; height: 48px; padding: 0 2px; border: 0; border-radius: 12px;
+  background: var(--fill); color: var(--quiet); cursor: pointer;
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px;
+  transition: transform .12s ease-out, background-color .15s ease-out, box-shadow .15s ease-out, color .15s ease-out;
+}
+.door3d .step-btn:active { transform: scale(.97); }
+.door3d .sb-name { font-size: 12px; font-weight: 800; letter-spacing: -.02em; white-space: nowrap; }
+.door3d .sb-date {
+  font-family: "JetBrains Mono", "Noto Sans Mono CJK KR", ui-monospace, monospace;
+  font-size: 10px; font-weight: 500; color: var(--faint); white-space: nowrap;
+}
+.door3d .step-btn.is-on { background: rgba(240, 178, 74, .16); box-shadow: inset 0 0 0 1px rgba(246, 227, 174, .5); color: var(--brass-hi); }
+.door3d .step-btn.is-on .sb-date { color: var(--brass); }
+.door3d .readout { padding-top: 10px; }
+.door3d .ro-card {
+  border-radius: 20px; padding: 13px 16px 13px;
+  background: linear-gradient(180deg, rgba(24, 52, 45, .92), rgba(12, 29, 25, .94));
+  box-shadow: inset 0 0 0 1px var(--line), 0 20px 40px rgba(0, 0, 0, .35);
+}
+.door3d .readout.swap .ro-main, .door3d .readout.swap .ro-top { animation: swapIn .34s ease-out; }
+@keyframes swapIn { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+.door3d .ro-top { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.door3d .ro-badge {
+  font-family: "JetBrains Mono", "Noto Sans Mono CJK KR", ui-monospace, monospace;
+  font-size: 10.5px; font-weight: 700; letter-spacing: .04em; line-height: 1;
+  color: #1A1305; background: linear-gradient(180deg, #F2D996, #CFA253);
+  padding: 4px 7px; border-radius: 6px; white-space: nowrap;
+}
+.door3d .ro-case-title { margin: 0; flex: 1 1 130px; min-width: 0; font-size: 14.5px; font-weight: 800; letter-spacing: -.02em; line-height: 1.32; text-wrap: balance; }
+.door3d .ro-dur { flex: none; font-size: 11.5px; font-weight: 700; color: var(--brass); background: rgba(216, 184, 108, .13); padding: 3px 8px; border-radius: 999px; white-space: nowrap; }
+.door3d .ro-main { margin-top: 10px; }
+.door3d .ro-head { display: flex; align-items: center; gap: 8px; }
+.door3d .ro-step { flex: none; font-size: 11px; font-weight: 800; line-height: 1; color: var(--brass); background: rgba(216, 184, 108, .14); border-radius: 6px; padding: 4px 6px; }
+.door3d .ro-title {
+  margin: 0; font-family: "Black Han Sans", "Pretendard", "Noto Sans CJK KR", sans-serif;
+  font-weight: 400; font-size: 26px; line-height: 1.1; letter-spacing: -.01em; color: #FFF3D0;
+}
+.door3d .ro-date {
+  margin-left: auto; white-space: nowrap;
+  font-family: "JetBrains Mono", "Noto Sans Mono CJK KR", ui-monospace, monospace;
+  font-size: 11.5px; font-weight: 600; color: var(--quiet);
+}
+.door3d .ro-def { margin: 8px 0 0; font-size: 13px; font-weight: 700; letter-spacing: -.01em; color: var(--brass-hi); }
+.door3d .ro-desc { margin: 4px 0 0; font-size: 13.5px; line-height: 1.55; color: var(--text); }
+.door3d .ro-src { margin-top: 12px; }
+.door3d .ro-src-line { margin: 0; font-size: 11.5px; color: var(--quiet); line-height: 1.5; }
+.door3d .ro-links { margin: 3px 0 0; display: flex; flex-wrap: wrap; gap: 2px 12px; font-size: 12px; font-weight: 600; }
+.door3d .ro-links a { color: var(--brass-hi); text-decoration: underline; text-underline-offset: 3px; text-decoration-color: rgba(246, 227, 174, .45); }
+.door3d .ro-links a::after { content: " ↗"; font-size: 10px; text-decoration: none; display: inline-block; }
+.door3d .ro-note { margin: 6px 0 0; font-size: 11.5px; color: var(--faint); }
+.door3d .footnote { margin: 10px 0 0; font-size: 11.5px; line-height: 1.55; color: var(--faint); }
+@media (prefers-reduced-motion: reduce) {
+  .door3d *, .door3d *::before, .door3d *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
+}
+
 /* ── Wide ── */
 @media (min-width: 900px) {
   html[data-wide] .wrap { max-width: 1060px; padding: 32px 32px 88px; gap: 24px; }
@@ -392,26 +769,234 @@ details.kit-body > summary::-webkit-details-marker { display: none; }
   html[data-wide] .kit-list .kit { height: 100%; }
   html[data-wide] .controls { padding: 12px 0; }
   html[data-wide] .card { padding: 24px; }
-  html[data-wide] .case { padding: 24px; }
+  html[data-wide] .case { padding: 26px; }
+  html[data-wide] .rep-nums { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+  html[data-wide] .rep-num { grid-column: span 2; }
+  html[data-wide] .rep-num:first-child, html[data-wide] .rep-num:nth-child(2) { grid-column: span 3; }
+  html[data-wide] .case-lead { font-size: 16.5px; }
+  html[data-wide] .door3d { padding: 26px 28px 24px; }
+  html[data-wide] .door3d .d3-head h2 { font-size: 30px; }
+  html[data-wide] .door3d .d3-grid { grid-template-columns: minmax(0, 1fr) 340px; align-items: start; }
+  html[data-wide] .door3d .door-area { --r: 168px; --h: 256px; --scene-h: 372px; }
+  html[data-wide] .door3d .bar { flex-wrap: nowrap; }
+  html[data-wide] .door3d .bar .bar-hint { flex: 1 1 auto; text-align: right; }
 }
 </style>
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="glyph-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.5 15.5 21 21" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="glyph-chevron-down" viewBox="0 0 24 24"><path d="M5 9l7 7 7-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</svg>
 <div class="wrap">
 
   <header class="mast">
+    <p class="kicker">탐사 리포트 · 공개 1차 자료 대조</p>
     <h1>전관 회전문 아카이브</h1>
-    <p class="sub">금융감독원·공정거래위원회 퇴직자에서 대형 로펌과 피감기관으로 — 공개된 1차 자료만 모아 날짜·제재·금액·임기를 대조한 탐사 보도·공공 데이터 아카이브.</p>
+    <p class="sub">금융감독원·공정거래위원회 퇴직자에서 대형 로펌과 피감기관으로 — 공개된 1차 자료만 모아 날짜·제재·금액·임기를 대조한 탐사 리포트와 1차 자료 아카이브.</p>
     <p class="meta">
       <span>기준일 <b class="mono">2026-12-26</b> (토)</span>
       <span>사건 5</span>
       <span>출처 107건 (1차 41)</span>
       <span>확인·미확인 배지 분리</span>
     </p>
-    <p class="door-cta"><a href="./door/">🔄 3D 회전문 체험 — 직접 돌려보기 →</a></p>
   </header>
 
-  <section class="stats" id="stats" aria-label="핵심 수치"></section>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="door-mark" viewBox="0 0 100 100">
+    <circle cx="50" cy="50" r="40" fill="none" stroke="currentColor" stroke-width="1.6"/>
+    <circle cx="50" cy="50" r="4.5" fill="currentColor"/>
+    <path d="M50 50 L78 22 M50 50 L78 78 M50 50 L22 78 M50 50 L22 22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+    <path d="M17 45 A34 34 0 0 1 45 16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+    <path d="M83 55 A34 34 0 0 1 55 84" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+  </symbol>
+</svg>
+  <section class="door3d" id="door3d" aria-labelledby="h-door3d">
+    <div class="d3-head">
+      <div class="d3-titleblk">
+        <p class="sec-kicker">대문 · 3D 회전문 체험</p>
+        <h2 id="h-door3d">한 칸씩 밀면, ‘제한 후 승인’ 네 단계가 돌아간다</h2>
+        <p class="d3-sub">퇴직 → 취업제한 → 취업승인 → 출근. 2026년 하반기 공직자윤리위원회 심사에서 확인된 실제 사례 3건을 손가락이나 마우스로 끌어 돌려 보세요. 한 바퀴(360°)마다 다음 사례로 넘어갑니다.</p>
+      </div>
+      <a class="d3-full" href="./door/">전체 화면으로 체험 ↗</a>
+    </div>
+
+    <div class="d3-top">
+      <div class="d3-chips" role="group" aria-label="사례 선택">
+        <button class="d3-chip is-on" type="button" data-d3-case="0" aria-pressed="true">사례 1 · 금감원</button>
+        <button class="d3-chip" type="button" data-d3-case="1" aria-pressed="false">사례 2 · 산자부</button>
+        <button class="d3-chip" type="button" data-d3-case="2" aria-pressed="false">사례 3 · 복지부</button>
+      </div>
+    </div>
+
+    <div class="d3-grid">
+      <div class="d3-stage">
+        <div class="bar">
+          <p class="turn">당신이 돌린 회전문: <b id="d3TurnNum">0</b>바퀴</p>
+          <button class="auto-btn" id="d3Auto" type="button" aria-pressed="false">
+            <svg viewBox="0 0 16 16" aria-hidden="true">
+              <path class="ico-play" d="M4.6 3.1v9.8L12.6 8z"/>
+              <g class="ico-pause"><rect x="3.8" y="3.1" width="3.1" height="9.8" rx=".8"/><rect x="9.1" y="3.1" width="3.1" height="9.8" rx=".8"/></g>
+            </svg>
+            <span id="d3AutoLabel">자동 시연</span>
+          </button>
+          <p class="bar-hint">끌어서 회전 · 한 바퀴 = 다음 사례</p>
+        </div>
+
+        <div class="door-area">
+          <div class="scene" id="d3Scene" tabindex="0" role="group" aria-label="인터랙티브 3D 회전문 — 좌우로 끌거나 왼쪽·오른쪽 화살표 키로 돌립니다">
+            <div class="drum" aria-hidden="true">
+              <i class="seg" style="--i:0"></i>
+        <i class="seg" style="--i:1"></i>
+        <i class="seg" style="--i:2"></i>
+        <i class="seg" style="--i:3"></i>
+        <i class="seg" style="--i:4"></i>
+        <i class="seg" style="--i:5"></i>
+        <i class="seg" style="--i:6"></i>
+        <i class="seg" style="--i:7"></i>
+        <i class="seg" style="--i:8"></i>
+        <i class="seg" style="--i:9"></i>
+        <i class="seg" style="--i:10"></i>
+        <i class="seg" style="--i:11"></i>
+            </div>
+
+            <div class="door" id="d3Door">
+        <div class="wing" style="--k:0">
+          <div class="face front">
+            <div class="w-top"><span class="w-idx">1칸</span><span class="w-date">출발</span></div>
+            <strong class="w-word">퇴직</strong>
+            <span class="w-meta">금감원 2급</span>
+            <span class="w-dots"><i class="on"></i><i></i><i></i><i></i></span>
+            <span class="kick"></span><span class="handle"></span>
+          </div>
+          <div class="face back">
+            <span class="w-etch"><svg aria-hidden="true"><use href="#door-mark"/></svg></span>
+            <span class="kick"></span><span class="handle"></span>
+          </div>
+        </div>
+        <div class="wing" style="--k:1">
+          <div class="face front">
+            <div class="w-top"><span class="w-idx">2칸</span><span class="w-date">2026-08</span></div>
+            <strong class="w-word">취업제한</strong>
+            <span class="w-meta">업무관련성 인정
+1차 심사</span>
+            <span class="w-dots"><i></i><i class="on"></i><i></i><i></i></span>
+            <span class="kick"></span><span class="handle"></span>
+          </div>
+          <div class="face back">
+            <span class="w-etch"><svg aria-hidden="true"><use href="#door-mark"/></svg></span>
+            <span class="kick"></span><span class="handle"></span>
+          </div>
+        </div>
+        <div class="wing" style="--k:2">
+          <div class="face front">
+            <div class="w-top"><span class="w-idx">3칸</span><span class="w-date">2026-09</span></div>
+            <strong class="w-word">취업승인</strong>
+            <span class="w-meta">'특별한 사유' 인정
+별개 트랙</span>
+            <span class="w-dots"><i></i><i></i><i class="on"></i><i></i></span>
+            <span class="kick"></span><span class="handle"></span>
+          </div>
+          <div class="face back">
+            <span class="w-etch"><svg aria-hidden="true"><use href="#door-mark"/></svg></span>
+            <span class="kick"></span><span class="handle"></span>
+          </div>
+        </div>
+        <div class="wing" style="--k:3">
+          <div class="face front">
+            <div class="w-top"><span class="w-idx">4칸</span><span class="w-date">1개월</span></div>
+            <strong class="w-word">출근</strong>
+            <span class="w-meta">자산운용사
+실제 재취업 완료</span>
+            <span class="w-dots"><i></i><i></i><i></i><i class="on"></i></span>
+            <span class="kick"></span><span class="handle"></span>
+          </div>
+          <div class="face back">
+            <span class="w-etch"><svg aria-hidden="true"><use href="#door-mark"/></svg></span>
+            <span class="kick"></span><span class="handle"></span>
+          </div>
+        </div>
+              <div class="column" aria-hidden="true">
+                <span class="col-plane" style="--i:0"></span>
+          <span class="col-plane" style="--i:1"></span>
+          <span class="col-plane" style="--i:2"></span>
+          <span class="col-plane" style="--i:3"></span>
+          <span class="col-plane" style="--i:4"></span>
+          <span class="col-plane" style="--i:5"></span>
+          <span class="col-plane" style="--i:6"></span>
+          <span class="col-plane" style="--i:7"></span>
+              </div>
+            </div>
+
+            <div class="canopy" aria-hidden="true"></div>
+            <div class="floor" aria-hidden="true"></div>
+            <div class="rev-toast" id="d3Toast" aria-hidden="true"></div>
+          </div>
+        </div>
+        <p class="sr-only">유리와 놋쇠 프레임으로 된 4칸 회전문입니다. 좌우로 드래그하거나 아래 ‘밀기’ 버튼으로 돌리면 퇴직, 취업제한, 취업승인, 출근 순서로 한 칸씩 넘어가고, 한 바퀴(360도)마다 다음 사례로 바뀝니다.</p>
+        <p class="sr-only" id="d3Live" aria-live="polite"></p>
+
+        <div class="d3-pushrow">
+          <button class="push push-l" id="d3PushLeft" type="button" aria-label="◀ 밀기 — 이전 칸으로">◀ 밀기</button>
+          <button class="push push-r" id="d3PushRight" type="button" aria-label="밀기 ▶ — 다음 칸으로">밀기 ▶</button>
+        </div>
+
+        <div class="steps" role="group" aria-label="4단계 — 눌러서 그 칸으로 이동">
+          <button class="step-btn is-on" type="button" data-d3-step="0" aria-current="step"><span class="sb-name">퇴직</span><span class="sb-date">출발</span></button>
+          <button class="step-btn" type="button" data-d3-step="1"><span class="sb-name">취업제한</span><span class="sb-date">2026-08</span></button>
+          <button class="step-btn" type="button" data-d3-step="2"><span class="sb-name">취업승인</span><span class="sb-date">2026-09</span></button>
+          <button class="step-btn" type="button" data-d3-step="3"><span class="sb-name">출근</span><span class="sb-date">1개월</span></button>
+        </div>
+      </div>
+
+      <aside class="d3-side">
+        <article class="readout" id="d3Readout">
+          <div class="ro-card">
+            <div class="ro-top">
+              <span class="ro-badge" id="d3RoBadge">사례 1</span>
+              <h3 class="ro-case-title" id="d3RoCaseTitle">금감원 2급 → 자산운용사</h3>
+              <span class="ro-dur" id="d3RoDur">1개월</span>
+            </div>
+            <div class="ro-main">
+              <div class="ro-head">
+                <span class="ro-step" id="d3RoStep">1칸</span>
+                <p class="ro-title" id="d3RoTitle">퇴직</p>
+                <span class="ro-date" id="d3RoDate">출발</span>
+              </div>
+              <p class="ro-def" id="d3RoDef">출발점 — 퇴직 전 소속 기관·직급</p>
+              <p class="ro-desc" id="d3RoDesc">금감원 2급으로 퇴직.</p>
+            </div>
+            <div class="ro-src">
+              <p class="ro-src-line">출처 · <span id="d3RoSrc">인사혁신처 2026년 8·9월 퇴직공직자 취업심사 결과</span></p>
+              <p class="ro-links" id="d3RoLinks"></p>
+              <p class="ro-note">비실명 · 공직자윤리위원회 공시 원문 기반</p>
+            </div>
+          </div>
+        </article>
+        <p class="footnote">‘취업제한’은 업무관련성 심사, ‘취업승인’은 ‘특별한 사유’ 심사로 요청 사유가 다른 별개 절차입니다. 기관·직급만 표시하며 개인을 식별하는 정보는 싣지 않았습니다.</p>
+      </aside>
+    </div>
+  </section>
+
+    <section class="sec rep" id="sec-report" aria-labelledby="h-report">
+    <div class="sec-head">
+      <p class="sec-kicker">30초 요약</p>
+      <h2 id="h-report">규제하던 사람이, 퇴직한 뒤 그 자리의 반대편에 선다</h2>
+    </div>
+    <div class="card rep-card">
+      <p class="rep-lead">전관(前官) 회전문은 규제기관을 떠난 고위 공직자가 자기가 감독하던 금융회사·기업, 또는 그들을 대리하는 대형 로펌으로 옮겨 가는 구조입니다. 이 리포트는 2026년 12월 26일까지 공개된 1차 자료(정부공직자윤리위원회 취업심사 공개, 금융감독원·공정거래위원회 보도자료, DART 전자공시, 로펌 구성원 소개)와 언론 보도를 날짜·제재·금액·임기 단위로 대조해 2026년에 확인된 다섯 사건을 정리했습니다. 2026년의 회전문은 로펌 취업만의 문제가 아니었습니다. 이세훈 전 금감원 수석부원장은 현직 2인자이자 제재심의위원장이던 12-23 피감기관인 농협금융지주 회장 후보로 내정돼 12-25 퇴직했고 2027-01-29 공직자윤리위원회 취업심사를 앞두고 있으며, ‘취업제한’을 받은 사람이 한두 달 뒤 같은 자리로 ‘취업승인’을 받은 사례가 5건 확인됐습니다. DART 공시로 확인한 사외이사 7건 가운데 5명도 대형 로펌 고문직을 유지한 채 취임했습니다.</p>
+      <div class="rep-nums" id="repNums" aria-label="30초 핵심 수치 다섯 개"></div>
+      <div class="rep-guide">
+        <p class="blk-lab">이렇게 읽으면 됩니다</p>
+        <ol>
+          <li><b>대문에서 돌려보기</b> — 위 3D 회전문을 좌우로 끌면 ‘퇴직 → 취업제한 → 취업승인 → 출근’ 네 칸이 돌아갑니다. 한 바퀴마다 사례가 바뀌고, 버튼으로도 한 칸씩 밀 수 있습니다.</li>
+          <li><b>사건 리포트 읽기</b> — 아래 CASE-04~08은 사건별 내러티브와 핵심 수치가 먼저 보이고, 확인된 사실 전부·세부 숫자 표·1차 원문 링크·법적 허점은 ‘근거와 출처 보기’를 펼치면 나옵니다.</li>
+          <li><b>1차 원문과 키트</b> — 모든 출처는 원문으로 연결됩니다. 검색창에 인물·기관·로펌을 넣으면 관련 사건이 자동으로 펼쳐지고, ‘1-클릭 정보공개청구 키트’에서 청구 문안을 바로 복사할 수 있습니다.</li>
+        </ol>
+      </div>
+      <p class="rep-fine">확인된 사실은 <span class="badge fact">사실</span>, 보도만 있고 공식 기록으로 확인되지 않은 내용은 <span class="badge unv">미확인</span>, 해석·관측은 <span class="badge est">추정</span>으로 표시합니다. 이 리포트는 공개된 1차 자료만으로 작성한 독립 기록물이며 관계 기관·국회의 공식 입장이 아닙니다. 정정·반론 접수와 작성 원칙은 게시물 하단에 있습니다.</p>
+    </div>
+  </section>
 
   <div class="controls" id="controls">
     <div class="search">
@@ -439,8 +1024,9 @@ details.kit-body > summary::-webkit-details-marker { display: none; }
 
     <section class="sec" id="sec-cases" aria-labelledby="h-cases">
       <div class="sec-head">
-        <h2 id="h-cases">사건 파일</h2>
-        <p>사건마다 확인된 1차 사실과 미확인·추정 항목을 배지로 나누고, 1차 원문 링크와 보도 출처를 붙였습니다.</p>
+        <p class="sec-kicker">사건 리포트 · CASE-04~08</p>
+        <h2 id="h-cases">다섯 사건으로 읽는 회전문</h2>
+        <p>CASE마다 리포트 내러티브와 핵심 수치가 먼저 읽히고, 확인된 1차 사실 전부·숫자 표·1차 원문 링크·법적 허점은 ‘근거와 출처 보기’ 안에 접어 두었습니다. 검색하면 일치하는 사건은 자동으로 펼쳐집니다.</p>
       </div>
       <div class="case-list" id="caseList"></div>
     </section>
@@ -589,13 +1175,23 @@ details.kit-body > summary::-webkit-details-marker { display: none; }
 
   <footer class="foot">
     <p>전관 회전문 아카이브 · 기준일 2026-12-26 (토) · 공개된 1차 자료만으로 작성한 탐사 보도·공공 데이터 아카이브 프로토타입입니다.</p>
-    <p>사건 5건 · 출처 107건(1차 41건) · DART 사외이사 17건 · 정보공개청구 키트 7개.</p>
+    <p>사건 5건 · 출처 107건(1차 41건) · DART 사외이사 17건 · 정보공개청구 키트 7개 · 3D 회전문 체험(대문) · 공정위 도식 인포그래픽(CASE-06).</p>
     <p><b>반론·정정 접수</b> — 오류·정정 제보는 <b>choisangmogi@gmail.com</b>으로 보내 주세요. 1차 원문과 대조해 접수 후 7일 이내에 사실 확인 결과와 정정·반영 여부를 회신합니다. 정정이 확인되면 본문과 해당 사건 카드에 반영합니다.</p>
   </footer>
 
 </div>
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="lb" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="도식 이미지 크게 보기">
+  <div class="lb-bar">
+    <span class="lb-title" id="lbTitle">공정위 도식 — 크게 보기</span>
+    <button type="button" class="lb-close" id="lbClose">✕ 닫기</button>
+  </div>
+  <div class="lb-scroll" id="lbScroll">
+    <img id="lbImg" src="" alt="">
+  </div>
+</div>
 
 <script>
 (function () {
@@ -718,14 +1314,13 @@ details.kit-body > summary::-webkit-details-marker { display: none; }
     G7: { kind: '보도', label: '헤럴드경제 2026-12-25', title: '산업부 국장출신 4번 퇴짜 놓은 취업심사…금감원 수석부원장은 승인?[세종백블] — 2027-01-29 취업심사 예고', url: 'https://biz.heraldcorp.com/article/10980443' }
   };
 
-  /* ══════════════════ 핵심 수치 ══════════════════ */
-  var STATS = [
-    { v: '43 / 43', u: '건', l: '금감원→로펌 취업심사 전원 “취업가능” (2023~2026.7)' },
-    { v: '86', u: '명', l: '공정위 퇴직자 → 10대 로펌 (2016.1~2026.8)' },
-    { v: '72.6', u: '%', l: '공정위 담합 행정소송 10대 로펌 수임률 (191/263)' },
-    { v: '75 / 416', u: '건', l: '2026년 7~11월 공윤위 취업심사 제한·불승인 (18.0%)' },
-    { v: '5', u: '건', l: '‘취업제한 후 취업승인’ 한 달~두 달 만에 이뤄진 사례' },
-    { v: '7', u: '건', l: '2026 DART 사외이사 신규·재선임 (로펌 고문 겸직 5명)' }
+  /* ══════════════════ 30초 요약 — 핵심 수치 5개 ══════════════════ */
+  var REPORT_NUMS = [
+    { v: '86', u: '명', l: '공정위 퇴직자 → 10대 로펌', note: '2016.1~2026.8. 가장 많은 곳은 김앤장 21명. 이직 전후 월평균 보수는 825만 → 3,059만원(3.7배).', go: '#case-06' },
+    { v: '72.6', u: '%', l: '공정위 담합 행정소송, 10대 로펌 수임률', note: '2021.1~2026.7 263건 중 191건. 과징금 3조 7,255억(식품·국고채·LTV) 취소소송이 열려 있다.', go: '#case-06' },
+    { v: '43/43', u: '건', l: '금감원 → 로펌 취업심사 전원 ‘취업가능’', note: '2023~2026.7. 41건이 6대 로펌이고 김앤장이 14건. 같은 기간 전체 퇴직자 로펌 심사 통과율은 73.3%.', go: '#case-05' },
+    { v: '5', u: '건', l: '‘취업제한’ 뒤 1~2개월 만에 같은 자리 ‘취업승인’', note: '2026년 7~11월 공윤위 심사 416건 중 제한·불승인 75건(18.0%). 그중 5건이 제한 후 승인으로 이어졌다.', go: '#case-07' },
+    { v: '2027-01-29', u: '', l: '이세훈 전 금감원 수석부원장, 농협금융 회장행 취업심사 예고', note: '현직 수석부원장(제재심의위원장)이던 12-23 피감기관 회장 후보로 내정돼 12-25 퇴직. 12-25 보도로 심사 예정일이 알려졌다.', go: '#case-04' }
   ];
 
   /* ══════════════════ 사건 ══════════════════ */
@@ -817,9 +1412,16 @@ details.kit-body > summary::-webkit-details-marker { display: none; }
     },
     {
       id: 'CASE-06', cats: ['fair', 'dart'], catLabel: '공정·담합', when: '담합 소송 72.6%', kit: '06',
+      fig: {
+        src: 'fairtrade-infographic.png',
+        title: '공정위 담합 과징금 3.7조 — 누가 소송에서 막아주나',
+        alt: '전관 회전문 아카이브 CASE-06 공정위 도식. 2026년 공정위 담합 과징금 3조 7,255억원(식품 1조8,269억·국고채 1조6,266억·LTV 2,720억) → 공정위 담합 행정소송 263건 중 191건(72.6%)을 10대 로펌이 수임 → 그 10대 로펌으로 간 공정위 퇴직자 86명. 김재신 전 공정위 부위원장이 김앤장 고문과 삼성화재 사외이사를 겸직한 사례와 상법 시행령 제34조 제5항 제2호 사목의 문언 공백.',
+        cap: '① 2026년 담합 과징금 3조 7,255억(식품 1조8,269억 · 국고채 1조6,266억 · LTV 2,720억) → ② 담합 행정소송 263건 중 191건(72.6%)을 10대 로펌이 수임 → ③ 그 10대 로펌으로 간 공정위 퇴직자 86명. <b>탭·클릭하면 크게 볼 수 있습니다.</b>',
+        credit: '출처: 공정위 보도자료(2026-01-21 · 02-12 · 11-11) · 인사혁신처 2026년도 퇴직공직자 취업이력 공시 · DART · 연합뉴스·뉴시스 2026-09-27 · 아시아경제 2026-11-18(보도)'
+      },
       title: '공정위 OB 86명 → 10대 로펌…담합 행정소송 72.6%가 대형 로펌 손에',
       sum: '2016.1~2026.8 공정위 퇴직자 86명이 10대 로펌으로 옮겼고, 2021.1~2026.7 공정위 담합 행정소송 263건 중 191건(72.6%)을 10대 로펌이 수임했다.',
-      lead: '2016.1~2026.8 공정위 퇴직자 86명이 10대 로펌으로 옮겼고, 2021.1~2026.7 공정위 담합 행정소송 263건 중 191건(72.6%)을 10대 로펌이 수임했다. 국고채 입찰담합(과징금 1조6,265억7,500만원)·시중은행 LTV 담합(2,720억1,400만원)·설탕·밀가루·전분당 담합(1조8,269억) 소송전이 대형 로펌의 새 시장이 됐다.',
+      lead: '공정위 퇴직자들이 2016년 1월~2026년 8월 사이 10대 로펌으로 옮겨 간 인원은 86명이고, 2024년에는 퇴직자 15명 가운데 11명이 로펌으로 갔다. 2021년 1월~2026년 7월에는 공정위 담합 행정소송 263건 가운데 191건(72.6%)을 이 로펌들이 수임했다. 국고채 입찰담합(과징금 1조6,265억7,500만원)·시중은행 LTV 담합(2,720억1,400만원)·설탕·밀가루·전분당 담합(1조8,269억) 소송전이 대형 로펌의 새 시장이 됐다.',
       facts: [
         '<b>공정위 → 10대 로펌 86명 (2016.1~2026.8)</b> — 김앤장 21·태평양 13·율촌 11·화우 10·광장 8·세종 8·지평 5·대륙아주 5·바른 4·YK 1. 2024년에는 15명 중 11명이 로펌으로 갔다.',
         '<b>연봉 점프</b> — 이직 전후 월평균 보수는 김앤장 825만→3,059만원(3.7배), 화우 673만→2,154만원, 태평양 621만→1,823만원.',
@@ -1290,8 +1892,14 @@ details.kit-body > summary::-webkit-details-marker { display: none; }
 
   /* ══════════════════ 렌더링 ══════════════════ */
   function renderStats() {
-    document.getElementById('stats').innerHTML = STATS.map(function (s) {
-      return '<div class="stat"><div class="sv">' + esc(s.v) + (s.u ? '<small>' + esc(s.u) + '</small>' : '') + '</div><div class="sl">' + esc(s.l) + '</div></div>';
+    var el = document.getElementById('repNums');
+    if (!el) return;
+    el.innerHTML = REPORT_NUMS.map(function (s) {
+      return '<a class="rep-num" href="' + esc(s.go) + '">'
+        + '<span class="rv">' + esc(s.v) + (s.u ? '<small>' + esc(s.u) + '</small>' : '') + '</span>'
+        + '<span class="rl">' + esc(s.l) + '</span>'
+        + '<span class="rn">' + esc(s.note) + '</span>'
+        + '</a>';
     }).join('');
   }
 
@@ -1355,8 +1963,18 @@ details.kit-body > summary::-webkit-details-marker { display: none; }
           }).join('') + '</div>' : '')
         + '</div>';
     }
+    var figHtml = '';
+    if (c.fig) {
+      figHtml = '<figure class="case-fig">'
+        + '<button type="button" class="fig-btn" data-fig="' + esc(c.fig.src) + '" data-fig-title="' + esc(c.fig.title) + '" aria-label="' + esc(c.fig.title) + ' 도식 이미지 크게 보기">'
+        +   '<img src="' + esc(c.fig.src) + '" alt="' + esc(c.fig.alt) + '" loading="lazy" decoding="async">'
+        +   '<span class="fig-zoom" aria-hidden="true">탭해서 크게 보기 ⤢</span>'
+        + '</button>'
+        + '<figcaption><b>' + esc(c.fig.title) + '</b> — ' + c.fig.cap + '<span class="fig-credit">' + esc(c.fig.credit) + '</span></figcaption>'
+        + '</figure>';
+    }
     var sumText = c.sum || c.lead;
-    var moreLabel = '자세히 보기 — 확인된 사실 ' + c.facts.length + '건 · 미확인·추정 ' + c.checks.length + '건 · 수치 ' + c.nums.length + '개 · 출처 ' + c.sources.length + '건'
+    var moreLabel = '근거와 출처 보기 — 확인된 사실 ' + c.facts.length + '건 · 미확인·추정 ' + c.checks.length + '건 · 수치 ' + c.nums.length + '개 · 출처 ' + c.sources.length + '건'
       + (c.holes && c.holes.length ? ' · 법적 허점' : '');
     return '<article class="case" id="' + esc(c.id.toLowerCase()) + '">'
       + '<div class="case-top">'
@@ -1366,12 +1984,13 @@ details.kit-body > summary::-webkit-details-marker { display: none; }
       +   '<span class="when">' + esc(c.when) + '</span>'
       + '</div>'
       + '<h3>' + hl(c.title, state.q) + '</h3>'
-      + '<p class="case-sum">' + hl(sumText, state.q) + '</p>'
+      + '<p class="case-deck">' + hl(sumText, state.q) + '</p>'
+      + '<div class="case-narr"><p class="blk-lab">리포트</p><p class="case-lead">' + hl(c.lead, state.q) + '</p></div>'
+      + figHtml
       + '<div class="nums nums-key" aria-label="주요 수치">' + keyNumsHtml + '</div>'
       + '<details class="case-more"' + openAttr + '>'
-      +   '<summary><span class="more-t">' + esc(moreLabel) + '<span class="more-sub">전체 요약 · 1차 원문 링크 · 법적 허점 펼쳐 보기</span></span><svg class="glyph chev" aria-hidden="true"><use href="#glyph-chevron-down"></use></svg></summary>'
+      +   '<summary><span class="more-t">' + esc(moreLabel) + '<span class="more-sub">확인된 사실 전체 · 숫자 표 · 1차 원문 링크 · 법적 허점 펼쳐 보기</span></span><svg class="glyph chev" aria-hidden="true"><use href="#glyph-chevron-down"></use></svg></summary>'
       +   '<div class="case-more-body">'
-      +     '<div class="lead-full"><p class="blk-lab">전체 요약</p><p>' + hl(c.lead, state.q) + '</p></div>'
       +     '<div class="case-grid">'
       +       '<div class="facts"><p class="blk-lab">확인된 1차 사실 ' + c.facts.length + '건</p>' + factsHtml + '</div>'
       +       '<div class="case-side">'
@@ -1645,6 +2264,437 @@ details.kit-body > summary::-webkit-details-marker { display: none; }
   renderStats();
   renderAll();
 })();
+</script>
+
+<script>
+(function () {
+  'use strict';
+  var lb = document.getElementById('lightbox');
+  if (!lb) return;
+  var lbImg = document.getElementById('lbImg');
+  var lbClose = document.getElementById('lbClose');
+  var lbScroll = document.getElementById('lbScroll');
+  var lbTitle = document.getElementById('lbTitle');
+  var lastFocus = null;
+
+  function openLightbox(src, title, alt) {
+    lastFocus = document.activeElement;
+    lbImg.src = src;
+    lbImg.alt = alt || '';
+    lbTitle.textContent = title || '도식 이미지 — 크게 보기';
+    lb.hidden = false;
+    document.body.classList.add('lb-open');
+    lbScroll.scrollTop = 0;
+    try { lbClose.focus(); } catch (e) {}
+  }
+  function closeLightbox() {
+    lb.hidden = true;
+    document.body.classList.remove('lb-open');
+    lbImg.removeAttribute('src');
+    if (lastFocus && lastFocus.focus) { try { lastFocus.focus(); } catch (e) {} }
+  }
+
+  document.addEventListener('click', function (e) {
+    var fb = e.target && e.target.closest ? e.target.closest('button[data-fig]') : null;
+    if (fb) {
+      var img = fb.querySelector('img');
+      openLightbox(fb.getAttribute('data-fig'), fb.getAttribute('data-fig-title'), img ? img.alt : '');
+      return;
+    }
+    if (!lb.hidden && (e.target === lb || e.target === lbScroll || e.target === lbClose)) {
+      closeLightbox();
+    }
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && !lb.hidden) { e.preventDefault(); closeLightbox(); }
+  });
+  window.__lightbox = { open: openLightbox, close: closeLightbox, isOpen: function () { return !lb.hidden; } };
+})();
+
+</script>
+
+<script>
+(function () {
+  'use strict';
+
+  var root = document.getElementById('door3d');
+  if (!root) return;
+
+  var CASES = [
+    {
+      title: '금감원 2급 → 자산운용사',
+      duration: '1개월',
+      sourceLine: '인사혁신처 2026년 8·9월 퇴직공직자 취업심사 결과',
+      sources: [
+        { label: '2026년 8월 취업심사 결과', url: 'https://www.mpm.go.kr/mpm/info/infoEthics/BizEthicsBoard/?boardId=bbs_0000000000000123&cntId=422&mode=view' },
+        { label: '2026년 9월 취업심사 결과', url: 'https://www.mpm.go.kr/mpm/info/infoEthics/BizEthicsBoard/?boardId=bbs_0000000000000123&cntId=426&mode=view' }
+      ],
+      steps: [
+        { name: '퇴직', date: '출발', def: '출발점 — 퇴직 전 소속 기관·직급', desc: '금감원 2급으로 퇴직.', meta: '금감원 2급' },
+        { name: '취업제한', date: '2026-08', def: '업무관련성 인정 · 1차 심사', desc: '2026년 8월 취업심사에서 업무관련성이 인정돼 취업제한.', meta: '업무관련성 인정\n1차 심사' },
+        { name: '취업승인', date: '2026-09', def: "'특별한 사유' 인정 · 별개 트랙", desc: "2026년 9월 취업승인. 시행령 제34조 제3항 제8·9호의 '특별한 사유'를 인정.", meta: "'특별한 사유' 인정\n별개 트랙" },
+        { name: '출근', date: '1개월', def: '실제 재취업 완료 · 소요 기간', desc: '자산운용사로 실제 재취업 완료. 취업제한(2026-08)에서 취업승인(2026-09)까지 1개월.', meta: '자산운용사\n실제 재취업 완료' }
+      ]
+    },
+    {
+      title: '산자부 정무직 → 대기업 연구소 상근고문',
+      duration: '2개월',
+      sourceLine: '인사혁신처 2026년 8·10월 퇴직공직자 취업심사 결과',
+      sources: [
+        { label: '2026년 8월 취업심사 결과', url: 'https://www.mpm.go.kr/mpm/info/infoEthics/BizEthicsBoard/?boardId=bbs_0000000000000123&cntId=422&mode=view' },
+        { label: '2026년 10월 취업심사 결과', url: 'https://www.mpm.go.kr/mpm/info/infoEthics/BizEthicsBoard/?boardId=bbs_0000000000000123&cntId=431&mode=view' }
+      ],
+      steps: [
+        { name: '퇴직', date: '출발', def: '출발점 — 퇴직 전 소속 기관·직급', desc: '산업통상자원부 정무직으로 퇴직.', meta: '산자부 정무직' },
+        { name: '취업제한', date: '2026-08', def: '업무관련성 인정 · 1차 심사', desc: '2026년 8월 취업심사에서 업무관련성이 인정돼 취업제한.', meta: '업무관련성 인정\n1차 심사' },
+        { name: '취업승인', date: '2026-10', def: "'특별한 사유' 인정 · 별개 트랙", desc: "2026년 10월 취업승인. '특별한 사유'를 인정한 별개 트랙.", meta: "'특별한 사유' 인정\n별개 트랙" },
+        { name: '출근', date: '2026-11', def: '실제 재취업 완료 · 소요 기간', desc: '2026년 11월 출근. 대기업 연구소 상근고문으로 실제 재취업 완료, 소요 2개월.', meta: '대기업 연구소\n상근고문 · 2개월' }
+      ]
+    },
+    {
+      title: '복지부 3급 → 대형 로펌 고문',
+      duration: '2개월',
+      sourceLine: '인사혁신처 2026년 9·11월 퇴직공직자 취업심사 결과',
+      sources: [
+        { label: '2026년 9월 취업심사 결과', url: 'https://www.mpm.go.kr/mpm/info/infoEthics/BizEthicsBoard/?boardId=bbs_0000000000000123&cntId=426&mode=view' },
+        { label: '2026년 11월 취업심사 결과', url: 'https://www.mpm.go.kr/mpm/info/infoEthics/BizEthicsBoard/?boardId=bbs_0000000000000123&cntId=435&mode=view' }
+      ],
+      steps: [
+        { name: '퇴직', date: '출발', def: '출발점 — 퇴직 전 소속 기관·직급', desc: '보건복지부 3급으로 퇴직.', meta: '복지부 3급' },
+        { name: '취업제한', date: '2026-09', def: '업무관련성 인정 · 1차 심사', desc: '2026년 9월 취업심사에서 업무관련성이 인정돼 취업제한.', meta: '업무관련성 인정\n1차 심사' },
+        { name: '취업승인', date: '2026-11', def: "'특별한 사유' 인정 · 별개 트랙", desc: "2026년 11월 취업승인. '특별한 사유'를 인정한 별개 트랙.", meta: "'특별한 사유' 인정\n별개 트랙" },
+        { name: '출근', date: '2개월', def: '실제 재취업 완료 · 소요 기간', desc: '대형 로펌 고문으로 실제 재취업 완료. 취업제한(2026-09)에서 취업승인(2026-11)까지 2개월.', meta: '대형 로펌 고문\n실제 재취업 완료' }
+      ]
+    }
+  ];
+
+  var TURN_KEY = 'revolving-door-3d-turns';
+  var DEG_PER_PX = 0.62;
+
+  function $(sel, el) { return (el || root).querySelector(sel); }
+  function $$(sel, el) { return Array.prototype.slice.call((el || root).querySelectorAll(sel)); }
+  function mod(n, m) { return ((n % m) + m) % m; }
+
+  var scene = $('#d3Scene');
+  var door = $('#d3Door');
+  var wings = $$('.wing');
+  var turnNumEl = $('#d3TurnNum');
+  var toastEl = $('#d3Toast');
+  var readout = $('#d3Readout');
+  var liveEl = $('#d3Live');
+  var autoBtn = $('#d3Auto');
+  var autoLabel = $('#d3AutoLabel');
+  var chips = $$('.d3-chip');
+  var stepBtns = $$('.step-btn');
+  var pushLeft = $('#d3PushLeft');
+  var pushRight = $('#d3PushRight');
+
+  var angle = 0;
+  var targetAngle = 0;
+  var velocity = 0;       // deg/s
+  var mode = 'idle';      // idle | drag | coast | spring
+  var stepIndex = 0;
+  var caseIndex = 0;
+  var prevRevs = 0;
+  var turnCount = 0;
+  var frontWing = -1;
+  var autoOn = false;
+  var lastAutoAt = 0;
+  var toastTimer = 0;
+  var lastFrame = 0;
+  var drag = null;
+  var reduced = false;
+
+  try { reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches; } catch (e) {}
+  try {
+    var saved = parseInt(window.localStorage.getItem(TURN_KEY) || '', 10);
+    if (isFinite(saved) && saved > 0) turnCount = saved;
+  } catch (e) {}
+  turnNumEl.textContent = String(turnCount);
+
+  /* ── 그리기 ── */
+  function renderCase(animate) {
+    var c = CASES[caseIndex];
+    wings.forEach(function (w, i) {
+      var s = c.steps[i];
+      var front = $('.front', w);
+      $('.w-idx', front).textContent = (i + 1) + '칸';
+      $('.w-date', front).textContent = s.date;
+      var wordEl = $('.w-word', front);
+      wordEl.textContent = s.name;
+      wordEl.style.fontSize = Math.min(42, 112 / s.name.length) + 'px';
+      $('.w-meta', front).textContent = s.meta;
+      $$('.w-dots i', front).forEach(function (d, j) { d.classList.toggle('on', j === i); });
+    });
+    chips.forEach(function (ch, i) {
+      var on = i === caseIndex;
+      ch.classList.toggle('is-on', on);
+      ch.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+    stepBtns.forEach(function (b, i) {
+      $('.sb-name', b).textContent = c.steps[i].name;
+      $('.sb-date', b).textContent = c.steps[i].date;
+    });
+    $('#d3RoBadge').textContent = '사례 ' + (caseIndex + 1);
+    $('#d3RoCaseTitle').textContent = c.title;
+    $('#d3RoDur').textContent = c.duration;
+    $('#d3RoSrc').textContent = c.sourceLine;
+    var links = $('#d3RoLinks');
+    links.textContent = '';
+    c.sources.forEach(function (src) {
+      var a = document.createElement('a');
+      a.href = src.url;
+      a.target = '_blank';
+      a.rel = 'noopener';
+      a.textContent = src.label;
+      links.appendChild(a);
+    });
+    if (animate) {
+      readout.classList.remove('swap');
+      void readout.offsetWidth;
+      readout.classList.add('swap');
+    }
+  }
+
+  function renderStep() {
+    var s = CASES[caseIndex].steps[stepIndex];
+    $('#d3RoStep').textContent = (stepIndex + 1) + '칸';
+    $('#d3RoTitle').textContent = s.name;
+    $('#d3RoDate').textContent = s.date;
+    $('#d3RoDef').textContent = s.def;
+    $('#d3RoDesc').textContent = s.desc;
+    stepBtns.forEach(function (b, i) {
+      var on = i === stepIndex;
+      b.classList.toggle('is-on', on);
+      if (on) b.setAttribute('aria-current', 'step'); else b.removeAttribute('aria-current');
+    });
+  }
+
+  function updateFront(a) {
+    var f = mod(Math.round(a / 90), 4);
+    if (f !== stepIndex) {
+      stepIndex = f;
+      renderStep();
+    }
+    if (f !== frontWing) {
+      frontWing = f;
+      wings.forEach(function (w, i) { w.classList.toggle('is-front', i === f); });
+    }
+  }
+
+  function applyTransform() {
+    door.style.transform = 'rotateY(' + angle.toFixed(3) + 'deg)';
+  }
+
+  function announce() {
+    var c = CASES[caseIndex], s = c.steps[stepIndex];
+    liveEl.textContent = '사례 ' + (caseIndex + 1) + ', ' + c.title + ', ' + (stepIndex + 1) + '칸 ' + s.name + '. ' + s.desc;
+  }
+
+  function pulse(el) {
+    el.classList.remove('bump');
+    void el.offsetWidth;
+    el.classList.add('bump');
+  }
+
+  function showToast(text) {
+    toastEl.textContent = text;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { toastEl.classList.remove('show'); }, 1900);
+  }
+
+  /* ── 물리: 끌기 → 관성 → 가장 가까운 칸에 스냅 ── */
+  function startSpring() {
+    targetAngle = Math.round(angle / 90) * 90;
+    velocity = 0;
+    mode = 'spring';
+  }
+
+  function revsFor(unit) { return Math.trunc(unit / 4); }
+
+  function settle(finalAngle) {
+    var newUnit = Math.round(finalAngle / 90);
+    var newRevs = revsFor(newUnit);
+    var dRev = newRevs - prevRevs;
+
+    if (dRev !== 0) {
+      var n = Math.abs(dRev);
+      turnCount += n;
+      caseIndex = mod(caseIndex + (dRev > 0 ? n : -n), CASES.length);
+      prevRevs = newRevs;
+      try { window.localStorage.setItem(TURN_KEY, String(turnCount)); } catch (e) {}
+      turnNumEl.textContent = String(turnCount);
+      pulse(turnNumEl);
+      renderCase(true);
+      var msg;
+      if (n > 1) msg = dRev > 0 ? (n + '바퀴 완주 — 사례 ' + (caseIndex + 1) + '로') : (n + '바퀴 거꾸로 — 사례 ' + (caseIndex + 1) + '로');
+      else msg = dRev > 0 ? ('한 바퀴 완주 — 사례 ' + (caseIndex + 1) + '로') : ('거꾸로 한 바퀴 — 사례 ' + (caseIndex + 1) + '로');
+      showToast(msg);
+    }
+
+    stepIndex = mod(newUnit, 4);
+    frontWing = stepIndex;
+    wings.forEach(function (w, i) { w.classList.toggle('is-front', i === stepIndex); });
+    renderStep();
+    announce();
+  }
+
+  function push(dir) {
+    if (mode === 'drag') return;
+    var base = (mode === 'spring') ? Math.round(targetAngle / 90) : Math.round(angle / 90);
+    targetAngle = (base + dir) * 90;
+    velocity = 0;
+    mode = 'spring';
+    lastAutoAt = performance.now();
+  }
+
+  function goToStep(s) {
+    if (mode === 'drag') return;
+    var base = (mode === 'spring') ? Math.round(targetAngle / 90) : Math.round(angle / 90);
+    var cur = mod(base, 4);
+    var d = mod(s - cur, 4);
+    if (d === 0) return;
+    if (d === 3) d = -1;
+    targetAngle = (base + d) * 90;
+    velocity = 0;
+    mode = 'spring';
+    lastAutoAt = performance.now();
+  }
+
+  function tick(t) {
+    if (!lastFrame) lastFrame = t;
+    var dt = Math.min(0.05, Math.max(0.001, (t - lastFrame) / 1000));
+    lastFrame = t;
+
+    if (mode === 'coast') {
+      angle += velocity * dt;
+      velocity *= Math.exp(-3.0 * dt);
+      applyTransform();
+      updateFront(angle);
+      if (Math.abs(velocity) < 55) startSpring();
+    } else if (mode === 'spring') {
+      var diff = targetAngle - angle;
+      if (Math.abs(diff) < 0.1) {
+        angle = targetAngle;
+        applyTransform();
+        updateFront(angle);
+        mode = 'idle';
+        velocity = 0;
+        settle(angle);
+      } else {
+        angle += diff * (1 - Math.exp(-12 * dt));
+        applyTransform();
+        updateFront(angle);
+      }
+    } else if (mode === 'idle' && autoOn) {
+      if (t - lastAutoAt > 1150) {
+        lastAutoAt = t;
+        push(1);
+      }
+    }
+    requestAnimationFrame(tick);
+  }
+
+  /* ── 포인터(터치·마우스) 드래그 ── */
+  scene.addEventListener('pointerdown', function (e) {
+    if (e.pointerType === 'mouse' && e.button !== 0) return;
+    if (drag) return;
+    if (autoOn) stopAuto();
+    drag = { id: e.pointerId, x: e.clientX, angle: angle, lastX: e.clientX, lastT: performance.now(), v: 0 };
+    velocity = 0;
+    mode = 'drag';
+    try { scene.setPointerCapture(e.pointerId); } catch (err) {}
+    scene.classList.add('grabbing');
+  });
+
+  scene.addEventListener('pointermove', function (e) {
+    if (!drag || e.pointerId !== drag.id) return;
+    var now = performance.now();
+    var dx = e.clientX - drag.x;
+    angle = drag.angle + dx * DEG_PER_PX;
+    var dt = Math.max(1, now - drag.lastT);
+    var inst = ((e.clientX - drag.lastX) * DEG_PER_PX) / (dt / 1000);
+    drag.v = drag.v * 0.6 + inst * 0.4;
+    drag.lastX = e.clientX;
+    drag.lastT = now;
+    applyTransform();
+    updateFront(angle);
+  });
+
+  function endDrag(e) {
+    if (!drag) return;
+    if (e && e.pointerId !== undefined && e.pointerId !== drag.id) return;
+    var v = drag.v;
+    var stale = performance.now() - drag.lastT > 90;
+    drag = null;
+    scene.classList.remove('grabbing');
+    try { if (e && e.pointerId !== undefined) scene.releasePointerCapture(e.pointerId); } catch (err) {}
+    velocity = (stale || reduced) ? 0 : Math.max(-1000, Math.min(1000, v));
+    if (Math.abs(velocity) > 70) mode = 'coast';
+    else startSpring();
+    lastAutoAt = performance.now();
+  }
+  scene.addEventListener('pointerup', endDrag);
+  scene.addEventListener('pointercancel', function (e) {
+    if (!drag || e.pointerId !== drag.id) return;
+    drag = null;
+    scene.classList.remove('grabbing');
+    velocity = 0;
+    startSpring();
+  });
+
+  /* 화살표 키는 회전문에 포커스가 있을 때만 (검색 입력 중 커서 이동을 방해하지 않는다) */
+  scene.addEventListener('keydown', function (e) {
+    if (e.altKey || e.ctrlKey || e.metaKey) return;
+    if (e.key === 'ArrowRight') { e.preventDefault(); stopAuto(); push(1); }
+    else if (e.key === 'ArrowLeft') { e.preventDefault(); stopAuto(); push(-1); }
+  });
+
+  /* ── 사례 전환 · 자동 시연 ── */
+  function setCase(i) {
+    if (i === caseIndex) return;
+    caseIndex = i;
+    renderCase(true);
+    renderStep();
+    announce();
+  }
+
+  function setAuto(on) {
+    autoOn = on;
+    autoBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    autoLabel.textContent = on ? '자동 시연 중' : '자동 시연';
+    if (on) lastAutoAt = performance.now() - 650;
+  }
+  function stopAuto() { if (autoOn) setAuto(false); }
+
+  chips.forEach(function (ch, i) {
+    ch.addEventListener('click', function () { stopAuto(); setCase(i); });
+  });
+  stepBtns.forEach(function (b, i) {
+    b.addEventListener('click', function () { stopAuto(); goToStep(i); });
+  });
+  pushLeft.addEventListener('click', function () { stopAuto(); push(-1); });
+  pushRight.addEventListener('click', function () { stopAuto(); push(1); });
+  autoBtn.addEventListener('click', function () { setAuto(!autoOn); });
+
+  /* 테스트·확인용 읽기 전용 훅 */
+  window.__door3d = {
+    get angle() { return angle; },
+    get step() { return stepIndex; },
+    get caseIndex() { return caseIndex; },
+    get turns() { return turnCount; },
+    get mode() { return mode; },
+    get autoOn() { return autoOn; }
+  };
+
+  renderCase(false);
+  renderStep();
+  updateFront(angle);
+  applyTransform();
+  requestAnimationFrame(tick);
+})();
+
 </script>
 </body>
 </html>
